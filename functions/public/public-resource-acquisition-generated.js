@@ -6,25 +6,25 @@
     root.GYO6_PUBLIC_RESOURCE_ACQUISITION = data;
   }
 })(typeof globalThis !== "undefined" ? globalThis : window, function createPublicResourceAcquisition() { return {
-  "version": "generated-2026-12-01T07-02-59-009Z",
-  "generatedAt": "2026-12-01T07:02:59.009Z",
+  "version": "generated-2026-12-02T05-54-59-358Z",
+  "generatedAt": "2026-12-02T05:54:59.358Z",
   "stats": {
     "existingResources": 1413,
     "missions": 8,
-    "candidates": 1501,
-    "publicCandidates": 1419,
-    "harvestedFiles": 238,
-    "highPriority": 193,
+    "candidates": 1505,
+    "publicCandidates": 1423,
+    "harvestedFiles": 219,
+    "highPriority": 184,
     "directUrlNeeded": 85,
     "byCategory": {
       "careerEmployment": 43,
       "fieldTraining": 181,
       "general": 202,
-      "schoolViolenceSafety": 248,
+      "schoolAdmin": 255,
+      "studentLife": 410,
       "privacyRecords": 81,
-      "schoolAdmin": 253,
-      "staffLabor": 85,
-      "studentLife": 408
+      "schoolViolenceSafety": 248,
+      "staffLabor": 85
     }
   },
   "missions": [
@@ -197,7 +197,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6472-0-리플렛-2023-고졸채용기업-지원정책-pdf",
@@ -221,7 +221,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7004-0-고교-졸업생-지원-혜택-2024-7-pdf",
@@ -245,7 +245,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7195-0-2-2024년-고졸채용기업-지원정책-리플릿-pdf",
@@ -269,7 +269,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7196-1-2024년-고졸청년-지원정책-pdf",
@@ -293,7 +293,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7196-0-4-2024년-고졸청년-지원정책-리플릿-pdf",
@@ -317,7 +317,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145569-0-2025년-고졸채용기업-지원정책-리플릿-pdf",
@@ -341,7 +341,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7492-0-2025년-고졸채용기업-지원정책-자료집-pdf",
@@ -365,7 +365,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145569-1-2025년-고졸채용기업-지원정책-자료집-pdf",
@@ -389,7 +389,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7351-0-자료집-2025년-고졸청년-지원사업-pdf",
@@ -413,7 +413,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7618-0-2-중앙취업지원센터-2026년-고졸채용기업-지원정책-자료집-pdf",
@@ -437,7 +437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7618-1-4-중앙취업지원센터-2026년-고졸채용기업-지원정책-리플릿-pdf",
@@ -461,7 +461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7617-0-1-중앙취업지원센터-2026년-고졸청년-지원정책-자료집-pdf",
@@ -485,7 +485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7617-1-3-중앙취업지원센터-2026년-고졸청년-지원정책-리플릿-pdf",
@@ -509,7 +509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5531-0-붙임1-고교-취업연계-장려금-신청-매뉴얼-pdf",
@@ -537,7 +537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5531-1-붙임1-법정대리인-동의서-양식-pdf",
@@ -565,7 +565,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-0-붙임-1-1-2026년-고졸청년-지원정책-자료집-pdf",
@@ -593,7 +593,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-1-붙임-1-2-2026년-고졸청년-지원정책-리플릿-pdf",
@@ -621,7 +621,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-2-붙임-2-1-2026년-고졸채용기업-지원정책-자료집-pdf",
@@ -649,7 +649,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-3-붙임-2-2-2026년-고졸채용기업-지원정책-리플릿-pdf",
@@ -677,7 +677,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-career-employment-library-6716-0-인천-취업지원센터-리플렛-pdf",
@@ -701,7 +701,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5522-0-2021년-청년내일채움공제-시행지침-게시-pdf",
@@ -725,7 +725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-44049-0-공문-안전-권익-확보를-위한-직업계고-현장실습-추가-개선방안-알림-pdf",
@@ -749,7 +749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-38919-0-공문-직업계고-현장실습-안전점검-등을-통한-안전사고-예방-철저-pdf",
@@ -773,7 +773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-146624-1-기특한명장-명장진로프로그램-매뉴얼-명장용-pdf",
@@ -797,7 +797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-146624-0-기특한명장-명장진로프로그램-매뉴얼-학교용-pdf",
@@ -821,7 +821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-38919-1-붙임1-산업안전점검표-공통-hwp",
@@ -849,7 +849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-38919-2-붙임2-2021-직업계고-산업안전-매뉴얼-pdf",
@@ -877,7 +877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7291-0-2025년-hifive-현장실습-관리시스템-매뉴얼-학교용-pdf",
@@ -901,7 +901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7349-0-2025-현장실습-바로가기-및-실습일지-작성방법-휴대폰용-pdf",
@@ -925,7 +925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7292-0-2025년-hifive-사용자-매뉴얼-학생용-pdf",
@@ -949,7 +949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7287-0-서식-2025년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -977,7 +977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7290-0-2025년-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf",
@@ -1001,7 +1001,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7290-1-2025-직업계고-현장실습생-보험가입-및-수당-세무회계처리-pdf",
@@ -1025,7 +1025,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-126838-0-교안-반도체-사업장-현장실습생을-위한-건강관리-길잡이-ppt-pptx",
@@ -1049,7 +1049,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-37096-0-붙임1-2021학년도-직업계고-현장실습-운영-매뉴얼-서식-hwp",
@@ -1077,7 +1077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-37096-1-붙임2-안내-산업체-현장실습-참여-동의서-학부모-동의서-서식-안내-pptx",
@@ -1105,7 +1105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-3-서식-2025년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1133,7 +1133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-4-서식-2026년-개정-직업계고-현장실습-공통매뉴얼-서식모음집-hwp",
@@ -1161,7 +1161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-4-서식-2024년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1189,7 +1189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-0-안전보건공단-직업계고-카드북1-차량계-건설기계작업-웹용-pdf",
@@ -1213,7 +1213,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-1-안전보건공단-직업계고-카드북2-중량물운반-웹용-pdf",
@@ -1237,7 +1237,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-2-안전보건공단-직업계고-카드북3-금속성형기계작업-웹용-pdf",
@@ -1261,7 +1261,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-3-안전보건공단-직업계고-카드북4-금속절삭기계-웹용-pdf",
@@ -1285,7 +1285,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-4-안전보건공단-직업계고-카드북5-식품제조작업-웹용-pdf",
@@ -1309,7 +1309,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-5-안전보건공단-직업계고-카드북6-세척제취급작업-웹용-pdf",
@@ -1333,7 +1333,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134917-0-붙임-2024-현장실습-매뉴얼-주요-변경사항-신구대조표-hwpx",
@@ -1361,7 +1361,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-3-2025-직업계고-현장실습생-강의안-최종-25-06-30-pdf",
@@ -1385,7 +1385,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-4-2026-직업계고-현장실습생-강의안-최종-pdf",
@@ -1409,7 +1409,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-72151-0-산업안전-매뉴얼-pdf",
@@ -1433,7 +1433,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-65570-0-최종-2022-직업계고-현장실습생-대상-강의안-pdf",
@@ -1457,7 +1457,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127332-0-1-1-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf",
@@ -1481,7 +1481,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127332-2-1-2-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-학교용-hwp",
@@ -1505,7 +1505,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-2-1-통합본-2026년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -1529,7 +1529,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-128160-0-1-2023년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -1553,7 +1553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-0-1-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-학교용-pdf",
@@ -1577,7 +1577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134988-0-1-직업계고-현장실습-운영-공통-매뉴얼-안내-2024년-개정-주요-변경사항-pdf",
@@ -1601,7 +1601,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-38639-0-1-한국공인노무사회-2021-직업계고-산업안전-매뉴얼-pdf",
@@ -1625,7 +1625,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-0-1-한국공인노무사회-직업계고-실험-실습실-안전보건관리-매뉴얼-pdf",
@@ -1649,7 +1649,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-3-2-공업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -1673,7 +1673,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127332-1-2-2023년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1701,7 +1701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-1-2-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-기업용-pdf",
@@ -1725,7 +1725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134988-1-2-직업계고-현장실습-운영의-이해-pdf",
@@ -1749,7 +1749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-1-2-한국공인노무사회-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -1773,7 +1773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-30450-0-2019학년도-직업계고-현장실습-운영-매뉴얼-수정본-hwp",
@@ -1797,7 +1797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-29681-0-2019학년도-직업계고-현장실습-운영-안내자료-배포용-pptx",
@@ -1821,7 +1821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-4237-0-현장실습-참여-기업-지원정책-현황-수정-pdf",
@@ -1845,7 +1845,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-32692-0-2020학년도-직업계고-현장실습-운영-안내자료-배부용-pdf",
@@ -1869,7 +1869,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-73129-0-2022개정-직업계고현장실습운영공통매뉴얼-학교용-최종본-0630-hwp",
@@ -1893,7 +1893,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-65309-0-2022년-개정-직업계고-현장실습-운영-공통-매뉴얼-학교용-1-pdf",
@@ -1917,7 +1917,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6641-0-매뉴얼-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-pdf",
@@ -1941,7 +1941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-6465-0-붙임1-2023학년도-현장실습-지원금-통합신청-사전신청-매뉴얼-학생용-pdf",
@@ -1969,7 +1969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-6465-1-붙임2-2023학년도-현장실습-지원금-faq-pdf",
@@ -1997,7 +1997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6470-0-1-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-기업용-1-pdf",
@@ -2021,7 +2021,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6470-1-2-2023년-개정-현장실습-간편-매뉴얼-기업용-1-pdf",
@@ -2045,7 +2045,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127566-0-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf",
@@ -2069,7 +2069,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127566-1-2023년-개정-현장실습-간편-매뉴얼-기업용-pdf",
@@ -2093,7 +2093,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127647-0-2023년-개정-현장실습-간편-매뉴얼-학교용-pdf",
@@ -2117,7 +2117,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127696-1-2023년-hifive-현장실습-관리시스템-매뉴얼-학교-pdf",
@@ -2141,7 +2141,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-127696-0-2023년-hifive-현장실습-활용-매뉴얼-학생-pdf",
@@ -2165,7 +2165,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7128-0-2024-직업계고-취업실무-매뉴얼-내지-학생용-pdf",
@@ -2189,7 +2189,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7147-0-최종-2024-직업계고-취업실무-매뉴얼-내지-교사용-pdf",
@@ -2213,7 +2213,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6962-0-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf-pdf",
@@ -2241,7 +2241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6963-0-서식-2024년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -2269,7 +2269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6961-0-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-한글-hwp",
@@ -2297,7 +2297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6961-1-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf-pdf",
@@ -2325,7 +2325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-3-2024년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -2349,7 +2349,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-0-2024년-직업계고-현장실습-산업안전-핸드북-건설-pdf",
@@ -2373,7 +2373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-1-2024년-직업계고-현장실습-산업안전-핸드북-공업-pdf",
@@ -2397,7 +2397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-2-2024년-직업계고-현장실습-산업안전-핸드북-농수산상업및가사-pdf",
@@ -2421,7 +2421,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-4-2024년-직업계고-현장실습생-대상-강의안-pdf",
@@ -2445,7 +2445,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134651-0-2024년-hifive-현장실습-관리시스템-매뉴얼-학교용-pdf",
@@ -2469,7 +2469,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134651-1-2024년-hifive-현장실습-관리시스템-매뉴얼-학생용-pdf",
@@ -2493,7 +2493,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6959-0-2024년-hifive-현장실습-관리시스템-매뉴얼-학생용-pdf",
@@ -2517,7 +2517,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7198-0-2024학년도-고졸-취업-활성화-지원-사업-안내-리플릿-pdf",
@@ -2541,7 +2541,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7347-0-2025-직업계고-취업실무-매뉴얼-내지-학생용-최종-pdf",
@@ -2565,7 +2565,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7331-0-2025-직업계고-취업실무-매뉴얼-최종-pdf",
@@ -2589,7 +2589,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-141253-0-2025-현장실습-바로가기-및-실습일지-작성방법-휴대폰용-pdf",
@@ -2613,7 +2613,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-0-2025년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -2637,7 +2637,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-1-2025년-직업계고-현장실습-산업안전-핸드북-건설-pdf",
@@ -2661,7 +2661,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-4-2025년-직업계고-현장실습-산업안전-핸드북-공업-pdf",
@@ -2685,7 +2685,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-2-2025년-직업계고-현장실습-산업안전-핸드북-농업-수산-해운-상업-및-가사-실업-pdf",
@@ -2709,7 +2709,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7313-0-2025-직업계고-현장실습생-보험가입-및-수당-세무회계처리-pdf",
@@ -2733,7 +2733,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-2-2025년-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf",
@@ -2757,7 +2757,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-0-2025년-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf",
@@ -2781,7 +2781,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140473-1-2025년-hifive-사용자-매뉴얼-학생용-250820-pdf",
@@ -2805,7 +2805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140473-0-2025년-hifive-현장실습-관리시스템-매뉴얼-학교용-v-1-4-250820-pdf",
@@ -2829,7 +2829,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7294-0-01-2025학년도-현장실습-지원금-통합신청-매뉴얼-pdf",
@@ -2853,7 +2853,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7294-1-02-2025학년도-현장실습-지원금-faq-pdf",
@@ -2877,7 +2877,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7638-0-2026-직업계고-취업실무매뉴얼-교사용-최종-pdf",
@@ -2901,7 +2901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7637-0-2026-직업계고-취업실무매뉴얼-학생용-최종-pdf",
@@ -2925,7 +2925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7607-0-2026-현장실습-기업현장교육-지원-pdf",
@@ -2949,7 +2949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7606-0-2026-현장실습-지원금-신청방법-pdf",
@@ -2973,7 +2973,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145403-0-2026-hifive-시스템-매뉴얼-학교용-0907-pdf",
@@ -2997,7 +2997,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145403-1-2026-hifive-시스템-매뉴얼-학생용-0819-pdf",
@@ -3021,7 +3021,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7578-0-서식-2026년-개정-직업계고-현장실습-공통매뉴얼-서식모음집-hwp",
@@ -3049,7 +3049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-3-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-리플릿-기업용-pdf",
@@ -3073,7 +3073,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-2-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-리플릿-학교용-pdf",
@@ -3097,7 +3097,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-0-1-통합본-2026년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -3121,7 +3121,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-1-2-공업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3145,7 +3145,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-2-3-건설-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3169,7 +3169,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-3-4-농업-수산해운-상업-가사실업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3193,7 +3193,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7574-0-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-책자-기업용-pdf",
@@ -3217,7 +3217,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7574-1-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-기업용-pdf",
@@ -3241,7 +3241,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7553-0-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-책자-학교용-pdf",
@@ -3265,7 +3265,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7553-1-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-학교용-pdf",
@@ -3289,7 +3289,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7575-0-2026-hifive-시스템-매뉴얼-학교용-0519-압축-pdf",
@@ -3313,7 +3313,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7575-1-2026-hifive-시스템-매뉴얼-학생용-0818-pdf",
@@ -3337,7 +3337,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6958-0-2024년-개인정보활용동의서-서식-hwp",
@@ -3365,7 +3365,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-0-3-건설-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3389,7 +3389,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-128161-0-3-2023년-직업계고-현장실습생-대상-강의안-pdf",
@@ -3413,7 +3413,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-38639-1-3-한국공인노무사회-2021-실습생을-위한-꼭-알아야-할-현장실습-미니책자-pdf",
@@ -3437,7 +3437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-2-3-한국공인노무사회-직업계고-현장실습-기업지원정책-전단-pdf",
@@ -3461,7 +3461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-1-4-농업-수산해운-상업-가사실업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3485,7 +3485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-3-4-한국공인노무사회-2020-실습생을-위한-꼭-알아야-할-현장실습-미니책자-pdf",
@@ -3509,7 +3509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7314-0-서식-기업현장교사-자격-확인서-hwp",
@@ -3537,7 +3537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-1-리플릿-직업계고-현장실습-운영-공통-매뉴얼-기업용-최종-pdf",
@@ -3561,7 +3561,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-4-리플릿-직업계고-현장실습-운영-공통-매뉴얼-학교용-최종-pdf",
@@ -3585,7 +3585,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-126838-1-반도체사업장-현장실습생-건강관리-길잡이-웹용-단면-pdf",
@@ -3609,7 +3609,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-65389-0-붙임-2022학년도-현장실습-지원금-사전신청-매뉴얼-최종-pdf",
@@ -3637,7 +3637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-1-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-한글-hwp",
@@ -3665,7 +3665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-0-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf-pdf",
@@ -3693,7 +3693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-3-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-한글-hwp",
@@ -3721,7 +3721,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-2-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf-pdf",
@@ -3749,7 +3749,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-46051-0-붙임2-실습기업-수정-기능-이용-매뉴얼-pdf",
@@ -3777,7 +3777,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-44049-1-안전-권익-확보를-위한-직업계고-현장실습-추가-개선방안-hwp",
@@ -3801,7 +3801,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-0-직업계고-현장실습-운영-간편-매뉴얼-기업용-0713-pdf",
@@ -3825,7 +3825,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-1-직업계고-현장실습-운영-간편-매뉴얼-학생-학교용-0713-pdf",
@@ -3849,7 +3849,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-2-직업계고-현장실습-운영-매뉴얼-기업용-내지0713-pdf",
@@ -3873,7 +3873,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-3-직업계고-현장실습-운영-매뉴얼-학교용-내지0713-pdf",
@@ -3897,7 +3897,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7767-0-현장실습-중점관리-기업-현황-xls",
@@ -3921,7 +3921,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5532-0-붙임1-2021학년도-현장실습-지원금-신청-매뉴얼-pdf",
@@ -3949,7 +3949,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5532-1-붙임2-2021학년도-현장실습-지원금-업무처리기준-안-pdf",
@@ -3977,7 +3977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5532-2-붙임3-2021학년도-현장실습-지원금-q-a-pdf",
@@ -4005,7 +4005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7576-0-현장실습생-노동인권-권익보호-및-산업안전보건교육-관리자-매뉴얼-총괄교사용-pdf",
@@ -4029,7 +4029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134596-1-hifive-권한-부여-사용자-매뉴얼-공인노무사회-pdf",
@@ -4053,7 +4053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-134596-0-hifive-권한-부여-사용자-매뉴얼-학교-pdf",
@@ -4077,7 +4077,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-hifive-education-library-143951-0-q-실습일지-휴무일-처리-매뉴얼-pdf",
@@ -4101,7 +4101,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5469-0-조기취업형-계약학과-선도대학육성-사업개요-pdf",
@@ -4125,7 +4125,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5469-1-조기취업형-계약학과-참여대학-홈페이지-및-연락처-pdf",
@@ -4149,21 +4149,21 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-1548192-0-25-학교폭력-사안처리-가이드북-pdf",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-school-accounting-1564258-1-최종-2026학년도-공립학교회계-예산편성-기본지침-pdf",
+      "category": "schoolAdmin",
       "type": "guide",
-      "title": "사용자 - '25 학교폭력 사안처리 가이드북",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 '25 학교폭력 사안처리 가이드북.pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/04/022CC18A-033A-37BD-E189-997CB87C3F9B.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "title": "안내·지침서 - (최종) 2026학년도 공립학교회계 예산편성 기본지침",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 (최종) 2026학년도 공립학교회계 예산편성 기본지침.pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1564258/doc_ecf4v04ac=c1v77=42vb5=bevb7=fa32v4a1avbc59_v4417.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
@@ -4173,21 +4173,21 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-1569593-0-26-학교폭력-사안처리-가이드북-pdf",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-school-accounting-1297292-0-2023-3-2-2023학년도-학교회계-예산편성-기본지침-최종-개정사항-반영-pdf",
+      "category": "schoolAdmin",
       "type": "guide",
-      "title": "사용자 - '26 학교폭력 사안처리 가이드북",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 '26 학교폭력 사안처리 가이드북.pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/03/9CA0E6C1-EBB5-5E10-9586-5F16C1E16D8A.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "title": "안내·지침서 - ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영.pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1297292/doc_6963v319b=37vbf=42ve8=93vf3=6406v8298vc299_v8158.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
@@ -4197,349 +4197,469 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-sexual-awareness-588219-1-서식-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-hwp",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-school-accounting-1459768-0-2025-공립학교회계예산편성-지침-최종-인쇄본-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본).pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_9a98vc876=72v84=4dv2b=b3v1f=f910vaa81v044b_v4304.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1459768-1-2025학년도-공립학교회계-예산편성-기본지침-인쇄본-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본).hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_97edv79dc=ebv17=4cvd1=94vc9=d1c4vc4b0vbd1d_v6834.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-983816-0-2022학년도-학교회계-예산편성-기본지침-최종-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★2022학년도_학교회계_예산편성_기본지침(최종)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★2022학년도_학교회계_예산편성_기본지침(최종).hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_983816/doc_4524v967d=edv21=4fv76=a7vf3=5c61v609ev448c_v2162.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1264173-0-2023학년도-학교회계-예산편성-기본지침-최종-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★2023학년도 학교회계 예산편성 기본지침(최종)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★2023학년도 학교회계 예산편성 기본지침(최종).pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1264173/doc_4b97v5d20=10v0e=41vc2=bbv51=d40av4172v445f_v4757.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-389975-0-2020학년도-학교회계-예산편성-기본지침-2019-11-29-홈페이지-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지.hwp",
+      "url": "https://www.gbe.kr/uploads/BOARD/2019/12/BOARD_201912031155438051691859.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-884918-0-2021학년도-학교회계-예산편성-기본지침-2021-홈페이지-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지.hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_884918/doc_941dvfdba=24v92=4cvcb=bcvb3=5776va1e9vd0b7_v5335.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1357166-0-2024학년도-공립학교회계-예산편성-기본지침-홈페이지-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2024학년도 공립학교회계 예산편성 기본지침(홈페이지)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2024학년도 공립학교회계 예산편성 기본지침(홈페이지).pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1357166/doc_71bfv0650=0cv3c=41v4a=94vf8=d70av97e6v0bc8_v4599.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1610395-0-2026학년도-공립학교회계-예산편성-기본지침-변경사항-게시용-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2026학년도 공립학교회계 예산편성 기본지침 변경사항(게시용)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2026학년도 공립학교회계 예산편성 기본지침 변경사항(게시용).pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1610395/doc_c838vf80a=ddva5=4ave4=9av58=197evf130v2fe9_v307.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1564258-0-2026학년도-공립학교회계-예산편성-기본지침-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2026학년도_공립학교회계_예산편성_기본지침",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2026학년도_공립학교회계_예산편성_기본지침.hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1564258/doc_5b9cv3bc9=ebvac=4cv31=9bv7e=1161vc3c0v586a_v5123.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1668995-0-2027학년도-공립학교회계-예산편성-기본지침-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2027학년도 공립학교회계 예산편성 기본지침",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2027학년도 공립학교회계 예산편성 기본지침.pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1668995/doc_d450vb5b8=04vfa=46v1b=a7v27=4310v1149v3686_v3171.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1668995-1-2027학년도-공립학교회계-예산편성-기본지침-최종-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2027학년도 공립학교회계 예산편성 기본지침_최종",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2027학년도 공립학교회계 예산편성 기본지침_최종.hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1668995/doc_d0a6vee4e=c0v3a=47v16=8dvcd=d72ava6c2v4a76_v2974.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1475036-0-일잘러의학교회계실무-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 일잘러의학교회계실무",
+      "provider": "경상북도교육청",
+      "query": "학교회계 안내·지침서 일잘러의학교회계실무.pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1475036/doc_5d34v1f14=d7vb6=48v7c=81vbb=4451v2439v2bdb_v2384.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1668995-2-정보공개-운영-매뉴얼",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1668995-3-pdf-다운로드",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - PDF 다운로드",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 PDF 다운로드",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1285472-0-붙임1-교사용-학생-자살-징후-체크리스트-hwp",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - (서식) 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 (서식) 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼.hwp",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521644762.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - [붙임1] 교사용 학생 자살 징후 체크리스트",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "체크리스트 자료실 [붙임1] 교사용 학생 자살 징후 체크리스트.hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521644762.hwp",
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-sexual-awareness-1562027-0-교육부-학교-내-성희롱-성폭력-사안대응-업무안내서-2025년-개정-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - [교육부]학교 내 성희롱 성폭력 사안대응 업무안내서(2025년 개정)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 [교육부]학교 내 성희롱 성폭력 사안대응 업무안내서(2025년 개정).pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/CF568C9D-4783-CC44-0C17-8D718F500467.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-588219-0-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - ★ 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 ★ 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼.pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521644761.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1509624-0-1-2023년-사안처리-가이드북-hwpx",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 1. 2023년 사안처리 가이드북",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 1. 2023년 사안처리 가이드북.hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2023/07/57ECC6D4-D655-BD66-ADD7-6C9A3432E1AC.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1560985-0-16-디지털-성폭력-및-딥페이크등-예방교육자료-제작-최종-보고서-제출-pdf",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-1186466-0-3-교사용-학생-자살징후-체크리스트-hwp",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - 16. 디지털 성폭력 및 딥페이크등 예방교육자료 제작 최종 보고서(제출)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 16. 디지털 성폭력 및 딥페이크등 예방교육자료 제작 최종 보고서(제출).pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3DA6A511-69E9-F3F9-4C97-AB346E22FBBD.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 3. 교사용 학생 자살징후 체크리스트",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "체크리스트 자료실 3. 교사용 학생 자살징후 체크리스트.hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3DA6A511-69E9-F3F9-4C97-AB346E22FBBD.pdf",
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-1512170-0-2-2023-학교폭력-사안처리-세부설명-a-to-z-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2. 2023. 학교폭력 사안처리 세부설명 A to Z",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 2. 2023. 학교폭력 사안처리 세부설명 A to Z.pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2023/09/1F60CC1A-916E-DA03-FE66-6492C7E32042.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-583028-0-2022년-폭력예방교육-운영안내-지침-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2022년 폭력예방교육 운영안내(지침)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "예방교육 사용자 2022년 폭력예방교육 운영안내(지침).pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16444682231.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1535303-0-2024-1차-학교폭력-실태조사-결과-hwp",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2024. 1차 학교폭력 실태조사 결과",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 2024. 1차 학교폭력 실태조사 결과.hwp",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2024/09/40329B09-5570-6F46-F4B6-9A14F8EF17D7.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1549081-0-2024-2차-학교폭력-실태-표본-조사-결과-최종-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2024. 2차 학교폭력 실태(표본)조사 결과_최종",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 2024. 2차 학교폭력 실태(표본)조사 결과_최종 .pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/05/B1609003-3E6B-4D2B-9846-CF5D41B19374.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1525064-0-2024년-사건통보서-및-재발방지대책-제출-서식-hwp",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-961271-0-개정-학교폭력예방-및-대책에-관한-법률-시행-관련-안내-최종-학생생활과-hwp",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - 2024년 사건통보서 및 재발방지대책 제출 서식",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 2024년 사건통보서 및 재발방지대책 제출 서식.hwp",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2024/04/B2694D0A-ED33-0136-20EA-B36A524AE3F7.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 개정 학교폭력예방 및 대책에 관한 법률 시행 관련 안내(최종)-학생생활과-",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "관련 서식 자료실 개정 학교폭력예방 및 대책에 관한 법률 시행 관련 안내(최종)-학생생활과-.hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_961271/doc_eb1cv9470=1bv5a=4cv0f=83v8f=f339vdaf4v20e2_v426.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2024/04/B2694D0A-ED33-0136-20EA-B36A524AE3F7.hwp",
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_961271/doc_eb1cv9470=1bv5a=4cv0f=83v8f=f339vdaf4v20e2_v426.hwp",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-1532095-0-2024년-학교폭력-사안처리-가이드북-개정안-hwpx",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2024년 학교폭력 사안처리 가이드북 개정안",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 2024년 학교폭력 사안처리 가이드북 개정안.hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2024/07/2B8746F1-D91A-9198-AB2E-3AD3CEC07373.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1559065-0-2025-1차-학교폭력-실태-전수-조사-결과-누리집용-hwp",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2025. 1차 학교폭력 실태(전수)조사 결과(누리집용)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 2025. 1차 학교폭력 실태(전수)조사 결과(누리집용).hwp",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/11/15C12F59-7697-5891-98C8-8FC9E7CF31CD.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1548192-1-2025-학교폭력-사안처리-세부설명-a-to-z-서식모음집-hwpx",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-961271-1-개정-학교폭력예방-및-대책에-관한-법률-시행-관련-학교용-각종-서식-hwp",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - 2025. 학교폭력 사안처리 세부설명 A to Z (서식모음집)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 2025. 학교폭력 사안처리 세부설명 A to Z (서식모음집).hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/08/7CD816BB-2537-3414-6031-21F8A3CF39FC.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 개정 학교폭력예방 및 대책에 관한 법률 시행 관련 학교용 각종 서식",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "관련 서식 자료실 개정 학교폭력예방 및 대책에 관한 법률 시행 관련 학교용 각종 서식.hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_961271/doc_aa01v8fca=abvb6=48v30=a7v73=d4b7va536v1c2a_v7710.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/08/7CD816BB-2537-3414-6031-21F8A3CF39FC.hwpx",
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_961271/doc_aa01v8fca=abvb6=48v30=a7v73=d4b7va536v1c2a_v7710.hwp",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-1570140-0-2025년-2차-학교폭력-실태-표본-조사-결과-누리집-탑재용-hwpx",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-1432365-0-정보공개-운영-매뉴얼",
+      "category": "studentLife",
       "type": "guide",
-      "title": "사용자 - 2025년 2차 학교폭력 실태(표본)조사 결과(누리집 탑재용)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 2025년 2차 학교폭력 실태(표본)조사 결과(누리집 탑재용).hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/04/60EA93F7-7E85-9701-A93C-0EEEDC1FA1C7.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "딥페이크 자료실 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
@@ -4549,439 +4669,91 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-1580132-0-2026-1차-학교폭력-실태조사-결과-누리집용-hwpx",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2026. 1차 학교폭력 실태조사 결과(누리집용)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 2026. 1차 학교폭력 실태조사 결과(누리집용).hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/10/473481FA-70B1-FF02-B6AE-DFFFE943C735.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1576546-0-2026-학교폭력-피해학생-전문교육기관-선정-결과-공고문-안내용-hwpx",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 2026. 학교폭력 피해학생 전문교육기관 선정 결과 공고문(안내용)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사용자 2026. 학교폭력 피해학생 전문교육기관 선정 결과 공고문(안내용).hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/07/4A44E2E3-B20E-E8FC-989A-4AFB37CCFA2B.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-1511311-0-23년-학교폭력-사안처리-가이드북-한글파일-hwpx",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 23년 학교폭력 사안처리 가이드북(한글파일)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "가이드북 사용자 23년 학교폭력 사안처리 가이드북(한글파일).hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2024/07/A84E1F3B-C9FF-9D13-464E-D7CF150AD62C.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1575631-0-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-1285472-1-정보공개-운영-매뉴얼",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식.xlsx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/70A07090-52E0-B0E0-1CE0-777EC508BDB9.xlsx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "체크리스트 자료실 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/70A07090-52E0-B0E0-1CE0-777EC508BDB9.xlsx",
+        "originalFileUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-sexual-awareness-583659-0-게시용-2022-성희롱-성폭력-사안처리지원단-구성-운영-계획-hwp",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 게시용) 2022. 성희롱·성폭력 사안처리지원단 구성·운영 계획",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 게시용) 2022. 성희롱·성폭력 사안처리지원단 구성·운영 계획.hwp",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16448475261.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-573475-0-교육부-양성평등정책담당관-학교-내-성희롱-성폭력-사안처리-사례집-배포용-2020-12월-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 교육부 양성평등정책담당관_학교 내 성희롱 성폭력 사안처리 사례집(배포용)2020.12월",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 교육부 양성평등정책담당관_학교 내 성희롱 성폭력 사안처리 사례집(배포용)2020.12월.pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2021/16202979431.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1562027-1-단계별-관련-서식-2025개정판-학교내성희롱성폭력사안대응업무안내서-hwpx",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-1192624-1-제출서식-동의서-hwp",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - 단계별 관련 서식_[2025개정판]학교내성희롱성폭력사안대응업무안내서",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 단계별 관련 서식_[2025개정판]학교내성희롱성폭력사안대응업무안내서.hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3AECD204-2541-B00C-16BC-3C1F90779283.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 제출서식(동의서)",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "관련 서식 자료실 제출서식(동의서).hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3AECD204-2541-B00C-16BC-3C1F90779283.hwpx",
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "harvest-cbe-school-violence-572186-0-사안처리-핸드북-발송용-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 사안처리 핸드북(발송용)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 사안처리 핸드북(발송용).pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/7c106bed-9ac3-4285-9b5f-a23b372a0c00/2021/16174263511.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-583659-1-성희롱-성폭력-사안처리지원단-외부지원-신청서-hwp",
-      "category": "schoolViolenceSafety",
+      "id": "harvest-gbe-student-life-1192624-0-제출서식-소방시설등-자체점검-실시결과-보고서-hwp",
+      "category": "studentLife",
       "type": "form",
-      "title": "사용자 - 성희롱·성폭력 사안처리지원단 외부지원 신청서",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 성희롱·성폭력 사안처리지원단 외부지원 신청서.hwp",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16448475262.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "title": "자료실 - 제출서식(소방시설등 자체점검 실시결과 보고서)",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "관련 서식 자료실 제출서식(소방시설등 자체점검 실시결과 보고서).hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
       "priority": "high",
       "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
+      "missionLabel": "경북교육청 학생생활과 자료실",
       "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
       "qualityScore": 98,
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
         "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16448475262.hwp",
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
         "status": "queued_for_verified_pdf_docx_split",
         "outputFormats": [
           "pdf",
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1575631-1-성희롱성폭력-사안발생-미-통보-동의서-서식-hwpx",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "사용자 - 성희롱성폭력 사안발생 (미)통보 동의서(서식)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 성희롱성폭력 사안발생 (미)통보 동의서(서식).hwpx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/2E6E9BBF-8E23-E2EF-ABFD-9B87A99217A0.hwpx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/2E6E9BBF-8E23-E2EF-ABFD-9B87A99217A0.hwpx",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-568298-0-여성가족부-권익기반과-2021년-폭력예방교육-운영안내-지침-최종-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 여성가족부 권익기반과_2021년 폭력예방교육 운영안내(지침)_최종",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "예방교육 사용자 여성가족부 권익기반과_2021년 폭력예방교육 운영안내(지침)_최종.pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2021/16127450531.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1544100-0-여성가족부-성폭력방지과-번-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "사용자 - 여성가족부 성폭력방지과_②번 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 여성가족부 성폭력방지과_②번 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식.xlsx",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/2EBCEF60-57EC-43F2-A45A-0A1F2D068932.xlsx",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/2EBCEF60-57EC-43F2-A45A-0A1F2D068932.xlsx",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1541549-0-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼.pdf",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/01/9F3CA501-1CA3-B09C-13B9-FA4C912389D7.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-1541549-1-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-단계별-관련-서식-hwp",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "사용자 - 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼 [단계별 관련 서식]",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "성폭력 사용자 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼 [단계별 관련 서식].hwp",
-      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/CA0E6530-3591-F9C6-F7D7-900C9EF26B4C.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/CA0E6530-3591-F9C6-F7D7-900C9EF26B4C.hwp",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-578707-0-충청북도교육청용-교직원-성희롱-성폭력-사안처리-대응-매뉴얼-2021-9-hwp",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 충청북도교육청용 교직원 성희롱 성폭력 사안처리 대응 매뉴얼 (2021.9.)",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 충청북도교육청용 교직원 성희롱 성폭력 사안처리 대응 매뉴얼 (2021.9.).hwp",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2021/16334319591.hwp",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-sexual-awareness-588221-0-학교-내-성희롱-성폭력-사안처리지원단-업무매뉴얼-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 학교 내 성희롱 성폭력 사안처리지원단 업무매뉴얼",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "사안처리 사용자 학교 내 성희롱 성폭력 사안처리지원단 업무매뉴얼.pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521646551.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 성인식개선 자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "harvest-cbe-school-violence-545690-0-학교폭력-사안처리-가이드북-일부개정판-pdf",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "사용자 - 학교폭력 사안처리 가이드북-일부개정판",
-      "provider": "충청북도교육청 인성시민과",
-      "query": "학교폭력 사안처리 사용자 학교폭력 사안처리 가이드북-일부개정판.pdf",
-      "url": "https://www.cbe.go.kr/upload/na_old/7c106bed-9ac3-4285-9b5f-a23b372a0c00/2019/15699401241.pdf",
-      "searchDomain": "cbe.go.kr",
-      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
-      "priority": "high",
-      "source": "official-file-harvest",
-      "missionLabel": "충북교육청 학교폭력예방교육자료실",
-      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
-      "qualityScore": 98,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5009,7 +4781,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5037,7 +4809,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5065,7 +4837,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-경기교육청-직업계고-구인의뢰-운영-안내",
@@ -5089,7 +4861,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-고졸-청년층-취업지원-프로그램-hi",
@@ -5113,7 +4885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-고졸청년층-취업지원프로그램-개발-연구",
@@ -5137,7 +4909,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-대한상공회의소-국가기술자격-시험-출제자료",
@@ -5161,7 +4933,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-서울교육청-직업계고-취업-정책-안내",
@@ -5185,7 +4957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-직무별-자기소개서-작성-가이드",
@@ -5209,7 +4981,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-졸업자-취업통계-조사-운영",
@@ -5233,7 +5005,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-중앙취업지원센터-설립-운영-방안",
@@ -5257,7 +5029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-채용연계형-직무교육과정-지원",
@@ -5281,7 +5053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-학생-취업지원-만족도와-취업성과",
@@ -5305,7 +5077,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-취업지원-서비스-제공을-위한-취업상담-매뉴얼",
@@ -5333,7 +5105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5357,7 +5129,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5385,7 +5157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5413,7 +5185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5437,7 +5209,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5461,7 +5233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5485,7 +5257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5509,7 +5281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5533,7 +5305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5557,7 +5329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5585,7 +5357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5613,7 +5385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5637,7 +5409,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5661,7 +5433,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5685,7 +5457,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5709,7 +5481,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5737,7 +5509,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5765,7 +5537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5789,7 +5561,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5813,7 +5585,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-경기교육청-취창업지원센터-일반자료실",
@@ -5837,7 +5609,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-경기교육청-현장실습-선도기업-인정-절차",
@@ -5861,7 +5633,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5889,7 +5661,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5917,7 +5689,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5945,7 +5717,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-대한상공회의소-직업훈련-특성화고-지원사업",
@@ -5969,7 +5741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5997,7 +5769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6025,7 +5797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6049,7 +5821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-서울교육청-직업계고-현장실습-자료실",
@@ -6073,7 +5845,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-취업지원관-업무-매뉴얼",
@@ -6097,7 +5869,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6121,7 +5893,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6149,7 +5921,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6177,7 +5949,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6205,7 +5977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6233,7 +6005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6261,7 +6033,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6285,7 +6057,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6309,7 +6081,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6333,7 +6105,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6357,7 +6129,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6385,7 +6157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6413,7 +6185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6441,7 +6213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6465,7 +6237,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6489,7 +6261,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6517,7 +6289,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6545,7 +6317,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6573,7 +6345,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6601,7 +6373,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6629,7 +6401,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6657,7 +6429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6685,7 +6457,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6713,7 +6485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6741,7 +6513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6769,7 +6541,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6797,7 +6569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6825,7 +6597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6853,7 +6625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6881,7 +6653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6909,7 +6681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6937,7 +6709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6965,7 +6737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6993,7 +6765,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7021,7 +6793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7049,7 +6821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7077,7 +6849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7105,7 +6877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7133,7 +6905,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7161,7 +6933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7189,7 +6961,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7217,7 +6989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7245,7 +7017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7273,7 +7045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7301,7 +7073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7329,7 +7101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7357,7 +7129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7385,7 +7157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7413,7 +7185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7441,7 +7213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7469,7 +7241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7497,7 +7269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7525,7 +7297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7553,7 +7325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7581,7 +7353,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7605,7 +7377,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7633,7 +7405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7657,7 +7429,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-고교생-맞춤형-고용서비스",
@@ -7681,7 +7453,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7705,7 +7477,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7729,7 +7501,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7753,7 +7525,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7781,7 +7553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7805,7 +7577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7829,7 +7601,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7857,7 +7629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7885,7 +7657,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7913,7 +7685,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7941,7 +7713,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7969,7 +7741,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7997,7 +7769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8025,7 +7797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8053,7 +7825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8081,7 +7853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8109,7 +7881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8137,7 +7909,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8165,7 +7937,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8193,7 +7965,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8221,7 +7993,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8249,7 +8021,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8277,7 +8049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8305,7 +8077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8329,7 +8101,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8353,7 +8125,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8381,7 +8153,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8409,7 +8181,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8437,7 +8209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8465,7 +8237,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8493,7 +8265,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8521,7 +8293,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8549,7 +8321,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8577,7 +8349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8605,7 +8377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8633,7 +8405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8661,7 +8433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8689,7 +8461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8717,7 +8489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8745,7 +8517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8773,7 +8545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8797,7 +8569,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8821,7 +8593,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8849,7 +8621,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8877,7 +8649,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8901,7 +8673,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-law-직업교육훈련-촉진법",
@@ -8925,7 +8697,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-law-초-중등교육법",
@@ -8949,7 +8721,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8973,7 +8745,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8997,7 +8769,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9025,7 +8797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9053,7 +8825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9081,7 +8853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9109,7 +8881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9137,7 +8909,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9165,7 +8937,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9193,7 +8965,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9221,7 +8993,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9249,7 +9021,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9277,7 +9049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9305,7 +9077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9333,7 +9105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9361,7 +9133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9385,7 +9157,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9409,7 +9181,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9437,7 +9209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9465,7 +9237,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9493,7 +9265,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9521,7 +9293,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9545,7 +9317,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9573,7 +9345,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9601,7 +9373,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9629,7 +9401,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9657,7 +9429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9685,7 +9457,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9713,7 +9485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9741,7 +9513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9769,7 +9541,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9797,7 +9569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9825,7 +9597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9853,7 +9625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9881,7 +9653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9909,7 +9681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9937,7 +9709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9965,7 +9737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9993,7 +9765,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10021,7 +9793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10049,7 +9821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10077,7 +9849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10105,7 +9877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10133,7 +9905,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10161,7 +9933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10189,7 +9961,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10217,7 +9989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10245,7 +10017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10273,7 +10045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10301,7 +10073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10329,7 +10101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10357,7 +10129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10385,7 +10157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10413,7 +10185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10441,7 +10213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10469,7 +10241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10497,7 +10269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10525,7 +10297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10553,7 +10325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10581,7 +10353,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10609,7 +10381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10637,7 +10409,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10665,7 +10437,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10693,7 +10465,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10721,7 +10493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10749,7 +10521,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10777,7 +10549,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10805,7 +10577,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10833,7 +10605,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10861,7 +10633,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10889,7 +10661,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10917,7 +10689,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10945,7 +10717,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10973,7 +10745,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11001,7 +10773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11029,7 +10801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11057,7 +10829,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11085,7 +10857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11113,7 +10885,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11141,7 +10913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11169,7 +10941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11197,7 +10969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11225,7 +10997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11253,7 +11025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11281,7 +11053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11309,7 +11081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11337,7 +11109,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11365,7 +11137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11393,7 +11165,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11421,7 +11193,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11445,7 +11217,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11469,7 +11241,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11497,7 +11269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11525,7 +11297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11549,7 +11321,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11577,7 +11349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11605,7 +11377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11629,7 +11401,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11657,7 +11429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11685,7 +11457,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11713,7 +11485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11741,7 +11513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11769,7 +11541,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11797,7 +11569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11825,7 +11597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11853,7 +11625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11881,7 +11653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11909,7 +11681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11937,7 +11709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11965,7 +11737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11993,7 +11765,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12021,7 +11793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12049,7 +11821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12077,7 +11849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12105,7 +11877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12133,7 +11905,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12161,7 +11933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12189,7 +11961,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12217,7 +11989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12241,7 +12013,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12265,7 +12037,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12289,7 +12061,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12313,7 +12085,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12337,7 +12109,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12365,7 +12137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12393,7 +12165,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12421,7 +12193,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12449,7 +12221,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12473,7 +12245,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12497,7 +12269,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12525,7 +12297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12549,7 +12321,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12573,7 +12345,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12597,7 +12369,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12625,7 +12397,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12653,7 +12425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12677,7 +12449,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12701,7 +12473,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12725,7 +12497,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12753,7 +12525,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12781,7 +12553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12809,7 +12581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12833,7 +12605,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12857,7 +12629,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12881,7 +12653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12905,7 +12677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12933,7 +12705,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12961,7 +12733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12989,7 +12761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13013,7 +12785,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13041,7 +12813,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13065,7 +12837,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13093,7 +12865,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13121,7 +12893,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13149,7 +12921,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13177,7 +12949,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13205,7 +12977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13233,7 +13005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13261,7 +13033,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13289,7 +13061,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13317,7 +13089,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13345,7 +13117,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13373,7 +13145,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13401,7 +13173,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13429,7 +13201,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13457,7 +13229,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13485,7 +13257,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13513,7 +13285,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13541,7 +13313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13569,7 +13341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13593,7 +13365,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13617,7 +13389,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13641,7 +13413,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13665,7 +13437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13689,7 +13461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13713,7 +13485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13737,7 +13509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13761,7 +13533,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13785,7 +13557,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13809,7 +13581,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13833,7 +13605,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13857,7 +13629,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13881,7 +13653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13905,7 +13677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13929,7 +13701,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13953,7 +13725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13977,7 +13749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14001,7 +13773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14025,7 +13797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14049,7 +13821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14073,7 +13845,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14097,7 +13869,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14121,7 +13893,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14145,7 +13917,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14169,7 +13941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14193,7 +13965,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14217,7 +13989,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14241,7 +14013,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14265,7 +14037,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14289,7 +14061,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14313,7 +14085,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14337,7 +14109,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14361,7 +14133,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14385,7 +14157,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14409,7 +14181,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14437,7 +14209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14461,7 +14233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14485,7 +14257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14509,7 +14281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14533,7 +14305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14557,7 +14329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14581,7 +14353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14605,7 +14377,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14629,7 +14401,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14653,7 +14425,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14677,7 +14449,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14701,7 +14473,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14725,7 +14497,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14749,7 +14521,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14773,7 +14545,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14797,7 +14569,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14821,7 +14593,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14845,7 +14617,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14869,7 +14641,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14893,7 +14665,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14917,7 +14689,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14941,7 +14713,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14965,7 +14737,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14989,7 +14761,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15013,7 +14785,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15037,7 +14809,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15061,7 +14833,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15085,7 +14857,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15109,7 +14881,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15133,7 +14905,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15157,7 +14929,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15181,7 +14953,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15209,7 +14981,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15237,7 +15009,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15265,7 +15037,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15293,7 +15065,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15321,7 +15093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15349,7 +15121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15377,7 +15149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15405,7 +15177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15433,7 +15205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15461,7 +15233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15489,7 +15261,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15517,7 +15289,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15545,7 +15317,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15573,7 +15345,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15601,7 +15373,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15629,7 +15401,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15657,7 +15429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15685,7 +15457,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15713,7 +15485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15741,7 +15513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15769,7 +15541,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15797,7 +15569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15825,7 +15597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15853,7 +15625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15881,7 +15653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15909,7 +15681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15937,7 +15709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15965,7 +15737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15993,7 +15765,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16021,7 +15793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16049,7 +15821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16077,7 +15849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16105,7 +15877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16133,7 +15905,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16161,7 +15933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16189,7 +15961,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16217,7 +15989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16245,7 +16017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16273,7 +16045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16301,7 +16073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16329,7 +16101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16357,7 +16129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16385,7 +16157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16413,7 +16185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16441,7 +16213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16469,7 +16241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16497,7 +16269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16525,7 +16297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16553,7 +16325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16581,7 +16353,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16609,7 +16381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16637,7 +16409,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16665,7 +16437,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16693,7 +16465,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16721,7 +16493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16749,7 +16521,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16777,7 +16549,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16805,7 +16577,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16833,7 +16605,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16861,7 +16633,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16889,7 +16661,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16917,7 +16689,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16945,7 +16717,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16973,7 +16745,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17001,7 +16773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17029,7 +16801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17057,7 +16829,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17085,7 +16857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17113,7 +16885,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17141,7 +16913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17169,7 +16941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17197,7 +16969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17225,7 +16997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17253,7 +17025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17277,7 +17049,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17305,7 +17077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17329,7 +17101,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17357,7 +17129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17385,7 +17157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17413,7 +17185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17437,154 +17209,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1564258-1-최종-2026학년도-공립학교회계-예산편성-기본",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - (최종) 2026학년도 공립학교회계 예산편성 기본지침",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 (최종) 2026학년도 공립학교회계 예산편성 기본지침.pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1564258/doc_ecf4v04ac=c1v77=42vb5=bevb7=fa32v4a1avbc59_v4417.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영.pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1297292/doc_6963v319b=37vbf=42ve8=93vf3=6406v8298vc299_v8158.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1459768-0-2025-공립학교회계예산편성-지침-최종-인쇄본",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본)",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본).pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_9a98vc876=72v84=4dv2b=b3v1f=f910vaa81v044b_v4304.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1459768-1-2025학년도-공립학교회계-예산편성-기본지침",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본)",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본).hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_97edv79dc=ebv17=4cvd1=94vc9=d1c4vc4b0vbd1d_v6834.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-983816-0-2022학년도-학교회계-예산편성-기본지침-최종",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★2022학년도_학교회계_예산편성_기본지침(최종)",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 ★2022학년도_학교회계_예산편성_기본지침(최종).hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_983816/doc_4524v967d=edv21=4fv76=a7vf3=5c61v609ev448c_v2162.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1264173-0-2023학년도-학교회계-예산편성-기본지침-최종",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★2023학년도 학교회계 예산편성 기본지침(최종)",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 ★2023학년도 학교회계 예산편성 기본지침(최종).pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1264173/doc_4b97v5d20=10v0e=41vc2=bbv51=d40av4172v445f_v4757.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-389974-0-2019학년도-학교회계-예산편성-기본지침-업로드",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-389974-0-2019학",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - 2019학년도 학교회계 예산편성 기본지침(업로드)",
@@ -17605,10 +17233,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-389974-1-2019학년도-학교회계-예산편성-기본지침-pdf",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-389974-1-2019학",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - 2019학년도 학교회계 예산편성 기본지침(pdf)",
@@ -17629,199 +17257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-389975-0-2020학년도-학교회계-예산편성-기본지침-201",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지.hwp",
-      "url": "https://www.gbe.kr/uploads/BOARD/2019/12/BOARD_201912031155438051691859.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-harvest-gbe-school-accounting-884918-0-2021학년도-학교회계-예산편성-기본지침-2021-홈페이지-hwp",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지.hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_884918/doc_941dvfdba=24v92=4cvcb=bcvb3=5776va1e9vd0b7_v5335.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2024학년도 공립학교회계 예산편성 기본지침(홈페이지)",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 2024학년도 공립학교회계 예산편성 기본지침(홈페이지).pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1357166/doc_71bfv0650=0cv3c=41v4a=94vf8=d70av97e6v0bc8_v4599.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1610395-0-2026학년도-공립학교회계-예산편성-기본지침",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2026학년도 공립학교회계 예산편성 기본지침 변경사항(게시용)",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 2026학년도 공립학교회계 예산편성 기본지침 변경사항(게시용).pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1610395/doc_c838vf80a=ddva5=4ave4=9av58=197evf130v2fe9_v307.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1564258-0-2026학년도-공립학교회계-예산편성-기본지침",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2026학년도_공립학교회계_예산편성_기본지침",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 2026학년도_공립학교회계_예산편성_기본지침.hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1564258/doc_5b9cv3bc9=ebvac=4cv31=9bv7e=1161vc3c0v586a_v5123.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1475036-0-일잘러의학교회계실무-pdf",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 일잘러의학교회계실무",
-      "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 일잘러의학교회계실무.pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1475036/doc_5d34v1f14=d7vb6=48v7c=81vbb=4451v2439v2bdb_v2384.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-harvest-gbe-school-accounting-884918-1-정보공개-운영-매뉴얼",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-harvest-gbe-school-accounting-884918-2-pdf-다운로드",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - PDF 다운로드",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 PDF 다운로드",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17849,7 +17285,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17877,7 +17313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17905,7 +17341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17933,7 +17369,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17961,7 +17397,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17989,7 +17425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18017,7 +17453,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18045,7 +17481,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18073,7 +17509,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18101,7 +17537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18129,7 +17565,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18157,7 +17593,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18185,7 +17621,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18209,7 +17645,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18233,7 +17669,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18257,7 +17693,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18281,7 +17717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18305,7 +17741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18333,7 +17769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18357,7 +17793,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18381,7 +17817,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18405,7 +17841,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18433,7 +17869,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18461,7 +17897,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18485,7 +17921,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18509,7 +17945,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18533,7 +17969,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18557,7 +17993,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18581,7 +18017,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18605,7 +18041,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18629,7 +18065,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18657,7 +18093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18685,7 +18121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18713,7 +18149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18741,7 +18177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18769,7 +18205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18797,7 +18233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18825,7 +18261,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18853,7 +18289,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18881,7 +18317,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18909,7 +18345,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18937,7 +18373,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18965,7 +18401,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18989,7 +18425,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19017,7 +18453,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19041,7 +18477,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19069,7 +18505,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19097,7 +18533,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19121,7 +18557,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19145,7 +18581,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19173,7 +18609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19201,7 +18637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19229,7 +18665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19257,7 +18693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19281,7 +18717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19305,7 +18741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19329,7 +18765,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19353,7 +18789,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19377,7 +18813,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19401,7 +18837,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19429,7 +18865,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19453,7 +18889,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19477,7 +18913,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19501,7 +18937,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19529,7 +18965,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19557,7 +18993,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19585,7 +19021,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19613,7 +19049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19641,7 +19077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19669,7 +19105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19693,7 +19129,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19717,7 +19153,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19741,7 +19177,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19765,7 +19201,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19789,7 +19225,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19813,7 +19249,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19837,7 +19273,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19865,7 +19301,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19889,7 +19325,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19913,7 +19349,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19937,7 +19373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19961,7 +19397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19985,7 +19421,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20013,7 +19449,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20037,7 +19473,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20061,7 +19497,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20089,7 +19525,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20113,7 +19549,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20137,7 +19573,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20161,7 +19597,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20185,7 +19621,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20209,7 +19645,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20233,7 +19669,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20257,7 +19693,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20281,7 +19717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20305,7 +19741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20329,7 +19765,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20353,7 +19789,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20377,7 +19813,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20401,7 +19837,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20425,7 +19861,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20449,7 +19885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20473,7 +19909,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20497,7 +19933,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20521,7 +19957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20545,7 +19981,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20569,7 +20005,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20593,7 +20029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20617,7 +20053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20641,7 +20077,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20669,7 +20105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20697,7 +20133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20725,7 +20161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20753,7 +20189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20781,7 +20217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20805,7 +20241,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20829,7 +20265,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20853,7 +20289,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20877,7 +20313,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20901,7 +20337,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20925,7 +20361,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20949,7 +20385,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20973,7 +20409,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20997,7 +20433,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21021,7 +20457,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21045,7 +20481,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21069,7 +20505,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21097,7 +20533,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21121,7 +20557,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21149,7 +20585,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21173,7 +20609,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21201,7 +20637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21225,7 +20661,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21249,7 +20685,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21273,7 +20709,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21297,7 +20733,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21321,7 +20757,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21345,7 +20781,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21369,7 +20805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21397,7 +20833,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21425,7 +20861,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21453,7 +20889,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21481,7 +20917,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21505,7 +20941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21533,7 +20969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21561,7 +20997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21589,7 +21025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21617,7 +21053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21645,7 +21081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21673,7 +21109,107 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1548192-0-25-학교폭력-사안처리-가이드북-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - '25 학교폭력 사안처리 가이드북",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 '25 학교폭력 사안처리 가이드북.pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/04/022CC18A-033A-37BD-E189-997CB87C3F9B.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1569593-0-26-학교폭력-사안처리-가이드북-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - '26 학교폭력 사안처리 가이드북",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 '26 학교폭력 사안처리 가이드북.pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/03/9CA0E6C1-EBB5-5E10-9586-5F16C1E16D8A.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-588219-1-서식-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - (서식) 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 (서식) 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼.hwp",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521644762.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521644762.hwp",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1562027-0-교육부-학교-내-성희롱-성폭력-사안대응-업무안내서-2025년-개정-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - [교육부]학교 내 성희롱 성폭력 사안대응 업무안내서(2025년 개정)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 [교육부]학교 내 성희롱 성폭력 사안대응 업무안내서(2025년 개정).pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/CF568C9D-4783-CC44-0C17-8D718F500467.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21697,7 +21233,739 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-588219-0-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - ★ 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 ★ 학교 성희롱성폭력 사안처리 컨설팅 매뉴얼.pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521644761.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1509624-0-1-2023년-사안처리-가이드북-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 1. 2023년 사안처리 가이드북",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 1. 2023년 사안처리 가이드북.hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2023/07/57ECC6D4-D655-BD66-ADD7-6C9A3432E1AC.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1560985-0-16-디지털-성폭력-및-딥페이크등-예방교육자료-제작-최종-보고서-제출-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 16. 디지털 성폭력 및 딥페이크등 예방교육자료 제작 최종 보고서(제출)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 16. 디지털 성폭력 및 딥페이크등 예방교육자료 제작 최종 보고서(제출).pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3DA6A511-69E9-F3F9-4C97-AB346E22FBBD.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3DA6A511-69E9-F3F9-4C97-AB346E22FBBD.pdf",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1512170-0-2-2023-학교폭력-사안처리-세부설명-a-to-z-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2. 2023. 학교폭력 사안처리 세부설명 A to Z",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 2. 2023. 학교폭력 사안처리 세부설명 A to Z.pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2023/09/1F60CC1A-916E-DA03-FE66-6492C7E32042.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-583028-0-2022년-폭력예방교육-운영안내-지침-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2022년 폭력예방교육 운영안내(지침)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "예방교육 사용자 2022년 폭력예방교육 운영안내(지침).pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16444682231.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1535303-0-2024-1차-학교폭력-실태조사-결과-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2024. 1차 학교폭력 실태조사 결과",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 2024. 1차 학교폭력 실태조사 결과.hwp",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2024/09/40329B09-5570-6F46-F4B6-9A14F8EF17D7.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1549081-0-2024-2차-학교폭력-실태-표본-조사-결과-최종-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2024. 2차 학교폭력 실태(표본)조사 결과_최종",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 2024. 2차 학교폭력 실태(표본)조사 결과_최종 .pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/05/B1609003-3E6B-4D2B-9846-CF5D41B19374.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1525064-0-2024년-사건통보서-및-재발방지대책-제출-서식-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 2024년 사건통보서 및 재발방지대책 제출 서식",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 2024년 사건통보서 및 재발방지대책 제출 서식.hwp",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2024/04/B2694D0A-ED33-0136-20EA-B36A524AE3F7.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2024/04/B2694D0A-ED33-0136-20EA-B36A524AE3F7.hwp",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1532095-0-2024년-학교폭력-사안처리-가이드북-개정안-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2024년 학교폭력 사안처리 가이드북 개정안",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 2024년 학교폭력 사안처리 가이드북 개정안.hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2024/07/2B8746F1-D91A-9198-AB2E-3AD3CEC07373.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1559065-0-2025-1차-학교폭력-실태-전수-조사-결과-누리집용-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2025. 1차 학교폭력 실태(전수)조사 결과(누리집용)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 2025. 1차 학교폭력 실태(전수)조사 결과(누리집용).hwp",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/11/15C12F59-7697-5891-98C8-8FC9E7CF31CD.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1548192-1-2025-학교폭력-사안처리-세부설명-a-to-z-서식모음집-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 2025. 학교폭력 사안처리 세부설명 A to Z (서식모음집)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 2025. 학교폭력 사안처리 세부설명 A to Z (서식모음집).hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/08/7CD816BB-2537-3414-6031-21F8A3CF39FC.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2025/08/7CD816BB-2537-3414-6031-21F8A3CF39FC.hwpx",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1570140-0-2025년-2차-학교폭력-실태-표본-조사-결과-누리집-탑재용-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2025년 2차 학교폭력 실태(표본)조사 결과(누리집 탑재용)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 2025년 2차 학교폭력 실태(표본)조사 결과(누리집 탑재용).hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/04/60EA93F7-7E85-9701-A93C-0EEEDC1FA1C7.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1580132-0-2026-1차-학교폭력-실태조사-결과-누리집용-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2026. 1차 학교폭력 실태조사 결과(누리집용)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 2026. 1차 학교폭력 실태조사 결과(누리집용).hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/10/473481FA-70B1-FF02-B6AE-DFFFE943C735.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1576546-0-2026-학교폭력-피해학생-전문교육기관-선정-결과-공고문-안내용-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 2026. 학교폭력 피해학생 전문교육기관 선정 결과 공고문(안내용)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사용자 2026. 학교폭력 피해학생 전문교육기관 선정 결과 공고문(안내용).hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2026/07/4A44E2E3-B20E-E8FC-989A-4AFB37CCFA2B.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-1511311-0-23년-학교폭력-사안처리-가이드북-한글파일-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 23년 학교폭력 사안처리 가이드북(한글파일)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "가이드북 사용자 23년 학교폭력 사안처리 가이드북(한글파일).hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1661/2024/07/A84E1F3B-C9FF-9D13-464E-D7CF150AD62C.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1575631-0-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식.xlsx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/70A07090-52E0-B0E0-1CE0-777EC508BDB9.xlsx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/70A07090-52E0-B0E0-1CE0-777EC508BDB9.xlsx",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-583659-0-게시용-2022-성희롱-성폭력-사안처리지원단-구성-운영-계획-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 게시용) 2022. 성희롱·성폭력 사안처리지원단 구성·운영 계획",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 게시용) 2022. 성희롱·성폭력 사안처리지원단 구성·운영 계획.hwp",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16448475261.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-573475-0-교육부-양성평등정책담당관-학교-내-성희롱-성폭력-사안처리-사례집-배포용-2020-12월-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 교육부 양성평등정책담당관_학교 내 성희롱 성폭력 사안처리 사례집(배포용)2020.12월",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 교육부 양성평등정책담당관_학교 내 성희롱 성폭력 사안처리 사례집(배포용)2020.12월.pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2021/16202979431.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1562027-1-단계별-관련-서식-2025개정판-학교내성희롱성폭력사안대응업무안내서-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 단계별 관련 서식_[2025개정판]학교내성희롱성폭력사안대응업무안내서",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 단계별 관련 서식_[2025개정판]학교내성희롱성폭력사안대응업무안내서.hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3AECD204-2541-B00C-16BC-3C1F90779283.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/12/3AECD204-2541-B00C-16BC-3C1F90779283.hwpx",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-572186-0-사안처리-핸드북-발송용-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 사안처리 핸드북(발송용)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 사안처리 핸드북(발송용).pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/7c106bed-9ac3-4285-9b5f-a23b372a0c00/2021/16174263511.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-583659-1-성희롱-성폭력-사안처리지원단-외부지원-신청서-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 성희롱·성폭력 사안처리지원단 외부지원 신청서",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 성희롱·성폭력 사안처리지원단 외부지원 신청서.hwp",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16448475262.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16448475262.hwp",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1575631-1-성희롱성폭력-사안발생-미-통보-동의서-서식-hwpx",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 성희롱성폭력 사안발생 (미)통보 동의서(서식)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 성희롱성폭력 사안발생 (미)통보 동의서(서식).hwpx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/2E6E9BBF-8E23-E2EF-ABFD-9B87A99217A0.hwpx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2026/07/2E6E9BBF-8E23-E2EF-ABFD-9B87A99217A0.hwpx",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-568298-0-여성가족부-권익기반과-2021년-폭력예방교육-운영안내-지침-최종-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 여성가족부 권익기반과_2021년 폭력예방교육 운영안내(지침)_최종",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "예방교육 사용자 여성가족부 권익기반과_2021년 폭력예방교육 운영안내(지침)_최종.pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2021/16127450531.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1544100-0-여성가족부-성폭력방지과-번-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 여성가족부 성폭력방지과_②번 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 여성가족부 성폭력방지과_②번 각급학교，유치원등 성희롱·성폭력 사건 통보 및 재발방지대책 제출 서식.xlsx",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/2EBCEF60-57EC-43F2-A45A-0A1F2D068932.xlsx",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/2EBCEF60-57EC-43F2-A45A-0A1F2D068932.xlsx",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1541549-0-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼.pdf",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/01/9F3CA501-1CA3-B09C-13B9-FA4C912389D7.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-1541549-1-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-단계별-관련-서식-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "사용자 - 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼 [단계별 관련 서식]",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "성폭력 사용자 충청북도교육청 학교(기관) 내 성희롱 성폭력 사안 대응 매뉴얼 [단계별 관련 서식].hwp",
+      "url": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/CA0E6530-3591-F9C6-F7D7-900C9EF26B4C.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.cbe.go.kr/upload/dept-21/na/bbs_1416/2025/02/CA0E6530-3591-F9C6-F7D7-900C9EF26B4C.hwp",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-578707-0-충청북도교육청용-교직원-성희롱-성폭력-사안처리-대응-매뉴얼-2021-9-hwp",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 충청북도교육청용 교직원 성희롱 성폭력 사안처리 대응 매뉴얼 (2021.9.)",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 충청북도교육청용 교직원 성희롱 성폭력 사안처리 대응 매뉴얼 (2021.9.).hwp",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2021/16334319591.hwp",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-sexual-awareness-588221-0-학교-내-성희롱-성폭력-사안처리지원단-업무매뉴얼-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 학교 내 성희롱 성폭력 사안처리지원단 업무매뉴얼",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "사안처리 사용자 학교 내 성희롱 성폭력 사안처리지원단 업무매뉴얼.pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/00001988/2022/16521646551.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 성인식개선 자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
+    },
+    {
+      "id": "existing-acquisition-harvest-cbe-school-violence-545690-0-학교폭력-사안처리-가이드북-일부개정판-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "사용자 - 학교폭력 사안처리 가이드북-일부개정판",
+      "provider": "충청북도교육청 인성시민과",
+      "query": "학교폭력 사안처리 사용자 학교폭력 사안처리 가이드북-일부개정판.pdf",
+      "url": "https://www.cbe.go.kr/upload/na_old/7c106bed-9ac3-4285-9b5f-a23b372a0c00/2019/15699401241.pdf",
+      "searchDomain": "cbe.go.kr",
+      "description": "충북교육청 학교폭력예방교육자료실에서 확인한 첨부 원문 파일",
+      "priority": "normal",
+      "source": "previous-generated-index",
+      "missionLabel": "",
+      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
+      "qualityScore": 96,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21725,7 +21993,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21753,7 +22021,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21781,7 +22049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21809,7 +22077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21837,7 +22105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21865,7 +22133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21893,7 +22161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21921,7 +22189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21949,7 +22217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21977,7 +22245,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22005,7 +22273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22033,7 +22301,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22061,7 +22329,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22089,7 +22357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22117,7 +22385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22145,7 +22413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22169,7 +22437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22193,7 +22461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22221,7 +22489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22249,7 +22517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22277,7 +22545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22305,7 +22573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22329,7 +22597,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22353,7 +22621,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22377,7 +22645,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22401,7 +22669,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22429,7 +22697,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22453,7 +22721,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22477,7 +22745,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22501,7 +22769,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22525,7 +22793,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22553,7 +22821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22577,7 +22845,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22601,7 +22869,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22625,7 +22893,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22649,7 +22917,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22673,7 +22941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22701,7 +22969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22725,7 +22993,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22749,7 +23017,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22777,7 +23045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22801,7 +23069,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22825,7 +23093,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22849,7 +23117,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22873,7 +23141,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22901,7 +23169,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22925,7 +23193,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22953,7 +23221,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22977,7 +23245,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23005,7 +23273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23029,7 +23297,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23057,7 +23325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23081,7 +23349,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23105,7 +23373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23129,7 +23397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23157,7 +23425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23185,7 +23453,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23213,7 +23481,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23237,7 +23505,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23261,7 +23529,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23285,7 +23553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23309,7 +23577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23333,7 +23601,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23357,7 +23625,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23381,7 +23649,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23405,7 +23673,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23429,7 +23697,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23453,7 +23721,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23477,7 +23745,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23501,7 +23769,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23525,7 +23793,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23549,7 +23817,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23573,7 +23841,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23597,7 +23865,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23621,7 +23889,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23649,7 +23917,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23673,7 +23941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23697,7 +23965,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23721,7 +23989,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23749,7 +24017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23777,7 +24045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23805,7 +24073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23833,7 +24101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23861,7 +24129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23889,7 +24157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23917,7 +24185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23941,7 +24209,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23965,7 +24233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-law-학교안전사고-예방-및-보상에-관한-법률",
@@ -23989,7 +24257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24017,7 +24285,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24045,7 +24313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24073,7 +24341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24101,7 +24369,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24129,7 +24397,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24157,7 +24425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24185,7 +24453,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24213,7 +24481,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24241,7 +24509,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24269,7 +24537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24297,7 +24565,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24325,7 +24593,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24353,7 +24621,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24381,7 +24649,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24409,7 +24677,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24437,7 +24705,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24465,7 +24733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24493,7 +24761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24521,7 +24789,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24549,7 +24817,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24573,7 +24841,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24597,7 +24865,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24621,7 +24889,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-law-학교폭력예방-및-대책에-관한-법률",
@@ -24645,7 +24913,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24673,7 +24941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24701,7 +24969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24729,7 +24997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24757,7 +25025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24785,7 +25053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24813,7 +25081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24841,7 +25109,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24869,7 +25137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24897,7 +25165,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24925,7 +25193,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24953,7 +25221,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24981,7 +25249,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25009,7 +25277,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25037,7 +25305,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25065,7 +25333,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25093,7 +25361,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25117,7 +25385,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25145,7 +25413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25173,7 +25441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25201,7 +25469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25229,7 +25497,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25257,7 +25525,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25285,7 +25553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25313,7 +25581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25341,7 +25609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25369,7 +25637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25397,7 +25665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25421,7 +25689,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25449,7 +25717,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25477,7 +25745,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25505,7 +25773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25533,7 +25801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25557,7 +25825,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25585,7 +25853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25613,7 +25881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-mission-stafflabor-rule-law-go-kr-국가공무원-복무규정",
@@ -25637,7 +25905,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25665,7 +25933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25693,7 +25961,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25721,7 +25989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25749,7 +26017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25777,7 +26045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25805,7 +26073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25833,7 +26101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25861,7 +26129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25889,7 +26157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-law-근로기준법",
@@ -25913,7 +26181,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25941,7 +26209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25965,7 +26233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25989,7 +26257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26013,7 +26281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26041,7 +26309,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26069,7 +26337,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26097,7 +26365,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26125,7 +26393,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26153,7 +26421,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26181,7 +26449,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26209,7 +26477,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26237,7 +26505,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26265,7 +26533,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26293,7 +26561,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26321,7 +26589,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26349,7 +26617,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26377,7 +26645,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26401,7 +26669,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26429,7 +26697,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26457,7 +26725,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26485,7 +26753,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26513,7 +26781,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26537,7 +26805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26565,7 +26833,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26593,7 +26861,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26617,7 +26885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26641,7 +26909,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26665,7 +26933,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26689,7 +26957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26717,7 +26985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26745,7 +27013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26773,7 +27041,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26797,7 +27065,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26825,7 +27093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26853,7 +27121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26881,7 +27149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26909,7 +27177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26937,7 +27205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26965,7 +27233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26989,7 +27257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27013,7 +27281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27037,7 +27305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27061,7 +27329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27089,7 +27357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27117,7 +27385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27145,7 +27413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27169,7 +27437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27193,7 +27461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27217,7 +27485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27241,7 +27509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27265,7 +27533,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27289,7 +27557,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27313,7 +27581,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27337,7 +27605,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27365,7 +27633,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27389,7 +27657,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27413,7 +27681,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27437,7 +27705,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27465,7 +27733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27489,7 +27757,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27513,7 +27781,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27537,7 +27805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27561,7 +27829,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27589,7 +27857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27613,7 +27881,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27637,7 +27905,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27665,7 +27933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27689,7 +27957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27713,7 +27981,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27737,7 +28005,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27761,7 +28029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27785,7 +28053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27809,7 +28077,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27837,7 +28105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27861,7 +28129,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27885,7 +28153,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27909,7 +28177,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27933,7 +28201,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27957,7 +28225,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27981,7 +28249,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28005,7 +28273,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28029,7 +28297,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28057,7 +28325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28081,7 +28349,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28105,7 +28373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28129,7 +28397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28153,7 +28421,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28177,7 +28445,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28201,7 +28469,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28225,7 +28493,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28249,7 +28517,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28273,7 +28541,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28297,7 +28565,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28321,7 +28589,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28349,7 +28617,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28377,7 +28645,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28405,7 +28673,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28433,7 +28701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28461,7 +28729,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28489,7 +28757,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28517,7 +28785,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28545,7 +28813,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28573,7 +28841,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28601,7 +28869,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28629,7 +28897,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28657,7 +28925,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28685,7 +28953,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28713,7 +28981,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28741,7 +29009,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28765,7 +29033,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28793,7 +29061,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28821,7 +29089,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28845,7 +29113,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28873,7 +29141,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28901,7 +29169,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28929,7 +29197,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28957,7 +29225,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28985,7 +29253,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29013,7 +29281,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29041,7 +29309,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29069,7 +29337,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29097,7 +29365,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29125,7 +29393,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29153,7 +29421,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29181,7 +29449,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29209,7 +29477,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29233,7 +29501,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29257,7 +29525,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29285,7 +29553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29313,7 +29581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29341,7 +29609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29369,7 +29637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29397,7 +29665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29425,7 +29693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29449,7 +29717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29477,7 +29745,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29505,7 +29773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29533,7 +29801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29561,7 +29829,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29589,7 +29857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29617,7 +29885,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29645,7 +29913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29669,7 +29937,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29693,7 +29961,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29721,7 +29989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29749,7 +30017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29777,7 +30045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29805,7 +30073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29833,7 +30101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29861,7 +30129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29889,7 +30157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29917,7 +30185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29945,7 +30213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29973,7 +30241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30001,7 +30269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30029,7 +30297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30057,7 +30325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30085,7 +30353,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30113,7 +30381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30141,7 +30409,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30169,7 +30437,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30197,7 +30465,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30225,7 +30493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30253,7 +30521,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30281,7 +30549,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30309,7 +30577,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30337,7 +30605,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30365,7 +30633,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30393,7 +30661,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30421,7 +30689,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30449,7 +30717,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30477,7 +30745,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30505,7 +30773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30533,7 +30801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30561,7 +30829,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30589,7 +30857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30617,7 +30885,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30645,7 +30913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30673,7 +30941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30701,7 +30969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30729,7 +30997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30757,7 +31025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30785,7 +31053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30813,7 +31081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30841,7 +31109,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30869,7 +31137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30897,7 +31165,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30925,7 +31193,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30949,7 +31217,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30973,7 +31241,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30997,7 +31265,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31021,7 +31289,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31045,7 +31313,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31069,7 +31337,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31097,7 +31365,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31125,7 +31393,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31153,7 +31421,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31181,7 +31449,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31205,7 +31473,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31229,7 +31497,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31253,7 +31521,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31277,7 +31545,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31301,7 +31569,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31325,7 +31593,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31349,7 +31617,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31377,7 +31645,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31405,7 +31673,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31433,7 +31701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31461,7 +31729,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31489,7 +31757,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31517,7 +31785,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31545,7 +31813,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31573,7 +31841,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31601,7 +31869,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31629,7 +31897,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31657,7 +31925,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31685,7 +31953,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31713,7 +31981,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31741,7 +32009,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31769,7 +32037,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31797,7 +32065,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31825,7 +32093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31853,7 +32121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31881,7 +32149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31909,7 +32177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31937,7 +32205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31961,7 +32229,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31985,7 +32253,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32013,35 +32281,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - [붙임1] 교사용 학생 자살 징후 체크리스트",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "체크리스트 자료실 [붙임1] 교사용 학생 자살 징후 체크리스트.hwp",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32065,7 +32305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32089,7 +32329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32113,7 +32353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32137,7 +32377,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32161,7 +32401,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32189,7 +32429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32213,7 +32453,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32237,7 +32477,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32265,7 +32505,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32289,7 +32529,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32313,7 +32553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32341,7 +32581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32369,7 +32609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32393,7 +32633,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32417,7 +32657,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32441,7 +32681,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32469,7 +32709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32493,35 +32733,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - 3. 교사용 학생 자살징후 체크리스트",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "체크리스트 자료실 3. 교사용 학생 자살징후 체크리스트.hwp",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32545,7 +32757,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32573,7 +32785,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32601,7 +32813,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32629,7 +32841,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32653,7 +32865,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32681,115 +32893,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "자료실 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "딥페이크 자료실 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-961271-2-정보공개-운영-매뉴얼",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "관련 서식 자료실 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - 제출서식(동의서)",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "관련 서식 자료실 제출서식(동의서).hwp",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - 제출서식(소방시설등 자체점검 실시결과 보고서)",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "관련 서식 자료실 제출서식(소방시설등 자체점검 실시결과 보고서).hwp",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32813,7 +32917,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32837,7 +32941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32861,7 +32965,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32889,7 +32993,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32913,7 +33017,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32941,7 +33045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32969,7 +33073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32997,7 +33101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33025,7 +33129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33053,7 +33157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33081,7 +33185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33109,7 +33213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33137,7 +33241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33165,7 +33269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33193,7 +33297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33221,7 +33325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33249,7 +33353,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33277,7 +33381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33305,7 +33409,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33333,7 +33437,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33361,7 +33465,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33389,7 +33493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33413,7 +33517,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33441,7 +33545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33465,7 +33569,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33493,7 +33597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33521,7 +33625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33549,7 +33653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33577,7 +33681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33601,7 +33705,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33629,7 +33733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33657,7 +33761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33685,7 +33789,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33713,7 +33817,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33741,7 +33845,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33769,7 +33873,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33797,7 +33901,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33825,7 +33929,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33853,7 +33957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33881,7 +33985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-career-guide-컴퓨터활용능력-자격-채용-우대-안내",
@@ -33905,7 +34009,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33933,7 +34037,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33961,7 +34065,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33989,7 +34093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34013,7 +34117,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34041,7 +34145,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34069,7 +34173,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34097,7 +34201,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34125,7 +34229,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34153,7 +34257,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34177,7 +34281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34201,7 +34305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34229,7 +34333,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34257,7 +34361,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34285,7 +34389,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34313,7 +34417,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34337,7 +34441,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34365,7 +34469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34393,7 +34497,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34421,7 +34525,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34449,7 +34553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34477,7 +34581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34505,7 +34609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34533,7 +34637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34561,7 +34665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34589,7 +34693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34617,7 +34721,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34645,7 +34749,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34673,7 +34777,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34701,7 +34805,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34729,7 +34833,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34757,7 +34861,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34785,7 +34889,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34813,7 +34917,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34841,7 +34945,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-curated-guide-학교생활기록부-기재요령",
@@ -34869,15 +34973,15 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "existing-acquisition-mission-studentlife-rule-law-go-kr-2026-학교생활기록-작성-및-관리지침",
+      "id": "existing-acquisition-mission-studentlife-rule-law-go-kr-2027-학교생활기록-작성-및-관리지침",
       "category": "studentLife",
       "type": "rule",
       "title": "학교생활기록작성및관리지침",
       "provider": "교육부·국가법령정보센터",
-      "query": "2026 학교생활기록 작성 및 관리지침 출결 정정 보존",
+      "query": "2027 학교생활기록 작성 및 관리지침 출결 정정 보존",
       "url": "https://www.law.go.kr/행정규칙/%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EA%B8%B0%EB%A1%9D%EC%9E%91%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%A7%80%EC%B9%A8",
       "searchDomain": "law.go.kr",
       "description": "학교생활기록 작성 및 관리지침 출결 정정 경조사 보존",
@@ -34897,7 +35001,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34925,7 +35029,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34953,7 +35057,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34981,7 +35085,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35009,7 +35113,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35033,7 +35137,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35057,7 +35161,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35081,7 +35185,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35105,7 +35209,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35133,7 +35237,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35161,7 +35265,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35189,7 +35293,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35217,7 +35321,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35245,7 +35349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35273,7 +35377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35301,7 +35405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35329,7 +35433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35357,7 +35461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35385,7 +35489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35413,7 +35517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35441,7 +35545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35469,7 +35573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35497,7 +35601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35525,7 +35629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35553,7 +35657,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35581,7 +35685,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35609,7 +35713,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35637,7 +35741,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35665,7 +35769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35693,7 +35797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35721,7 +35825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35749,7 +35853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35777,7 +35881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35801,7 +35905,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35825,7 +35929,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35853,7 +35957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35881,7 +35985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35909,7 +36013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35937,7 +36041,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35965,7 +36069,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35993,7 +36097,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36021,7 +36125,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36049,7 +36153,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36077,7 +36181,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36105,7 +36209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36133,7 +36237,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36161,7 +36265,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36189,7 +36293,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36217,7 +36321,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36245,7 +36349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36273,7 +36377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36301,7 +36405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36329,7 +36433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36357,7 +36461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36385,7 +36489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36413,7 +36517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36437,7 +36541,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36465,7 +36569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36493,7 +36597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36521,7 +36625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36549,7 +36653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36577,7 +36681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36605,7 +36709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36633,7 +36737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36661,7 +36765,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36689,7 +36793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36717,7 +36821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36745,7 +36849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36773,7 +36877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36801,7 +36905,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36829,7 +36933,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36857,7 +36961,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36885,7 +36989,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36913,7 +37017,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36941,7 +37045,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36969,7 +37073,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36997,7 +37101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37025,7 +37129,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37053,7 +37157,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37081,7 +37185,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37109,7 +37213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37137,7 +37241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37165,7 +37269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37193,7 +37297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37221,7 +37325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37249,7 +37353,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37277,7 +37381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37301,7 +37405,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37329,7 +37433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37357,7 +37461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37385,7 +37489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37413,7 +37517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37441,7 +37545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37469,7 +37573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "mission-stafflabor-rule-law-go-kr-국가공무원-복무규정",
@@ -37493,18 +37597,18 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "mission-studentlife-rule-law-go-kr-2026-학교생활기록-작성-및-관리지침",
+      "id": "mission-studentlife-rule-law-go-kr-2027-학교생활기록-작성-및-관리지침",
       "category": "studentLife",
       "type": "rule",
-      "title": "2026 학교생활기록 작성 및 관리지침",
+      "title": "2027 학교생활기록 작성 및 관리지침",
       "provider": "교육부·국가법령정보센터",
-      "query": "2026 학교생활기록 작성 및 관리지침 출결 정정 보존",
+      "query": "2027 학교생활기록 작성 및 관리지침 출결 정정 보존",
       "url": "https://www.law.go.kr/행정규칙/%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EA%B8%B0%EB%A1%9D%EC%9E%91%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%A7%80%EC%B9%A8",
       "searchDomain": "law.go.kr",
-      "description": "교육부·국가법령정보센터 공식자료에서 2026 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
+      "description": "교육부·국가법령정보센터 공식자료에서 2027 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
       "priority": "low",
       "source": "mission-seed",
       "missionLabel": "학생생활·학적",
@@ -37521,7 +37625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "mission-general-law-law-go-kr-2026-초-중등교육법",
@@ -37545,7 +37649,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
       "id": "mission-general-law-law-go-kr-2027-초-중등교육법",
@@ -37569,18 +37673,18 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     },
     {
-      "id": "mission-studentlife-rule-law-go-kr-2027-학교생활기록-작성-및-관리지침",
+      "id": "mission-studentlife-rule-law-go-kr-2026-학교생활기록-작성-및-관리지침",
       "category": "studentLife",
       "type": "rule",
-      "title": "2027 학교생활기록 작성 및 관리지침",
+      "title": "2026 학교생활기록 작성 및 관리지침",
       "provider": "교육부·국가법령정보센터",
-      "query": "2027 학교생활기록 작성 및 관리지침 출결 정정 보존",
+      "query": "2026 학교생활기록 작성 및 관리지침 출결 정정 보존",
       "url": "https://www.law.go.kr/행정규칙/%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EA%B8%B0%EB%A1%9D%EC%9E%91%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%A7%80%EC%B9%A8",
       "searchDomain": "law.go.kr",
-      "description": "교육부·국가법령정보센터 공식자료에서 2027 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
+      "description": "교육부·국가법령정보센터 공식자료에서 2026 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
       "priority": "low",
       "source": "mission-seed",
       "missionLabel": "학생생활·학적",
@@ -37597,7 +37701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-01T07:02:59.009Z"
+      "generatedAt": "2026-12-02T05:54:59.358Z"
     }
   ]
 }; });
