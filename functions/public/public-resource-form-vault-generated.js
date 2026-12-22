@@ -6,28 +6,28 @@
     root.GYO6_PUBLIC_RESOURCE_FORM_VAULT = data;
   }
 })(typeof globalThis !== "undefined" ? globalThis : window, function createGeneratedPublicResourceFormVault() { return {
-  "version": "career-employment-expanded-2026-12-22T07-14-29-588Z",
-  "generatedAt": "2026-12-22T07:15:37.749Z",
+  "version": "career-employment-expanded-2026-12-22T16-03-40-160Z",
+  "generatedAt": "2026-12-22T16:04:27.277Z",
   "policy": "form-vault-v2-career-employment-official-source",
   "stats": {
-    "total": 245,
+    "total": 234,
     "target": 10000,
-    "ready": 245,
-    "pdfPreview": 53,
-    "editable": 140,
-    "plannedPdf": 206,
-    "plannedEditable": 206,
+    "ready": 234,
+    "pdfPreview": 50,
+    "editable": 153,
+    "plannedPdf": 195,
+    "plannedEditable": 195,
     "extractionQueued": 0,
     "highPriorityExtraction": 0,
     "byCategory": {
       "careerEmployment": 45,
       "fieldTraining": 28,
       "general": 36,
-      "privacyRecords": 9,
-      "staffLabor": 25,
-      "studentLife": 50,
+      "privacyRecords": 8,
+      "staffLabor": 18,
+      "studentLife": 48,
       "schoolViolenceSafety": 29,
-      "schoolAdmin": 23
+      "schoolAdmin": 22
     },
     "careerEmploymentReady": 45,
     "careerEmploymentCoverage": {
@@ -36,7 +36,7 @@
       "fieldToEmployment": 37,
       "employmentAdministration": 1
     },
-    "verifiedFiles": 188
+    "verifiedFiles": 199
   },
   "entries": [
     {
@@ -712,8 +712,8 @@
       "verifiedFile": true
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -722,29 +722,26 @@
       "category": "careerEmployment",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "hwp",
+      "format": "file",
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=adf16c350181d9199f4fbfadc64d3657",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=adf16c350181d9199f4fbfadc64d3657",
       "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=adf16c350181d9199f4fbfadc64d3657",
+      "editableUrl": "",
       "plannedPdfUrl": "",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=adf16c350181d9199f4fbfadc64d3657",
+      "plannedEditableUrl": "",
       "priority": 92,
       "tags": [
         "취업·진로",
         "jobPreparation",
-        "HWP",
-        "편집가능"
+        "FILE"
       ],
       "employmentScope": "jobPreparation",
       "verifiedOfficial": true,
-      "sourceTier": "previous-generated-index",
-      "fileName": "[1-3] ê³ì½ì êµì ìê¸°ìê°ì ìì.hwp",
-      "verifiedFile": true
+      "sourceTier": "previous-generated-index"
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -771,8 +768,8 @@
       "sourceTier": "previous-generated-index"
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -802,8 +799,8 @@
       "verifiedFile": true
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -812,22 +809,25 @@
       "category": "careerEmployment",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
+      "format": "hwp",
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7b1708779b38d9bafe4a392f6b1283e",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7b1708779b38d9bafe4a392f6b1283e",
       "previewUrl": "",
-      "editableUrl": "",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7b1708779b38d9bafe4a392f6b1283e",
       "plannedPdfUrl": "",
-      "plannedEditableUrl": "",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7b1708779b38d9bafe4a392f6b1283e",
       "priority": 92,
       "tags": [
         "취업·진로",
         "interview",
-        "FILE"
+        "HWP",
+        "편집가능"
       ],
       "employmentScope": "interview",
       "verifiedOfficial": true,
-      "sourceTier": "previous-generated-index"
+      "sourceTier": "previous-generated-index",
+      "fileName": "[ìì 9-6] ë©´ì ì¬ì¬ ì ì ì§ê³í ìì.hwp",
+      "verifiedFile": true
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-employment-policy-5531-0-붙임1-고교-취업연계-장려금-신청-매뉴얼-pdf",
@@ -857,7 +857,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z",
+      "generatedAt": "2026-12-22T16:03:40.060Z",
       "employmentScope": "jobPreparation",
       "verifiedOfficial": true
     },
@@ -889,13 +889,13 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z",
+      "generatedAt": "2026-12-22T16:03:40.060Z",
       "employmentScope": "jobPreparation",
       "verifiedOfficial": true
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -925,8 +925,8 @@
       "verifiedFile": true
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -956,8 +956,8 @@
       "verifiedFile": true
     },
     {
-      "id": "form-ready-career-crossfile-nhfd8q",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-career-crossfile-k7t7rs",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -966,22 +966,25 @@
       "category": "careerEmployment",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
+      "format": "hwp",
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=08b4c3710e7f77ee2c24fb7ec9b512c5",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=08b4c3710e7f77ee2c24fb7ec9b512c5",
       "previewUrl": "",
-      "editableUrl": "",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=08b4c3710e7f77ee2c24fb7ec9b512c5",
       "plannedPdfUrl": "",
-      "plannedEditableUrl": "",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=08b4c3710e7f77ee2c24fb7ec9b512c5",
       "priority": 92,
       "tags": [
         "취업·진로",
         "fieldToEmployment",
-        "FILE"
+        "HWP",
+        "편집가능"
       ],
       "employmentScope": "fieldToEmployment",
       "verifiedOfficial": true,
-      "sourceTier": "previous-generated-index"
+      "sourceTier": "previous-generated-index",
+      "fileName": "[ìì-ì¤ë±-3-6-3-3]íêµíì¥ êµì¡ì¤ìµ íê° ì´ê´í ìì-ìµì¢(2021.1.6.).hwp",
+      "verifiedFile": true
     },
     {
       "id": "form-ready-career-crossfile-1cewu0m",
@@ -1071,7 +1074,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z",
+      "generatedAt": "2026-12-22T16:03:40.060Z",
       "employmentScope": "jobPreparation",
       "verifiedOfficial": true
     },
@@ -1103,7 +1106,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z",
+      "generatedAt": "2026-12-22T16:03:40.060Z",
       "employmentScope": "jobPreparation",
       "verifiedOfficial": true
     },
@@ -1135,7 +1138,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z",
+      "generatedAt": "2026-12-22T16:03:40.060Z",
       "employmentScope": "fieldToEmployment",
       "verifiedOfficial": true
     },
@@ -1167,7 +1170,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z",
+      "generatedAt": "2026-12-22T16:03:40.060Z",
       "employmentScope": "fieldToEmployment",
       "verifiedOfficial": true
     },
@@ -1441,7 +1444,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-38919-2-붙임2-2021-직업계고-산업안전-매뉴얼-pdf",
@@ -1471,7 +1474,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-7287-0-서식-2025년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1501,7 +1504,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-37096-0-붙임1-2021학년도-직업계고-현장실습-운영-매뉴얼-서식-hwp",
@@ -1531,7 +1534,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-37096-1-붙임2-안내-산업체-현장실습-참여-동의서-학부모-동의서-서식-안내-pptx",
@@ -1560,7 +1563,7 @@
         "fieldTraining",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-140762-3-서식-2025년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1590,7 +1593,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-145174-4-서식-2026년-개정-직업계고-현장실습-공통매뉴얼-서식모음집-hwp",
@@ -1620,7 +1623,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-134743-4-서식-2024년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1650,7 +1653,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-134917-0-붙임-2024-현장실습-매뉴얼-주요-변경사항-신구대조표-hwpx",
@@ -1680,7 +1683,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-127332-1-2-2023년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1710,7 +1713,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-employment-policy-6465-0-붙임1-2023학년도-현장실습-지원금-통합신청-사전신청-매뉴얼-학생용-pdf",
@@ -1740,7 +1743,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-employment-policy-6465-1-붙임2-2023학년도-현장실습-지원금-faq-pdf",
@@ -1770,7 +1773,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-6962-0-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf-pdf",
@@ -1800,7 +1803,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-6963-0-서식-2024년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1830,7 +1833,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-6961-0-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-한글-hwp",
@@ -1860,7 +1863,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-6961-1-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf-pdf",
@@ -1890,7 +1893,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-7578-0-서식-2026년-개정-직업계고-현장실습-공통매뉴얼-서식모음집-hwp",
@@ -1920,7 +1923,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-6958-0-2024년-개인정보활용동의서-서식-hwp",
@@ -1950,11 +1953,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-0-서식-중등-8-2-1-1-개별화",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-0-서식-중등-8-2-1-1-개별화교육계획서-예시안",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-697",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-0-서식-중등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -1970,7 +1973,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a8fb90325bde6830504297018769dbbe",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a8fb90325bde6830504297018769dbbe",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-0-서식-중등-8-2-1-1-개별화교육계획서-예시안.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-0-서식-중등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a8fb90325bde6830504297018769dbbe",
       "priority": 66,
       "tags": [
@@ -1980,11 +1983,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-1-서식-중등-8-2-1-2-개별화",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-1-서식-중등-8-2-1-2-개별화교육계획-요구-조사서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-697",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-1-서식-중등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2000,22 +2003,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=88cec1a953b68fc9a800bc3784c90367",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=88cec1a953b68fc9a800bc3784c90367",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-1-서식-중등-8-2-1-2-개별화교육계획-요구-조사서.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-1-서식-중등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=88cec1a953b68fc9a800bc3784c90367",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "개별화교육계획 - [서식-중등-8-2-1-2] 개별화교육계획 요구 조사서(예시안)",
         "경상북도교육청 학교지원종합자료실",
         "general",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-2-서식-중등-8-2-1-3-개인정",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-2-서식-중등-8-2-1-3-개인정보활용동의서-예시안",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-697",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-2-서식-중등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2024,27 +2026,29 @@
       "category": "privacyRecords",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì¤ë±-8-2-1-3 ê°ì¸ì ë³´íì©ëìì(ììì).hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b63f5880f4dd9f1dd5cdc493ff458113",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b63f5880f4dd9f1dd5cdc493ff458113",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-2-서식-중등-8-2-1-3-개인정보활용동의서-예시안.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-2-서식-중등-8-2-1-3-개인정보활용동의서-예시안.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b63f5880f4dd9f1dd5cdc493ff458113",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-2-서식-중등-8.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b63f5880f4dd9f1dd5cdc493ff458113",
       "priority": 50,
       "tags": [
         "개별화교육계획 - [서식-중등-8-2-1-3] 개인정보활용동의서(예시안)",
         "경상북도교육청 학교지원종합자료실",
         "privacyRecords",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-3-서식-중등-8-2-1-4-나이스",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-3-서식-중등-8-2-1-4-나이스-개별화교육계획-등록",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-697",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-3-서식-중등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2053,27 +2057,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì¤ë±-8-2-1-4 ëì´ì¤ ê°ë³íêµì¡ê³í ë±ë¡ ëìì(ììì).hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=50838fd642850c5fecf51c1029d60fb6",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=50838fd642850c5fecf51c1029d60fb6",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-3-서식-중등-8-2-1-4-나이스-개별화교육계획-등록.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-3-서식-중등-8-2-1-4-나이스-개별화교육계획-등록.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=50838fd642850c5fecf51c1029d60fb6",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-3-서식-중등-8.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=50838fd642850c5fecf51c1029d60fb6",
       "priority": 50,
       "tags": [
         "개별화교육계획 - [서식-중등-8-2-1-4] 나이스 개별화교육계획 등록 동의서(예시안)",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-4-서식-중등-8-2-1-5-개별화",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-4-서식-중등-8-2-1-5-개별화교육지원팀-협의회-관",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-697",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-4-서식-중등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2082,27 +2088,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì¤ë±-8-2-1-5 ê°ë³íêµì¡ì§ìí íìí ê´ë ¨ ìì(ììì).hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7b610fca3312301f06546ad10fd8ea2c",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7b610fca3312301f06546ad10fd8ea2c",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-4-서식-중등-8-2-1-5-개별화교육지원팀-협의회-관.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-4-서식-중등-8-2-1-5-개별화교육지원팀-협의회-관.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7b610fca3312301f06546ad10fd8ea2c",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-4-서식-중등-8.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7b610fca3312301f06546ad10fd8ea2c",
       "priority": 50,
       "tags": [
         "개별화교육계획 - [서식-중등-8-2-1-5] 개별화교육지원팀 협의회 관련 서식(예시안)",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-5-서식-중등-8-2-1-6-개별화",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-5-서식-중등-8-2-1-6-개별화교육계획-운영-자체-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-697",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-5-서식-중등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2111,27 +2119,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì¤ë±-8-2-1-6 ê°ë³íêµì¡ê³í ì´ì ìì²´ ì ê²í.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66d716100f0c05c78b1cbf5c5e44c64a",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66d716100f0c05c78b1cbf5c5e44c64a",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-5-서식-중등-8-2-1-6-개별화교육계획-운영-자체.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-5-서식-중등-8-2-1-6-개별화교육계획-운영-자체.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66d716100f0c05c78b1cbf5c5e44c64a",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16551-cntntsid-6979-5-서식-중등-8.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66d716100f0c05c78b1cbf5c5e44c64a",
       "priority": 50,
       "tags": [
         "개별화교육계획 - [서식-중등-8-2-1-6] 개별화교육계획 운영 자체 점검표",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15020-cntntsid-6796-0-서식-중등-6-12-3-1-정보",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15020-cntntsid-6796-0-서식-중등-6-12-3-1-정보보안-및-개인정보-보",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15020-cntntsid-679",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15020-cntntsid-6796-0-서식-중등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2147,7 +2157,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=48e32f3f571ca3c1b262020dcd6ec580",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=48e32f3f571ca3c1b262020dcd6ec580",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15020-cntntsid-6796-0-서식-중등-6-12-3-1-정보보안-및-개인정보-보.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15020-cntntsid-6796-0-서식-중등-6.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=48e32f3f571ca3c1b262020dcd6ec580",
       "priority": 66,
       "tags": [
@@ -2157,52 +2167,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-main-cm-cn",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-main-cm-cntnts-cntnts",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "개인정보 처리방침 - [별지 제1호 서식] 개인정보 열람, 정정 삭제, 처리정지 요구서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "privacyRecords",
-      "hierarchy": null,
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ë³ì§ ì 1í¸ ìì] ê°ì¸ì ë³´ ì´ë, ì ì  ì­ì , ì²ë¦¬ì ì§ ìêµ¬ì.hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=6f2fef8dae1c3a8d65accef37ec8e2a7",
-      "downloadUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=6f2fef8dae1c3a8d65accef37ec8e2a7",
-      "previewUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "editableUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=6f2fef8dae1c3a8d65accef37ec8e2a7",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-main-cm-cntnts-cntnts.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=6f2fef8dae1c3a8d65accef37ec8e2a7",
-      "priority": 66,
-      "tags": [
-        "개인정보 처리방침 - [별지 제1호 서식] 개인정보 열람, 정정 삭제, 처리정지 요구서",
-        "경상북도교육청 학교지원종합자료실",
-        "privacyRecords",
-        "바로사용",
-        "편집가능",
-        "개인정보 처리방침 - [별지 제2호 서식] 개인정보 위임장",
-        "개인정보 처리방침 - [별지 제3호 서식] 개인정보 열람등 조치 이의신청서",
-        "민원서식ㆍ편람 - 서식받기",
-        "staffLabor",
-        "민원서식ㆍ편람 - 정보공개 운영 매뉴얼",
-        "PDF미리보기",
-        "민원서식ㆍ편람 - 파일받기",
-        "민원서식ㆍ편람 - PDF 다운로드",
-        "정보공개 청구서 - 정보공개 운영 매뉴얼",
-        "정보공개 청구서 - 정보공개 청구서 서식 다운로드",
-        "정보공개 청구서 - PDF 다운로드"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14645-cntntsid-6663-0-서식-초등-4-1-4-1-개인정",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14645-cntntsid-6663-0-서식-초등-4-1-4-1-개인정보-보호-교육-자료",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14645-cntntsid-666",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14645-cntntsid-6663-0-서식-초등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2218,7 +2187,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=79bf8a7e98e7328c7891ba99e6b3bb24",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=79bf8a7e98e7328c7891ba99e6b3bb24",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14645-cntntsid-6663-0-서식-초등-4-1-4-1-개인정보-보호-교육-자료.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14645-cntntsid-6663-0-서식-초등-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=79bf8a7e98e7328c7891ba99e6b3bb24",
       "priority": 66,
       "tags": [
@@ -2228,11 +2197,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-0-서식-관리-12-4-1-1-민원",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-0-서식-관리-12-4-1-1-민원-응대-요령",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-710",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-0-서식-관리-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2248,7 +2217,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c19a7c7b46665d1c59b36b49a97f3860",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c19a7c7b46665d1c59b36b49a97f3860",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-0-서식-관리-12-4-1-1-민원-응대-요령.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-0-서식-관리-1.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c19a7c7b46665d1c59b36b49a97f3860",
       "priority": 66,
       "tags": [
@@ -2258,11 +2227,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-1-서식-관리-12-4-1-2-민원",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-1-서식-관리-12-4-1-2-민원편람",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-710",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-1-서식-관리-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2278,22 +2247,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fac37123bd76c48c714db2eb0278fe27",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fac37123bd76c48c714db2eb0278fe27",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-1-서식-관리-12-4-1-2-민원편람.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15894-cntntsid-7104-1-서식-관리-1.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fac37123bd76c48c714db2eb0278fe27",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "공직자 민원응대 매뉴얼 - [서식-관리-12-4-1-2] 민원편람",
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-0-서식-초등-8-2-2-1-다면평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-0-서식-초등-8-2-2-1-다면평가자-서약서-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-720",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-0-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2309,7 +2277,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba1d8f38c452b271f3105941b4c49b8",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba1d8f38c452b271f3105941b4c49b8",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-0-서식-초등-8-2-2-1-다면평가자-서약서-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-0-서식-초등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba1d8f38c452b271f3105941b4c49b8",
       "priority": 66,
       "tags": [
@@ -2319,11 +2287,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-1-서식-초등-8-2-2-2-교사-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-1-서식-초등-8-2-2-2-교사-자기실적평가표-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-720",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-1-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2339,22 +2307,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c58054d27a0f987db0eec584d0bf3ee",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c58054d27a0f987db0eec584d0bf3ee",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-1-서식-초등-8-2-2-2-교사-자기실적평가표-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-1-서식-초등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c58054d27a0f987db0eec584d0bf3ee",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "교사 다면평가 - [서식-초등-8-2-2-2] (교사)자기실적평가표(서식)",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-2-서식-초등-8-2-2-3-교감-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-2-서식-초등-8-2-2-3-교감-자기실적평가표-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-720",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-2-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2370,22 +2337,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f81daed2b823321e4ea7df8a802e3f88",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f81daed2b823321e4ea7df8a802e3f88",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-2-서식-초등-8-2-2-3-교감-자기실적평가표-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-2-서식-초등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f81daed2b823321e4ea7df8a802e3f88",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "교사 다면평가 - [서식-초등-8-2-2-3] (교감)자기실적평가표(서식)",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-3-서식-초등-8-2-2-4-다면평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-3-서식-초등-8-2-2-4-다면평가-정성-정량-기준표",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-720",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-3-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2401,22 +2367,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=828caae568c562ddcb49749301f34585",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=828caae568c562ddcb49749301f34585",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-3-서식-초등-8-2-2-4-다면평가-정성-정량-기준표.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-3-서식-초등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=828caae568c562ddcb49749301f34585",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "교사 다면평가 - [서식-초등-8-2-2-4] 다면평가(정성,정량)기준표(예시)",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-4-서식-초등-8-2-2-5-교사다",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-4-서식-초등-8-2-2-5-교사다면평가-시행-계획-내",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-720",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-4-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2432,91 +2397,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ce9ed4685d9da879ef36d86f04ad3cd9",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ce9ed4685d9da879ef36d86f04ad3cd9",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-4-서식-초등-8-2-2-5-교사다면평가-시행-계획-내.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14794-cntntsid-7206-4-서식-초등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ce9ed4685d9da879ef36d86f04ad3cd9",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "교사 다면평가 - [서식-초등-8-2-2-5] 교사다면평가 시행 계획(내부결재)",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acq",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "studentLife",
-      "hierarchy": null,
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-3-4-2]íìì¤ë¨ìë ¤ì  New-Startíë¡ê·¸ë¨ ì´ì ê³íì(ìµì¢1.7.).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
-      "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=83266fd7ee3e85eb622baac84628ef5f",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
-      "priority": 78,
-      "tags": [
-        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
-        "경상북도교육청 학교지원종합자료실",
-        "studentLife",
-        "바로사용",
-        "편집가능",
-        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-4]2023 학업중단숙려제 운영 기준",
-        "PDF미리보기",
-        "경력 평정 관련 규정 - 2024. 3. 1. 시행 각종 서식",
-        "general",
-        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-1]의무교육단계 미인정결석 학생 관리 기준",
-        "schoolViolenceSafety",
-        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-3]학업중단숙려제 New-Start프로그램 안내 가정통신문",
-        "보건실 운영 계획 - [서식-초등-5-1-1-1] 보건일지 서식(예시)",
-        "보건실 운영 계획 - [서식-초등—5-1-1-2] 보건실 비품대장 서식(예시)"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-0-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-0-서식-중등-4-1-1-1-학교규칙",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-1]학교규칙 운영메뉴얼(2022년)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "pdf",
-      "fileName": "[ìì-ì¤ë±-1-1-1] íêµê·ì¹ì´ìë©ë´ì¼.pdf",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6efa083a7ac240ded46925053cf2e849",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6efa083a7ac240ded46925053cf2e849",
-      "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6efa083a7ac240ded46925053cf2e849",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-0-서식-중등-4-1-1-1-학교규칙.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-0-서식-중등-4-1-1-1-학교규칙.docx",
-      "priority": 52,
-      "tags": [
-        "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-1]학교규칙 운영메뉴얼(2022년)",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "PDF"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-1-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-1-서식-중등-4-1-1-2-학교규칙",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cn",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2530,9 +2425,9 @@
       "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d4ab0d01682927eda5c5729436528437",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d4ab0d01682927eda5c5729436528437",
-      "previewUrl": "",
+      "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6efa083a7ac240ded46925053cf2e849",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d4ab0d01682927eda5c5729436528437",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-1-서식-중등-4-1-1-2-학교규칙.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d4ab0d01682927eda5c5729436528437",
       "priority": 66,
       "tags": [
@@ -2540,195 +2435,17 @@
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
         "바로사용",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-2-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-2-서식-중등-4-1-1-3-그린마일",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-3]그린마일리지 운영 계획",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-1-1-3]ê·¸ë¦°ë§ì¼ë¦¬ì§ ì´ì ê³í(ìµì¢1.7.).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=46dcedf5275e03504bf8c3c2baf658a6",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=46dcedf5275e03504bf8c3c2baf658a6",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=46dcedf5275e03504bf8c3c2baf658a6",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-2-서식-중등-4-1-1-3-그린마일.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=46dcedf5275e03504bf8c3c2baf658a6",
-      "priority": 50,
-      "tags": [
+        "편집가능",
+        "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-1]학교규칙 운영메뉴얼(2022년)",
+        "PDF미리보기",
         "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-3]그린마일리지 운영 계획",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "HWP",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-3-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-3-서식-중등-4-1-1-4-학교규칙",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-4]학교규칙(학생생활에관한사항) 자체점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-1-1-4]íêµê·ì¹(íììíìê´íì¬í­) ìì²´ì ê²í.hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbbde172c73304a5cf64d3c29e7b3245",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbbde172c73304a5cf64d3c29e7b3245",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbbde172c73304a5cf64d3c29e7b3245",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-3-서식-중등-4-1-1-4-학교규칙.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbbde172c73304a5cf64d3c29e7b3245",
-      "priority": 50,
-      "tags": [
         "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-4]학교규칙(학생생활에관한사항) 자체점검표",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "HWP",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-4-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-4-서식-중등-4-1-1-5-20-학",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-5]20○○학년도학교생활규정제·개정위원회구성",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-1-1-5]20ââíëëíêµìíê·ì ì Â·ê°ì ììíêµ¬ì±(ìµì¢1.7.).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0f9b06829a4b176108d42040e5c65554",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0f9b06829a4b176108d42040e5c65554",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0f9b06829a4b176108d42040e5c65554",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-4-서식-중등-4-1-1-5-20-학.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0f9b06829a4b176108d42040e5c65554",
-      "priority": 50,
-      "tags": [
         "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-5]20○○학년도학교생활규정제·개정위원회구성",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "HWP",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-5-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-5-서식-중등-4-1-1-6-제-차-",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-6]제○차 학생 생활규정 제·개정을 위한 의견 수렴 결과",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-1-1-6]ì âì°¨ íì ìíê·ì  ì Â·ê°ì ì ìí ìê²¬ ìë ´ ê²°ê³¼(ìµì¢1.7.).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=570e91ab098fc03bb7cb392e8be22458",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=570e91ab098fc03bb7cb392e8be22458",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=570e91ab098fc03bb7cb392e8be22458",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-5-서식-중등-4-1-1-6-제-차.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=570e91ab098fc03bb7cb392e8be22458",
-      "priority": 50,
-      "tags": [
         "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-6]제○차 학생 생활규정 제·개정을 위한 의견 수렴 결과",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "HWP",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-6-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-6-서식-중등-4-1-1-7-20-학",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-7]20○○학년도 제○차 학생생활규정 제·개정 협의회 결과",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-1-1-7]20ââíëë ì âì°¨ íììíê·ì  ì Â·ê°ì  íìí ê²°ê³¼(ìµì¢1.7.).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8b6b507cb42413621cfa668ef50fb601",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8b6b507cb42413621cfa668ef50fb601",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8b6b507cb42413621cfa668ef50fb601",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-6-서식-중등-4-1-1-7-20-학.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8b6b507cb42413621cfa668ef50fb601",
-      "priority": 50,
-      "tags": [
         "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-7]20○○학년도 제○차 학생생활규정 제·개정 협의회 결과",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "HWP",
-        "편집가능"
+        "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-8]20○○학년도학생선도위원회운영계획"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-7-서식-중등-4",
-      "sourceResourceId": "acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-7-서식-중등-4-1-1-8-20-학",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-8]20○○학년도학생선도위원회운영계획",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "staffLabor",
-      "hierarchy": null,
-      "description": "경상북도교육청 학생생활규정·학생선도위원회 운영 자료에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "[ìì-ì¤ë±-4-1-1-8]20ââíëëíìì ëììíì´ìê³í(ìµì¢.).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3f3d0089c4cc47c65d1073612bd55ff",
-      "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3f3d0089c4cc47c65d1073612bd55ff",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3f3d0089c4cc47c65d1073612bd55ff",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-studentguidancerule-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14937-cntntsid-6600-7-서식-중등-4-1-1-8-20-학.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3f3d0089c4cc47c65d1073612bd55ff",
-      "priority": 50,
-      "tags": [
-        "규칙과 질서가 있는 학교문화 개선 - [서식-중등-4-1-1-8]20○○학년도학생선도위원회운영계획",
-        "경상북도교육청 학교지원종합자료실",
-        "staffLabor",
-        "바로사용",
-        "HWP",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-field-training-7314-0-서식-기업현장교사-자격-확인서-hwp",
@@ -2758,11 +2475,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-789864-0-코로나바이러스감염증-19-대응-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-789864-0-코로나바이러스감염증-19-대응-지침-지자체용-제9-",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-78986",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-789864-0-코로나바이러스",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2778,7 +2495,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_789864/doc_523e0751-f534-4a59-8fa6-9a216d6fc9931594876448230.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_789864/doc_523e0751-f534-4a59-8fa6-9a216d6fc9931594876448230.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-789864-0-코로나바이러스감염증-19-대응-지침-지자체용-제9.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-789864-0-코로나바이러스.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_789864/doc_523e0751-f534-4a59-8fa6-9a216d6fc9931594876448230.hwp",
       "priority": 66,
       "tags": [
@@ -2788,11 +2505,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-786296-0-코로나바이러스감염증-19-대응-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-786296-0-코로나바이러스감염증-19-대응-지침-지자체용-제9판",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-78629",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-786296-0-코로나바이러스",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2808,7 +2525,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_786296/doc_e0b35bbd-f8f9-4b62-81ad-1e511a5ef2371593399126597.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_786296/doc_e0b35bbd-f8f9-4b62-81ad-1e511a5ef2371593399126597.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-786296-0-코로나바이러스감염증-19-대응-지침-지자체용-제9판.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-786296-0-코로나바이러스.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_786296/doc_e0b35bbd-f8f9-4b62-81ad-1e511a5ef2371593399126597.hwp",
       "priority": 66,
       "tags": [
@@ -2818,11 +2535,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-787710-1-코로나바이러스감염증-19-대응-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-787710-1-코로나바이러스감염증-19-대응-지침-지자체용-제9판",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-78771",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-787710-1-코로나바이러스",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2838,7 +2555,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_787710/doc_77cbb028-a3c9-47c8-b520-3188e4e5ee491593994269545.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_787710/doc_77cbb028-a3c9-47c8-b520-3188e4e5ee491593994269545.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-787710-1-코로나바이러스감염증-19-대응-지침-지자체용-제9판.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-health-response-787710-1-코로나바이러스.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_2885/ntt_787710/doc_77cbb028-a3c9-47c8-b520-3188e4e5ee491593994269545.hwp",
       "priority": 52,
       "tags": [
@@ -2848,11 +2565,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14842-cntntsid-6381-0-2026-중등-방과후학교-길라잡",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14842-cntntsid-6381-0-2026-중등-방과후학교-길라잡이-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14842-cntntsid-638",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14842-cntntsid-6381-0-2026-중등",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2868,7 +2585,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa1eb2fe8afd9143e8e287c1b28a7351",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa1eb2fe8afd9143e8e287c1b28a7351",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14842-cntntsid-6381-0-2026-중등-방과후학교-길라잡이-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14842-cntntsid-6381-0-2026-중등.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa1eb2fe8afd9143e8e287c1b28a7351",
       "priority": 72,
       "tags": [
@@ -2878,11 +2595,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-1-2026-중등-방과후학교-운영-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-1-2026-중등-방과후학교-운영-길라잡이-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-708",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-1-2026-중등",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2898,7 +2615,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa1eb2fe8afd9143e8e287c1b28a7351",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa1eb2fe8afd9143e8e287c1b28a7351",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-1-2026-중등-방과후학교-운영-길라잡이-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-1-2026-중등.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa1eb2fe8afd9143e8e287c1b28a7351",
       "priority": 72,
       "tags": [
@@ -2908,11 +2625,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-0-2026-초등-돌봄교육-운영-길",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-0-2026-초등-돌봄교육-운영-길라잡이-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-708",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-0-2026-초등",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2921,27 +2638,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "(ë¶ì7) 2026 ì´ë±ëë´êµì¡(ëë´íêµ) ì´ì ê¸¸ë¼ì¡ì´_ììí¸.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=181cb71afd4def2a13b5ab4217a27926",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=181cb71afd4def2a13b5ab4217a27926",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-0-2026-초등-돌봄교육-운영-길라잡이-서식.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-0-2026-초등-돌봄교육-운영-길라잡이-서식.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=181cb71afd4def2a13b5ab4217a27926",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15195-cntntsid-7084-0-2026-초등.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=181cb71afd4def2a13b5ab4217a27926",
       "priority": 56,
       "tags": [
         "방과후학교 회계 관리 - 2026 초등 돌봄교육 운영 길라잡이 서식",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-0-서식-초등-5-3-1-1-보건교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-0-서식-초등-5-3-1-1-보건교육-운영계획-예시",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-695",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-0-서식-초등-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2957,7 +2676,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-0-서식-초등-5-3-1-1-보건교육-운영계획-예시.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-0-서식-초등-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
       "priority": 66,
       "tags": [
@@ -2967,11 +2686,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-1-서식-초등-5-3-1-2-학생-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-1-서식-초등-5-3-1-2-학생-건강증진-프로그램-계",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-695",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-1-서식-초등-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -2987,22 +2706,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-1-서식-초등-5-3-1-2-학생-건강증진-프로그램-계.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-1-서식-초등-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-2] 학생 건강증진 프로그램 계획(예시)",
         "경상북도교육청 학교지원종합자료실",
         "schoolViolenceSafety",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-2-서식-초등-5-3-1-3-유인물",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-2-서식-초등-5-3-1-3-유인물-및-홍보-교육자료-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-695",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-2-서식-초등-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3018,22 +2736,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-2-서식-초등-5-3-1-3-유인물-및-홍보-교육자료.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-2-서식-초등-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-3] 유인물 및 홍보 교육자료(예시)",
         "경상북도교육청 학교지원종합자료실",
         "schoolViolenceSafety",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-0-서식-관리-7-1-1-1-복무-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-0-서식-관리-7-1-1-1-복무-보고-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-706",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-0-서식-관리-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3049,22 +2766,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-0-서식-관리-7-1-1-1-복무-보고-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-0-서식-관리-7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
-      "priority": 62,
+      "priority": 78,
       "tags": [
         "복무 관리 사항 - [서식-관리-7-1-1-1] 복무 보고 서식",
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-1-서식-관리-7-1-1-2-복무-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-1-서식-관리-7-1-1-2-복무-관리-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-706",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-1-서식-관리-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3080,22 +2796,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-1-서식-관리-7-1-1-2-복무-관리-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-1-서식-관리-7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
-      "priority": 62,
+      "priority": 78,
       "tags": [
         "복무 관리 사항 - [서식-관리-7-1-1-2] 복무 관리 서식",
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-2-서식-관리-7-1-1-3-유연근",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-2-서식-관리-7-1-1-3-유연근무제-서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-706",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-2-서식-관리-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3111,22 +2826,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-2-서식-관리-7-1-1-3-유연근무제-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-2-서식-관리-7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
-      "priority": 62,
+      "priority": 78,
       "tags": [
         "복무 관리 사항 - [서식-관리-7-1-1-3] 유연근무제 서식",
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-3-서식-관리-7-1-1-4-개정-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-3-서식-관리-7-1-1-4-개정-주요-내용-2023",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-706",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-3-서식-관리-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3142,7 +2856,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-3-서식-관리-7-1-1-4-개정-주요-내용-2023.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-3-서식-관리-7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
       "priority": 81,
       "tags": [
@@ -3152,11 +2866,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6-1-2-1-임신기",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6-1-2-1-임신기-근로시간-단축-신청",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-647",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3172,8 +2886,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=45a31e89fc8b6f8f243e194d32762608",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6-1-2-1-임신기-근로시간-단축-신청.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6-1-2-1-임신기-근로시간-단축-신청.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6.docx",
       "priority": 62,
       "tags": [
         "복무관리 - [서식-행정-6-1-2-1] 임신기 근로시간 단축 신청서",
@@ -3181,11 +2895,11 @@
         "staffLabor",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6-1-2-2-육아기",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6-1-2-2-육아기-근로시간-단축-신청",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-647",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3201,8 +2915,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbf7c74d522407c6cd881687bac1da77",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6-1-2-2-육아기-근로시간-단축-신청.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6-1-2-2-육아기-근로시간-단축-신청.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6.docx",
       "priority": 62,
       "tags": [
         "복무관리 - [서식-행정-6-1-2-2] 육아기 근로시간 단축 신청서",
@@ -3210,11 +2924,11 @@
         "staffLabor",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6-1-2-3-가족돌",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6-1-2-3-가족돌봄-등을-위한-근로시",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-647",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3230,8 +2944,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=80cbd03d69a1a2dedec8c191b3a5602c",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6-1-2-3-가족돌봄-등을-위한-근로시.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6-1-2-3-가족돌봄-등을-위한-근로시.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6.docx",
       "priority": 62,
       "tags": [
         "복무관리 - [서식-행정-6-1-2-3] 가족돌봄 등을 위한 근로시간 단축 신청서",
@@ -3239,11 +2953,11 @@
         "staffLabor",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-0-서식-유-3-3-1-1-봄-꽃-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-0-서식-유-3-3-1-1-봄-꽃-놀이-체험학습-기안",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-0-서식-유-3-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3259,7 +2973,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f6dd9c515ac901605ed5afb748a50c08",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f6dd9c515ac901605ed5afb748a50c08",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-0-서식-유-3-3-1-1-봄-꽃-놀이-체험학습-기안.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-0-서식-유-3.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f6dd9c515ac901605ed5afb748a50c08",
       "priority": 66,
       "tags": [
@@ -3269,11 +2983,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-1-서식-유-3-3-1-2-봄-꽃-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-1-서식-유-3-3-1-2-봄-꽃-놀이-체험학습-사전답",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-1-서식-유-3-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3282,27 +2996,29 @@
       "category": "studentLife",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-ì -3-3-1-2] ë´ ê½ ëì´ ì²´ííìµ ì¬ì ëµì¬ ê¸°ì.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b41f49c585a9cb223ffacf9f84b0bb8c",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b41f49c585a9cb223ffacf9f84b0bb8c",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-1-서식-유-3-3-1-2-봄-꽃-놀이-체험학습-사전답.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-1-서식-유-3-3-1-2-봄-꽃-놀이-체험학습-사전답.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b41f49c585a9cb223ffacf9f84b0bb8c",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-1-서식-유-3.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b41f49c585a9cb223ffacf9f84b0bb8c",
       "priority": 50,
       "tags": [
         "봄 꽃 놀이 - [서식-유-3-3-1-2] 봄 꽃 놀이 체험학습 사전답사 기안",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-2-서식-유-3-3-1-3-봄-꽃-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-2-서식-유-3-3-1-3-봄-꽃-놀이-체험학습-사전답",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-2-서식-유-3-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3311,27 +3027,29 @@
       "category": "studentLife",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-ì -3-3-1-3] ë´ ê½ ëì´ ì²´ííìµ ì¬ì ëµì¬ ê²°ê³¼ ë³´ê³ ì.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ec07f06f08ee4bc625b3c296f1b99b2b",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ec07f06f08ee4bc625b3c296f1b99b2b",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-2-서식-유-3-3-1-3-봄-꽃-놀이-체험학습-사전답.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-2-서식-유-3-3-1-3-봄-꽃-놀이-체험학습-사전답.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ec07f06f08ee4bc625b3c296f1b99b2b",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-2-서식-유-3.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ec07f06f08ee4bc625b3c296f1b99b2b",
       "priority": 50,
       "tags": [
         "봄 꽃 놀이 - [서식-유-3-3-1-3] 봄 꽃 놀이 체험학습 사전답사 결과 보고서",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-3-서식-유-3-3-1-4-봄-꽃-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-3-서식-유-3-3-1-4-봄-꽃-놀이-체험학습-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-3-서식-유-3-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3340,27 +3058,29 @@
       "category": "studentLife",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-ì -3-3-1-4] ë´ ê½ ëì´ ì²´ííìµ ê³í.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3adcfe091f89aec0e8f7ef221bee0fd9",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3adcfe091f89aec0e8f7ef221bee0fd9",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-3-서식-유-3-3-1-4-봄-꽃-놀이-체험학습-계획.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-3-서식-유-3-3-1-4-봄-꽃-놀이-체험학습-계획.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3adcfe091f89aec0e8f7ef221bee0fd9",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-3-서식-유-3.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3adcfe091f89aec0e8f7ef221bee0fd9",
       "priority": 50,
       "tags": [
         "봄 꽃 놀이 - [서식-유-3-3-1-4] 봄 꽃 놀이 체험학습 계획",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-4-서식-유-3-3-1-5-봄-꽃-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-4-서식-유-3-3-1-5-봄-꽃-놀이-체험학습-안내장",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-4-서식-유-3-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3369,23 +3089,25 @@
       "category": "studentLife",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-ì -3-3-1-5] ë´ ê½ ëì´ ì²´ííìµ ìë´ì¥.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7eb789643a91b767de97c42a1aa9d81e",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7eb789643a91b767de97c42a1aa9d81e",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-4-서식-유-3-3-1-5-봄-꽃-놀이-체험학습-안내장.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-4-서식-유-3-3-1-5-봄-꽃-놀이-체험학습-안내장.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7eb789643a91b767de97c42a1aa9d81e",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20851-cntntsid-8621-4-서식-유-3.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7eb789643a91b767de97c42a1aa9d81e",
       "priority": 50,
       "tags": [
         "봄 꽃 놀이 - [서식-유-3-3-1-5] 봄 꽃 놀이 체험학습 안내장",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-65389-0-붙임-2022학년도-현장실습-지원금-사전신청-매뉴얼-최종-pdf",
@@ -3415,7 +3137,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-134743-1-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-한글-hwp",
@@ -3445,7 +3167,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-134743-0-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf-pdf",
@@ -3475,7 +3197,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-134743-3-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-한글-hwp",
@@ -3505,7 +3227,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-134743-2-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf-pdf",
@@ -3535,7 +3257,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-hifive-education-library-46051-0-붙임2-실습기업-수정-기능-이용-매뉴얼-pdf",
@@ -3565,7 +3287,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-588219-1-서식-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-hwp",
@@ -3595,7 +3317,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1560985-0-16-디지털-성폭력-및-딥페이크등-예방교육자료-제작-최종-보고서-제출-pdf",
@@ -3625,7 +3347,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1525064-0-2024년-사건통보서-및-재발방지대책-제출-서식-hwp",
@@ -3655,7 +3377,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-school-violence-1548192-1-2025-학교폭력-사안처리-세부설명-a-to-z-서식모음집-hwpx",
@@ -3685,7 +3407,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1575631-0-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
@@ -3715,7 +3437,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1562027-1-단계별-관련-서식-2025개정판-학교내성희롱성폭력사안대응업무안내서-hwpx",
@@ -3745,7 +3467,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-583659-1-성희롱-성폭력-사안처리지원단-외부지원-신청서-hwp",
@@ -3775,7 +3497,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1575631-1-성희롱성폭력-사안발생-미-통보-동의서-서식-hwpx",
@@ -3805,7 +3527,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1544100-0-여성가족부-성폭력방지과-번-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
@@ -3835,7 +3557,7 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-cbe-sexual-awareness-1541549-1-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-단계별-관련-서식-hwp",
@@ -3865,11 +3587,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14656-cntntsid-6863-0-서식-초등-4-4-3-1-인터넷",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14656-cntntsid-6863-0-서식-초등-4-4-3-1-인터넷-스마트폰-이용습관-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14656-cntntsid-686",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14656-cntntsid-6863-0-서식-초등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3885,7 +3607,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=278dc3f00b19f618c46ba7798be415fd",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=278dc3f00b19f618c46ba7798be415fd",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14656-cntntsid-6863-0-서식-초등-4-4-3-1-인터넷-스마트폰-이용습관.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14656-cntntsid-6863-0-서식-초등-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=278dc3f00b19f618c46ba7798be415fd",
       "priority": 66,
       "tags": [
@@ -3895,11 +3617,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14589-cntntsid-6597-0-서식-교무학사-3-1-1-1-아",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14589-cntntsid-6597-0-서식-교무학사-3-1-1-1-아동학대체크리스트",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14589-cntntsid-659",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14589-cntntsid-6597-0-서식-교무학사",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3915,7 +3637,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=33dd76177ac6416820c2b8c3d84cc230",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=33dd76177ac6416820c2b8c3d84cc230",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14589-cntntsid-6597-0-서식-교무학사-3-1-1-1-아동학대체크리스트.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14589-cntntsid-6597-0-서식-교무학사.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=33dd76177ac6416820c2b8c3d84cc230",
       "priority": 66,
       "tags": [
@@ -3925,11 +3647,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -3943,9 +3665,9 @@
       "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbbc829dd0cd5617d9ac75d6088f5faa",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbbc829dd0cd5617d9ac75d6088f5faa",
-      "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9c8507b290c3eb9553ac813897be0efa",
+      "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=36fbe45170e7fb6665e1afd65ae37d29",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbbc829dd0cd5617d9ac75d6088f5faa",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntn.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbbc829dd0cd5617d9ac75d6088f5faa",
       "priority": 84,
       "tags": [
@@ -3954,22 +3676,22 @@
         "schoolViolenceSafety",
         "바로사용",
         "편집가능",
-        "미인정 유학 학생의 학적 처리 - [서식-초등-1-11-2-2] 2026 초등학교 학적 업무 매뉴얼 서식",
-        "studentLife",
-        "미인정 유학 학생의 학적 처리 - [서식-초등-1-11-2-1]2026 초등학교 학적 업무 매뉴얼",
-        "방과후과정 운영 - [서식-유-4-1-1-26]2026학년도 유치원 교육과정 운영 지원 및 방과후 과정 운영 내실화 계획",
-        "schoolAdmin",
         "방과후학교 업무 흐름(개인위탁) - 2026 중등 방과후학교 길라잡이 서식",
+        "schoolAdmin",
+        "미인정 유학 학생의 학적 처리 - [서식-초등-1-11-2-1]2026 초등학교 학적 업무 매뉴얼",
+        "studentLife",
+        "미인정 유학 학생의 학적 처리 - [서식-초등-1-11-2-2] 2026 초등학교 학적 업무 매뉴얼 서식",
+        "방과후과정 운영 - [서식-유-4-1-1-26]2026학년도 유치원 교육과정 운영 지원 및 방과후 과정 운영 내실화 계획",
         "생활기록부 - [서식-유-2-3-12]2026 유치원생활기록부 기재요령(배포본)",
         "생활기록부 - [서식-유-2-3-13]2026 유치원생활기록부 작성 현장지원 자료",
         "안전하고 행복한 학교 - [서식-중등-4-4-1-1] 2026년 학교안전사고 예방 지역계획",
         "영재학급 운영 평가 - [서식-초등-4-8-4-1] 2026학년도 영재교육기관 각종 서식",
         "예산 관리 - [서식-관리-4-1-1] 2026학년도 공립학교회계 예산편성 기본지침",
-        "PDF미리보기",
         "장학의 실제 및 평가 - [서식-초등-2-11-2-1] 2026학년도 초등 현장 맞춤형 장학 현황 제출 서식",
         "장학의 실제 및 평가 - [서식-초등-2-11-2-4] 2026학년도 초등 현장 맞춤형 장학 기본 계획",
         "전출학생 학적 처리 - 2026학년도 학적 업무 매뉴얼(한글파일 서식 포함)",
         "학교 평가 - [서식-관리-2-2-1-2] 2026 학교평가 길라잡이(중등)",
+        "PDF미리보기",
         "학교 평가 - [서식-관리-2-2-1-3] 2026 학교평가 길라잡이(중등)",
         "학교 평가 - [서식1] 2026 학교평가 길라잡이(중등)",
         "학교교육과정분석 및 평가계획 수립 - [서식-초등-2-3-1-4] - 2026학년도 초등 과정중심 평가(관련 서식)",
@@ -4055,6 +3777,9 @@
         "개인정보 보호 업무 - [서식-중등-6-13-1-5] 공문서 처리 관련 유의사항(개인정보 및 민감정보 공개, 업무 비관련자 공람)",
         "개인정보 보호 업무 - [서식-중등-6-13-1-6] 개인정보파일 (등록, 변경등록) 신청서",
         "개인정보 보호 업무 - [서식-중등-6-13-1-8] 개인정보처리방침(홈페이지탑재) 관리 매뉴얼",
+        "개인정보 처리방침 - [별지 제1호 서식] 개인정보 열람, 정정 삭제, 처리정지 요구서",
+        "개인정보 처리방침 - [별지 제2호 서식] 개인정보 위임장",
+        "개인정보 처리방침 - [별지 제3호 서식] 개인정보 열람등 조치 이의신청서",
         "개인정보 처리방침 - [서식-초등-4-1-2-1] 학교 개인정보처리방침 관리 매뉴얼",
         "개인정보 처리방침 - [서식-초등-4-1-2-3] 개인정보 처리방침 작성지침",
         "개인정보 파일 등록 - [서식-초등-4-1-1-1] 각 급 학교 개인정보 수집업무 길잡이(초등용)",
@@ -4101,6 +3826,10 @@
         "긴급 돌봄 - [서식-유-4-3-2-4] 유치원 긴급돌봄 비상연락망",
         "다면평가 - [서식-관리-6-3-1-1] 다면 평가 추진 절차",
         "민원 응대 요령 - [서식-관리-11-9-1-1] 특별민원 29개 유형 대응 매뉴얼(예시)",
+        "민원서식ㆍ편람 - 서식받기",
+        "민원서식ㆍ편람 - 정보공개 운영 매뉴얼",
+        "민원서식ㆍ편람 - 파일받기",
+        "민원서식ㆍ편람 - PDF 다운로드",
         "방과후 특기・적성교육 - [서식-중등-8-4-2-1] 특수교육대상학생 방과후학교 신청 관련 보호자 확인서",
         "방과후 특기・적성교육 - [서식-중등-8-4-2-2] 특수교육대상학생 방과후 특기적성교육 연간계획서",
         "방과후 특기・적성교육 - [서식-중등-8-4-2-3] 특수교육대상학생 방과후 특기적성교육 제공일지 및 출석부",
@@ -4249,6 +3978,9 @@
         "전입학생 학적 처리 - [서식-초등-1-9-1-2] 전입생 학반 배치 학교 내규 및 관련 서식(예시)",
         "전입학생 학적 처리 - [서식-초등-1-9-1-3] 학생정서·행동특성검사 요청 기안문",
         "전입학생 학적 처리 - 학적업무 관련서식",
+        "정보공개 청구서 - 정보공개 운영 매뉴얼",
+        "정보공개 청구서 - 정보공개 청구서 서식 다운로드",
+        "정보공개 청구서 - PDF 다운로드",
         "정원외 학적 관리 - [서식-초등-1-8-2-1] 정원 외 학적관리 기안문",
         "정원외 학적 관리 - [서식-초등-1-8-2-2] 의무교육 관리 대장",
         "정원외 학적 관리 - [서식-초등-1-8-2-3] 의무교육 관리 대장(유예·면제·정원 외 관리)",
@@ -4388,6 +4120,7 @@
         "학적관리(중학교 전・편입학) - [서식-중등-1-10-1-5] 귀국자 편입학 원서",
         "학적관리(중학교 전・편입학) - [서식-중등-1-10-1-6] 귀국학생의 재취학에 따른 조기진급,졸업,진학평가위원회 협의결과",
         "학적관리(중학교 전・편입학) - [서식-중등-1-10-1-7] 중학교 학교폭력 가해학생 전학 서류(예시)",
+        "행정심판 - 법률상담신청서 양식 다운로드",
         "현장체험학습 계획 - [서식-중등-4-12-2-1]수학여행 실시 기본 계획(예시)",
         "현장체험학습 계획 - [서식-중등-4-12-2-2]수학여행 사전 수요 조사 가정통신문(예시)",
         "현장체험학습 계획 - [서식-중등-4-12-2-3]현장체험학습 가정통신문(예시)",
@@ -4422,11 +4155,11 @@
         "휴가 - [서식-초등-8-5-2-4] 공무 국외 출장 관련 서식",
         "휴직자 복무관리 - [서식-행정-2-3-2-1] 휴직자 복무상황 신고서"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-0-서식-유-4-3-1-1-엄마품돌",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-0-서식-유-4-3-1-1-엄마품돌봄-운영-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-0-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4442,22 +4175,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-0-서식-유-4-3-1-1-엄마품돌봄-운영-계획.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-0-서식-유-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "엄마품 돌봄 - [서식-유-4-3-1-1] 엄마품돌봄 운영 계획",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4-3-1-2-엄마품-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4-3-1-2-엄마품-돌봄-신청서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4466,27 +4198,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-ì -4-3-1-2] ìë§í ëë´ ì ì²­ì.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4-3-1-2-엄마품-돌봄-신청서.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4-3-1-2-엄마품-돌봄-신청서.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
       "priority": 50,
       "tags": [
         "엄마품 돌봄 - [서식-유-4-3-1-2] 엄마품 돌봄 신청서",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-2-서식-유-4-3-1-3-엄마품돌",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-2-서식-유-4-3-1-3-엄마품돌봄-비상연락망",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-2-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4502,22 +4236,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-2-서식-유-4-3-1-3-엄마품돌봄-비상연락망.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-2-서식-유-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "엄마품 돌봄 - [서식-유-4-3-1-3] 엄마품돌봄 비상연락망",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-3-서식-유-4-3-1-4-엄마품돌",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-3-서식-유-4-3-1-4-엄마품돌봄-운영-및-귀가일지",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-3-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4533,22 +4266,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-3-서식-유-4-3-1-4-엄마품돌봄-운영-및-귀가일지.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-3-서식-유-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "엄마품 돌봄 - [서식-유-4-3-1-4] 엄마품돌봄 운영 및 귀가일지",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-4-서식-유-4-3-1-5-엄마품돌",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-4-서식-유-4-3-1-5-엄마품돌봄-근무상황부",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-4-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4564,22 +4296,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-4-서식-유-4-3-1-5-엄마품돌봄-근무상황부.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-4-서식-유-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "엄마품 돌봄 - [서식-유-4-3-1-5] 엄마품돌봄 근무상황부",
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-5-서식-유-4-3-1-6-2026",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-5-서식-유-4-3-1-6-2026학년도-돌봄유치원-운",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-862",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-5-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4595,7 +4326,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-5-서식-유-4-3-1-6-2026학년도-돌봄유치원-운.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-5-서식-유-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
       "priority": 72,
       "tags": [
@@ -4605,11 +4336,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14890-cntntsid-6462-0-서식-중1-2-1-1-연간-교수",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14890-cntntsid-6462-0-서식-중1-2-1-1-연간-교수-학습활동-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14890-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14890-cntntsid-6462-0-서식-중1-2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4625,7 +4356,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3774d082b5e15ab7e113d45fc629a0f",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3774d082b5e15ab7e113d45fc629a0f",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14890-cntntsid-6462-0-서식-중1-2-1-1-연간-교수-학습활동-계획.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14890-cntntsid-6462-0-서식-중1-2.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b3774d082b5e15ab7e113d45fc629a0f",
       "priority": 66,
       "tags": [
@@ -4635,11 +4366,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-0-서식-초등-6-6-1-1-개인별",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-0-서식-초등-6-6-1-1-개인별상담카드",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-0-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4655,7 +4386,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-0-서식-초등-6-6-1-1-개인별상담카드.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-0-서식-초등-6.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
       "priority": 66,
       "tags": [
@@ -4665,11 +4396,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6-6-1-2-식습관",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6-6-1-2-식습관조사",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4678,27 +4409,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì´ë±-6-6-1-2.ììµê´ì¡°ì¬.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6-6-1-2-식습관조사.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6-6-1-2-식습관조사.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
       "priority": 50,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-2] 식습관조사",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6-6-1-3-운동습",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6-6-1-3-운동습관조사",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4707,27 +4440,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì´ë±-6-6-1-3.ì´ëìµê´ì¡°ì¬.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6-6-1-3-운동습관조사.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6-6-1-3-운동습관조사.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
       "priority": 50,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-3] 운동습관조사",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6-6-1-4-행동습",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6-6-1-4-행동습관조사",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4736,27 +4471,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì´ë±-6-6-1-4.íëìµê´ì¡°ì¬.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6-6-1-4-행동습관조사.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6-6-1-4-행동습관조사.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
       "priority": 50,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-4] 행동습관조사",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6-6-1-5-감정과",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6-6-1-5-감정과-식품섭취에-대한-조",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4765,27 +4502,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì´ë±-6-6-1-5.ê°ì ê³¼ ìíì­ì·¨ì ëí ì¡°ì¬.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6-6-1-5-감정과-식품섭취에-대한-조.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6-6-1-5-감정과-식품섭취에-대한-조.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
       "priority": 50,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-5] 감정과 식품섭취에 대한 조사",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-5-서식-초등-6-6-1-6-가족-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-5-서식-초등-6-6-1-6-가족-식습관-조사",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-5-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4801,22 +4540,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-5-서식-초등-6-6-1-6-가족-식습관-조사.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-5-서식-초등-6.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-6] 가족 식습관 조사",
         "경상북도교육청 학교지원종합자료실",
         "general",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6-6-1-7-개인별",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6-6-1-7-개인별상담카드개인별-상담자",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4825,27 +4563,29 @@
       "category": "general",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "ìì-ì´ë±-6-6-1-7.ê°ì¸ë³ ìë´ì ì¹´ë(íì).hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6-6-1-7-개인별상담카드개인별-상담자.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6-6-1-7-개인별상담카드개인별-상담자.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
       "priority": 50,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-7] 개인별상담카드개인별 상담자 카드(학생)",
         "경상북도교육청 학교지원종합자료실",
         "general",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-7-서식-초등-6-6-1-8-월-상",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-7-서식-초등-6-6-1-8-월-상담기록부",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-717",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-7-서식-초등-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4861,22 +4601,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-7-서식-초등-6-6-1-8-월-상담기록부.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-7-서식-초등-6.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "영양상담의 계획 - [서식-초등–6-6-1-8] ( )월 상담기록부",
         "경상북도교육청 학교지원종합자료실",
         "privacyRecords",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14820-cntntsid-7250-0-서식-초등-8-8-1-1-202",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14820-cntntsid-7250-0-서식-초등-8-8-1-1-2026-영어회화전문강사-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14820-cntntsid-725",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14820-cntntsid-7250-0-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4893,7 +4632,7 @@
       "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=542e1540ef7e941ece92264243d8f3b8",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=542e1540ef7e941ece92264243d8f3b8",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14820-cntntsid-7250-0-서식-초등-8-8-1-1-2026-영어회화전문강사.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14820-cntntsid-7250-0-서식-초등-8.docx",
       "priority": 68,
       "tags": [
         "영어회화전문강사 관리 - [서식-초등-8-8-1-1] 2026 영어회화전문강사 업무편람",
@@ -4902,11 +4641,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-6443-0-서식-유-2-4-1-1-영역별-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-6443-0-서식-유-2-4-1-1-영역별-유아-평가지",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-644",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-6443-0-서식-유-2-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4922,7 +4661,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-6443-0-서식-유-2-4-1-1-영역별-유아-평가지.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-6443-0-서식-유-2.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
       "priority": 66,
       "tags": [
@@ -4932,11 +4671,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-1283157-0-붙임-2023년도-학교운영위",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-1283157-0-붙임-2023년도-학교운영위원회-운영계획-발송-",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-1283",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-1283157-0-붙임-20",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4952,7 +4691,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1901/ntt_1283157/doc_af7evfa0e=24v3a=41v17=a1v5a=8960v8407v57c4_v9771.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1901/ntt_1283157/doc_af7evfa0e=24v3a=41v17=a1v5a=8960v8407v57c4_v9771.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-1283157-0-붙임-2023년도-학교운영위원회-운영계획-발송.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-1283157-0-붙임-20.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1901/ntt_1283157/doc_af7evfa0e=24v3a=41v17=a1v5a=8960v8407v57c4_v9771.hwp",
       "priority": 69,
       "tags": [
@@ -4962,11 +4701,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-student-life-1627082-0-붙임-1-학교-내-성희롱성폭력-사안처리-안내서-pdf",
-      "sourceResourceId": "acquisition-harvest-gbe-student-life-1627082-0-붙임-1-학교-내-성희롱성폭력-사안처리-안내서-pdf",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-student-life-1627082-0-붙임-1-학교-내-성희롱성폭력-사안처리-안내서-pdf",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-student-life-1627082-0-붙임-1-학교-내-성희롱성폭력-사안처리-안내서-pdf",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -4983,7 +4722,7 @@
       "previewUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1627082/doc_1c5ev8f22=18vea=43vff=88v36=f1b0vb8a8v2aaa_v6612.pdf",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1627082/doc_1c5ev8f22=18vea=43vff=88v36=f1b0vb8a8v2aaa_v6612.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-student-life-1627082-0-붙임-1-학교-내-성희롱성폭력-사안처리-안내서-pdf.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-student-life-1627082-0-붙임-1-학교-내-성희롱성폭력-사안처리-안내서-pdf.docx",
       "priority": 62,
       "tags": [
         "자료실 - [붙임 1] 학교 내 성희롱성폭력 사안처리 안내서",
@@ -4992,11 +4731,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1285472-0-붙임1-교사용-학생-자살-징후-체크",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1285472-0-붙임1-교사용-학생-자살-징후-체크리스트-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1285472-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1285472-0-붙임1-교사용-학",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5012,7 +4751,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1285472-0-붙임1-교사용-학생-자살-징후-체크리스트-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1285472-0-붙임1-교사용-학.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
       "priority": 66,
       "tags": [
@@ -5022,11 +4761,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-772142-0-붙임1-교육자료-학교운영위원회",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-772142-0-붙임1-교육자료-학교운영위원회-온라인시스템-이용방",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-7721",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-772142-0-붙임1-교육",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5042,7 +4781,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1901/ntt_772142/doc_b4d67b48-caed-4cdf-8c46-282221c1c6cd1584424577107.pptx",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1901/ntt_772142/doc_b4d67b48-caed-4cdf-8c46-282221c1c6cd1584424577107.pptx",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-772142-0-붙임1-교육자료-학교운영위원회-온라인시스템-이용방.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-committee-772142-0-붙임1-교육.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1901/ntt_772142/doc_b4d67b48-caed-4cdf-8c46-282221c1c6cd1584424577107.pptx",
       "priority": 66,
       "tags": [
@@ -5052,11 +4791,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-909735-1-2021학년도-수학여행-수련활동-등-현장",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-909735-1-2021학년도-수학여행-수련활동-등-현장체험학습-운영-안내서",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-909735-1-2",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-909735-1-2021학년도-수학여행",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5072,7 +4811,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_909735/doc_f414vc21f=2dv1f=48v48=85va0=2014v29b8v306e_v2948.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_909735/doc_f414vc21f=2dv1f=48v48=85va0=2014v29b8v306e_v2948.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-909735-1-2021학년도-수학여행-수련활동-등-현장체험학습-운영-안내서.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-909735-1-2021학년도-수학여행.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_909735/doc_f414vc21f=2dv1f=48v48=85va0=2014v29b8v306e_v2948.hwp",
       "priority": 67,
       "tags": [
@@ -5082,11 +4821,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1284315-1-2023학년도-수학여행-수련활동-등-현",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1284315-1-2023학년도-수학여행-수련활동-등-현장체험학습-운영-안내",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1284315-1-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1284315-1-2023학년도-수학여",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5102,7 +4841,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1284315/doc_acb8v4ed1=e9vac=4bv40=95v07=ad78v7f81v0692_v8752.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1284315/doc_acb8v4ed1=e9vac=4bv40=95v07=ad78v7f81v0692_v8752.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1284315-1-2023학년도-수학여행-수련활동-등-현장체험학습-운영-안내.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1284315-1-2023학년도-수학여.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1284315/doc_acb8v4ed1=e9vac=4bv40=95v07=ad78v7f81v0692_v8752.hwp",
       "priority": 69,
       "tags": [
@@ -5112,11 +4851,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1385989-1-2024학년도-수학여행-수련활동-등-현",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1385989-1-2024학년도-수학여행-수련활동-등-현장체험학습-운영-안내",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1385989-1-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1385989-1-2024학년도-수학여",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5132,7 +4871,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1385989/doc_84davdc7e=c4v9a=48v0d=95v0e=a02ev882ev542c_v1966.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1385989/doc_84davdc7e=c4v9a=48v0d=95v0e=a02ev882ev542c_v1966.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1385989-1-2024학년도-수학여행-수련활동-등-현장체험학습-운영-안내.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-field-trip-1385989-1-2024학년도-수학여.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1385989/doc_84davdc7e=c4v9a=48v0d=95v0e=a02ev882ev542c_v1966.hwp",
       "priority": 70,
       "tags": [
@@ -5142,11 +4881,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-field-trip-1493035-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서-서식-부록-hwp",
-      "sourceResourceId": "acquisition-harvest-gbe-field-trip-1493035-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서-서식-부록-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-field-trip-1493035-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서-서식-부록-hwp",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-field-trip-1493035-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서-서식-부록-hwp",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5162,7 +4901,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1493035/doc_9357vf5bf=f4vb5=43vdb=b7vf5=bb68vc33ev2438_v308.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1493035/doc_9357vf5bf=f4vb5=43vdb=b7vf5=bb68vc33ev2438_v308.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-field-trip-1493035-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서-서식-부록-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-field-trip-1493035-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서-서식-부록-hwp.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1493035/doc_9357vf5bf=f4vb5=43vdb=b7vf5=bb68vc33ev2438_v308.hwp",
       "priority": 71,
       "tags": [
@@ -5172,11 +4911,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-1591411-0-2026학년",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-1591411-0-2026학년도-학교장-허가-교외",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceg",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-159141",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5193,20 +4932,21 @@
       "previewUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1591411/doc_56devb23c=a7vf6=41v5a=a6v50=52b9vdf85v4068_v2224.pdf",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1591411/doc_56devb23c=a7vf6=41v5a=a6v50=52b9vdf85v4068_v2224.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-1591411-0-2026학년도-학교장-허가-교외.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-159141.docx",
       "priority": 68,
       "tags": [
         "자료실 - 2026학년도 학교장 허가 교외체험학습 운영 지침",
         "경상북도교육청 학생생활과",
         "studentLife",
         "바로사용",
-        "PDF미리보기"
+        "PDF미리보기",
+        "자료실 - 정보공개 운영 매뉴얼"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1186466-0-3-교사용-학생-자살징후-체크리스트",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1186466-0-3-교사용-학생-자살징후-체크리스트-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1186466-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1186466-0-3-교사용-학생-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5222,7 +4962,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1186466-0-3-교사용-학생-자살징후-체크리스트-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1186466-0-3-교사용-학생.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1186466/doc_3e70v58a8=adv60=47vac=94v1e=165cv9370v3f62_v5086.hwp",
       "priority": 66,
       "tags": [
@@ -5232,11 +4972,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-student-life-1627082-1-관련-서식-hwp",
-      "sourceResourceId": "acquisition-harvest-gbe-student-life-1627082-1-관련-서식-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-student-life-1627082-1-관련-서식-hwp",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-student-life-1627082-1-관련-서식-hwp",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5252,7 +4992,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1627082/doc_abedvfaae=afvc3=47vea=9avab=c681v184av7a2e_v6676.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1627082/doc_abedvfaae=afvc3=47vea=9avab=c681v184av7a2e_v6676.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-student-life-1627082-1-관련-서식-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-student-life-1627082-1-관련-서식-hwp.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1627082/doc_abedvfaae=afvc3=47vea=9avab=c681v184av7a2e_v6676.hwp",
       "priority": 66,
       "tags": [
@@ -5262,11 +5002,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649080-0-붙임-3-학교폭력-전담조사관-활동-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649080-0-붙임-3-학교폭력-전담조사관-활동-우수사례-작성-양식-",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649080-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649080-0-붙임-3-학교폭력",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5282,7 +5022,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1649080/doc_a144v3892=davcb=41v95=b8v75=8309v60a1vb8b8_v1680.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1649080/doc_a144v3892=davcb=41v95=b8v75=8309v60a1vb8b8_v1680.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649080-0-붙임-3-학교폭력-전담조사관-활동-우수사례-작성-양식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649080-0-붙임-3-학교폭력.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1649080/doc_a144v3892=davcb=41v95=b8v75=8309v60a1vb8b8_v1680.hwp",
       "priority": 78,
       "tags": [
@@ -5292,11 +5032,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649082-0-붙임2-2026년-학교폭력-제로센터",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649082-0-붙임2-2026년-학교폭력-제로센터-지원단-활동-우수사",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649082-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649082-0-붙임2-2026년",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5312,7 +5052,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1649082/doc_b054v405e=3bv17=4fv38=8cv35=844dv0041v8332_v7624.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1649082/doc_b054v405e=3bv17=4fv38=8cv35=844dv0041v8332_v7624.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649082-0-붙임2-2026년-학교폭력-제로센터-지원단-활동-우수사.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1649082-0-붙임2-2026년.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1649082/doc_b054v405e=3bv17=4fv38=8cv35=844dv0041v8332_v7624.hwp",
       "priority": 84,
       "tags": [
@@ -5322,11 +5062,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-field-trip-772069-1-운영-안내서-부록3-14-한글파일-hwp",
-      "sourceResourceId": "acquisition-harvest-gbe-field-trip-772069-1-운영-안내서-부록3-14-한글파일-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-field-trip-772069-1-운영-안내서-부록3-14-한글파일-hwp",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-field-trip-772069-1-운영-안내서-부록3-14-한글파일-hwp",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5342,7 +5082,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_772069/doc_b8533023-2237-47c2-ab90-b9c60e81cf461584408354756.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_772069/doc_b8533023-2237-47c2-ab90-b9c60e81cf461584408354756.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-field-trip-772069-1-운영-안내서-부록3-14-한글파일-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-field-trip-772069-1-운영-안내서-부록3-14-한글파일-hwp.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_772069/doc_b8533023-2237-47c2-ab90-b9c60e81cf461584408354756.hwp",
       "priority": 66,
       "tags": [
@@ -5352,41 +5092,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-1591411-1-정보공개-운",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-1591411-1-정보공개-운영-매뉴얼",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "자료실 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청 학생생활과",
-      "category": "studentLife",
-      "hierarchy": null,
-      "description": "2026학년도 학교장허가 교외체험학습 운영 지침에서 확인한 첨부 원문 파일",
-      "format": "pdf",
-      "fileName": "2021 ì ë³´ê³µê° ì´ì ë§¤ë´ì¼.pdf",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "downloadUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "previewUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "editableUrl": "",
-      "plannedPdfUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-1591411-1-정보공개-운영-매뉴얼.docx",
-      "priority": 68,
-      "tags": [
-        "자료실 - 정보공개 운영 매뉴얼",
-        "경상북도교육청 학생생활과",
-        "studentLife",
-        "바로사용",
-        "PDF미리보기"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-1-제출서식-동의서-hwp",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-1-제출서식-동의서-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-1-제출서식-동의서-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5402,7 +5112,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-1-제출서식-동의서-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-1-제출서식-동의서.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_4350v5010=00vd6=42vb1=a5vbf=ea83v5797v1a10_v3533.hwp",
       "priority": 66,
       "tags": [
@@ -5412,11 +5122,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-0-제출서식-소방시설등-자체점검-실시결",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-0-제출서식-소방시설등-자체점검-실시결과-보고서-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-0-제출서식-소방시설",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5432,7 +5142,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-0-제출서식-소방시설등-자체점검-실시결과-보고서-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-student-life-1192624-0-제출서식-소방시설.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1192624/doc_aee9vba08=99v1c=40vf1=86vf4=96d5v48bev1f67_v1419.hwp",
       "priority": 66,
       "tags": [
@@ -5442,11 +5152,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf",
-      "sourceResourceId": "acquisition-harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5463,7 +5173,7 @@
       "previewUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1600483/doc_29a9v8577=17v3f=43vd5=9cv3d=9e2ev859ev5769_v3412.pdf",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1600483/doc_29a9v8577=17v3f=43vd5=9cv3d=9e2ev859ev5769_v3412.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf.docx",
       "priority": 74,
       "tags": [
         "자료실 - 학교폭력 예방 및 사안처리 관련 체크리스트",
@@ -5472,11 +5182,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-field-trip-1177565-1-현장체험학습-운영-안내서-부록서식-한글파일-hwp",
-      "sourceResourceId": "acquisition-harvest-gbe-field-trip-1177565-1-현장체험학습-운영-안내서-부록서식-한글파일-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-field-trip-1177565-1-현장체험학습-운영-안내서-부록서식-한글파일-hwp",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-field-trip-1177565-1-현장체험학습-운영-안내서-부록서식-한글파일-hwp",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5492,7 +5202,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1177565/doc_a19evb921=97vce=40v1f=bcv71=a845vd801v96f1_v8400.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1177565/doc_a19evb921=97vce=40v1f=bcv71=a845vd801v96f1_v8400.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-field-trip-1177565-1-현장체험학습-운영-안내서-부록서식-한글파일-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-field-trip-1177565-1-현장체험학습-운영-안내서-부록서식-한글파일-hwp.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/main/na/bbs_1875/ntt_1177565/doc_a19evb921=97vce=40v1f=bcv71=a845vd801v96f1_v8400.hwp",
       "priority": 66,
       "tags": [
@@ -5502,11 +5212,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-0-서식-행정-5-2-1-1-정보공",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-0-서식-행정-5-2-1-1-정보공개청구서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-645",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-0-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5522,7 +5232,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-0-서식-행정-5-2-1-1-정보공개청구서.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-0-서식-행정-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
       "priority": 66,
       "tags": [
@@ -5532,11 +5242,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5-2-1-2-정보공",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5-2-1-2-정보공개구술청구서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-645",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5545,27 +5255,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwpx",
+      "fileName": "ì ë³´ê³µê°êµ¬ì ì²­êµ¬ì.hwpx",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5-2-1-2-정보공개구술청구서.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5-2-1-2-정보공개구술청구서.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
       "priority": 50,
       "tags": [
         "정보공개 청구 및 접수 - [서식-행정-5-2-1-2] 정보공개구술청구서",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWPX",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5-2-1-3-정보공",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5-2-1-3-정보공개처리대장",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-645",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5574,27 +5286,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-íì -5-2-1-3] ì ë³´ê³µê° ì²ë¦¬ëì¥.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5-2-1-3-정보공개처리대장.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5-2-1-3-정보공개처리대장.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
       "priority": 50,
       "tags": [
         "정보공개 청구 및 접수 - [서식-행정-5-2-1-3] 정보공개처리대장",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-0-서식-행정-5-2-2-1-공개-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-0-서식-행정-5-2-2-1-공개-여부-결정기간-연장-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-0-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5610,7 +5324,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a0a0c97c1407d67187af36a28e119085",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a0a0c97c1407d67187af36a28e119085",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-0-서식-행정-5-2-2-1-공개-여부-결정기간-연장.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-0-서식-행정-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a0a0c97c1407d67187af36a28e119085",
       "priority": 66,
       "tags": [
@@ -5620,11 +5334,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-1-서식-행정-5-2-2-2-정보공",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-1-서식-행정-5-2-2-2-정보공개-청구외-부존재-진",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-1-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5633,27 +5347,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwpx",
+      "fileName": "ì ë³´ê³µê° ì²­êµ¬ì¸ íµì§ì.hwpx",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4b0be5f01ae2800476c1c6a823d077aa",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4b0be5f01ae2800476c1c6a823d077aa",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-1-서식-행정-5-2-2-2-정보공개-청구외-부존재-진.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-1-서식-행정-5-2-2-2-정보공개-청구외-부존재-진.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4b0be5f01ae2800476c1c6a823d077aa",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-1-서식-행정-5.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4b0be5f01ae2800476c1c6a823d077aa",
       "priority": 50,
       "tags": [
         "정보공개여부 결정 - [서식-행정-5-2-2-2] 정보공개 청구외([ ]부존재 [ ]진정.질의 등) 통지서",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWPX",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-2-서식-행정-5-2-2-3-정보공",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-2-서식-행정-5-2-2-3-정보공개-청구사실-통지서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-2-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5662,27 +5378,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwpx",
+      "fileName": "ì ë³´ê³µê° ì²­êµ¬ì¬ì¤ íµì§ì.hwpx",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2713e29fbf6eb3f57e0f64e2ac3a5f29",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2713e29fbf6eb3f57e0f64e2ac3a5f29",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-2-서식-행정-5-2-2-3-정보공개-청구사실-통지서.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-2-서식-행정-5-2-2-3-정보공개-청구사실-통지서.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2713e29fbf6eb3f57e0f64e2ac3a5f29",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-2-서식-행정-5.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2713e29fbf6eb3f57e0f64e2ac3a5f29",
       "priority": 50,
       "tags": [
         "정보공개여부 결정 - [서식-행정-5-2-2-3] 정보공개 청구사실 통지서",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWPX",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-3-서식-행정-5-2-2-4-제3자",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-3-서식-행정-5-2-2-4-제3자-의견-청취서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-3-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5691,27 +5409,29 @@
       "category": "schoolAdmin",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwpx",
+      "fileName": "ì 3ì ìê²¬ ì²­ì·¨ì.hwpx",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6e812987df2c93a3244fb4afb4ee50eb",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6e812987df2c93a3244fb4afb4ee50eb",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-3-서식-행정-5-2-2-4-제3자-의견-청취서.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-3-서식-행정-5-2-2-4-제3자-의견-청취서.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6e812987df2c93a3244fb4afb4ee50eb",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-3-서식-행정-5.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6e812987df2c93a3244fb4afb4ee50eb",
       "priority": 50,
       "tags": [
         "정보공개여부 결정 - [서식-행정-5-2-2-4] 제3자 의견 청취서",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
-        "바로사용"
+        "바로사용",
+        "HWPX",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5-2-2-5-제3자",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5-2-2-5-제3자-의견서-비공개-요청",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5727,8 +5447,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=aa1f26c57515cdd22e6a5d400e58bbe4",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5-2-2-5-제3자-의견서-비공개-요청.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5-2-2-5-제3자-의견서-비공개-요청.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-4-서식-행정-5.docx",
       "priority": 50,
       "tags": [
         "정보공개여부 결정 - [서식-행정-5-2-2-5] 제3자 의견서(비공개 요청서)",
@@ -5736,11 +5456,11 @@
         "schoolAdmin",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-5-서식-행정-5-2-2-6-제3자",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-5-서식-행정-5-2-2-6-제3자에대한-정보공개-결정",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-646",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-5-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5756,18 +5476,17 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fc703e8d39ecc6b51e43f724a7cc814e",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fc703e8d39ecc6b51e43f724a7cc814e",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-5-서식-행정-5-2-2-6-제3자에대한-정보공개-결정.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15285-cntntsid-6461-5-서식-행정-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fc703e8d39ecc6b51e43f724a7cc814e",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "정보공개여부 결정 - [서식-행정-5-2-2-6] 제3자에대한 정보공개 결정통지서",
         "경상북도교육청 학교지원종합자료실",
         "schoolAdmin",
         "바로사용",
-        "HWPX",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acq",
@@ -5849,11 +5568,13 @@
         "[유초등교육과] 2024학년도 학업성적관리업무 자체 점검표(단위학교용) - 정보공개 운영 매뉴얼",
         "[유초등교육과] 2024학년도 학업성적관리업무 자체 점검표(단위학교용) - PDF 다운로드",
         "2024학년도 수학여행 수련활동 등 현장체험학습 운영 안내서 - 2024학년도 수학여행.수련활동 등 현장체험학습 운영 안내서(부록_서식)",
+        "경력 평정 관련 규정 - 2024. 3. 1. 시행 각종 서식",
         "생활기록부 - [서식-유-2-3-12]2024 유치원생활기록부 기재요령(배포본)",
         "생활기록부 - [서식-유-2-3-13]2024 유치원생활기록부 유아발달상황 작성을 위한 현장 지원자료",
         "충북교육청 인성시민과 - 2024년 사건통보서 및 재발방지대책 제출 서식",
         "2023년 학교운영위원회 운영 계획 - (붙임) 2023년도 학교운영위원회 운영계획 (발송)",
         "2023학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
+        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-4]2023 학업중단숙려제 운영 기준",
         "타시･도교류(전출) - [서식-초등-8-3-1-1] 타시도 희망내신프로그램_학교용 매뉴얼(2023)",
         "2022학년도 수학여행 수련활동 등 현장체험학습 운영 안내서 - 현장체험학습 운영 안내서_부록서식_한글파일",
         "2021학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
@@ -5875,6 +5596,9 @@
         "경상북도교육청 법무행정 - 법률상담신청서 양식 다운로드",
         "계약제교원 근무성적 평정 - [서식-초등-8-7-5-1] 기간제 교원 근무실적평가서(서식)",
         "계약제교원 근무성적 평정 - [서식-초등-8-7-5-2] 기간제 교원 평가결과보고서_보고용(서식)",
+        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-1]의무교육단계 미인정결석 학생 관리 기준",
+        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
+        "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-3]학업중단숙려제 New-Start프로그램 안내 가정통신문",
         "근무성적평가 - [서식-행정-6-1-3-1] 교육공무직원 근무성적평가 세부지침",
         "근무성적평가 - [서식-행정-6-1-3-2] 교육공무직원 근무성적 평정서(양식)",
         "근무성적평가 - [서식-행정-6-1-3-3] 교육공무직원 근무성적평가 작성(예시)",
@@ -5907,6 +5631,8 @@
         "방과후과정 - [서식-유-4-1-1-8] 통학버스 이용 신청서",
         "방과후과정 - [서식-유-4-1-1-9] 방과후 과정 일지",
         "방과후과정 - 보고서식1호~7호",
+        "보건실 운영 계획 - [서식-초등-5-1-1-1] 보건일지 서식(예시)",
+        "보건실 운영 계획 - [서식-초등—5-1-1-2] 보건실 비품대장 서식(예시)",
         "생명사랑 관련 다운로드 참고자료(센터 상담의뢰서, 체크리스트, 참고자료) - 1. 생명사랑 남서부센터 상담의뢰서",
         "생명사랑 관련 다운로드 참고자료(센터 상담의뢰서, 체크리스트, 참고자료) - 2. 생명사랑 동북부센터 상담의뢰서",
         "생명사랑 관련 다운로드 참고자료(센터 상담의뢰서, 체크리스트, 참고자료) - 3. 교사용 학생 자살징후 체크리스트",
@@ -5962,11 +5688,11 @@
         "흡연예방사업 예산 편성 및 집행 - [서식-초등-5-6-3-2] 사업예산집행결과 서식",
         "2026학년도 학교장허가 교외체험학습 운영 지침"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-0-10월-탑재-업무처리지침",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-0-10월-탑재-업무처리지침-자료집-연계-202",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-0-10월",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -5982,7 +5708,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1632312/doc_b752v3dc4=12v5c=45v20=a8vd5=124av43aeve43d_v3605.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1632312/doc_b752v3dc4=12v5c=45v20=a8vd5=124av43aeve43d_v3605.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-0-10월-탑재-업무처리지침-자료집-연계-202.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-0-10월.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1632312/doc_b752v3dc4=12v5c=45v20=a8vd5=124av43aeve43d_v3605.hwp",
       "priority": 73,
       "tags": [
@@ -5992,11 +5718,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-2-7월-탑재-2027학년도",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-2-7월-탑재-2027학년도-대학수학능력시험-업",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-2-7월-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6012,7 +5738,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1632312/doc_3fbav2f3b=23v31=49vfc=92vac=89a9v6c5fv2443_v8834.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1632312/doc_3fbav2f3b=23v31=49vfc=92vac=89a9v6c5fv2443_v8834.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-2-7월-탑재-2027학년도-대학수학능력시험-업.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1632312-2-7월.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1632312/doc_3fbav2f3b=23v31=49vfc=92vac=89a9v6c5fv2443_v8834.hwp",
       "priority": 73,
       "tags": [
@@ -6022,11 +5748,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-0-붙임3-2026년-하반기",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-0-붙임3-2026년-하반기-휴직자-복무상황-점",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-0-붙임3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6042,7 +5768,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_9e72v0818=2bv5a=4fvfd=8evbc=0007vcb8cva7bf_v5697.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_9e72v0818=2bv5a=4fvfd=8evbc=0007vcb8cva7bf_v5697.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-0-붙임3-2026년-하반기-휴직자-복무상황-점.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-0-붙임3.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_9e72v0818=2bv5a=4fvfd=8evbc=0007vcb8cva7bf_v5697.hwp",
       "priority": 84,
       "tags": [
@@ -6052,11 +5778,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-1-붙임4-2026년-하반기",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-1-붙임4-2026년-하반기-휴직자-점검-체크리",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-1-붙임4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6072,7 +5798,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_35c1v6c28=17v45=49v8e=97v5c=6b96ve770v8f9d_v843.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_35c1v6c28=17v45=49v8e=97v5c=6b96ve770v8f9d_v843.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-1-붙임4-2026년-하반기-휴직자-점검-체크리.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-1-붙임4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_35c1v6c28=17v45=49v8e=97v5c=6b96ve770v8f9d_v843.hwp",
       "priority": 72,
       "tags": [
@@ -6082,11 +5808,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-2-붙임7-휴직자-복무상황-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-2-붙임7-휴직자-복무상황-신고서-서식-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-2-붙임7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6102,7 +5828,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_bfb1vd005=e7vb7=43v89=b2v6c=47c8vc558v34ce_v730.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_bfb1vd005=e7vb7=43v89=b2v6c=47c8vc558v34ce_v730.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-2-붙임7-휴직자-복무상황-신고서-서식-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-2-붙임7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_gen/na/bbs_2705/ntt_1670797/doc_bfb1vd005=e7vb7=43v89=b2v6c=47c8vc558v34ce_v730.hwp",
       "priority": 78,
       "tags": [
@@ -6112,11 +5838,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1380208-0-붙임-3-2024학년도-",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1380208-0-붙임-3-2024학년도-학업성적관리업무-자체",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-13",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1380208-0-붙임-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6132,7 +5858,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_con/na/bbs_2660/ntt_1380208/doc_f08av8d4e=a1v74=44v53=9dvab=9f82v99f3v4fe8_v3096.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_con/na/bbs_2660/ntt_1380208/doc_f08av8d4e=a1v74=44v53=9dvab=9f82v99f3v4fe8_v3096.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1380208-0-붙임-3-2024학년도-학업성적관리업무-자체.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1380208-0-붙임.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_con/na/bbs_2660/ntt_1380208/doc_f08av8d4e=a1v74=44v53=9dvab=9f82v99f3v4fe8_v3096.hwp",
       "priority": 70,
       "tags": [
@@ -6142,11 +5868,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1609886-0-붙임-교수-학습과정안-서",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1609886-0-붙임-교수-학습과정안-서식-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1609886-0-붙임-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6162,7 +5888,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1609886/doc_27cbvd59e=a6vd7=46v06=b7v3e=c6dfvd617vf486_v6803.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1609886/doc_27cbvd59e=a6vd7=46v06=b7v3e=c6dfvd617vf486_v6803.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1609886-0-붙임-교수-학습과정안-서식-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1609886-0-붙임.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_mid/na/bbs_2665/ntt_1609886/doc_27cbvd59e=a6vd7=46v06=b7v3e=c6dfvd617vf486_v6803.hwp",
       "priority": 66,
       "tags": [
@@ -6172,11 +5898,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-0-붙임1-2026-초등돌봄",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-0-붙임1-2026-초등돌봄교육-운영-길라잡이-",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-15",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-0-붙임1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6192,7 +5918,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_edu/na/bbs_2646/ntt_1594788/doc_5404v99dd=7cv2b=4cv46=advb5=21a7v9325v1243_v3979.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_edu/na/bbs_2646/ntt_1594788/doc_5404v99dd=7cv2b=4cv46=advb5=21a7v9325v1243_v3979.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-0-붙임1-2026-초등돌봄교육-운영-길라잡이.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-0-붙임1.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_edu/na/bbs_2646/ntt_1594788/doc_5404v99dd=7cv2b=4cv46=advb5=21a7v9325v1243_v3979.hwp",
       "priority": 72,
       "tags": [
@@ -6202,11 +5928,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-1-붙임2-2026-초등돌봄",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-1-붙임2-2026-초등돌봄교육-운영-길라잡이-",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-15",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-1-붙임2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6222,7 +5948,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_edu/na/bbs_2646/ntt_1594788/doc_07b0vbc63=d7v74=4bv4f=9fvef=05d4v8c67v272d_v1178.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_edu/na/bbs_2646/ntt_1594788/doc_07b0vbc63=d7v74=4bv4f=9fvef=05d4v8c67v272d_v1178.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-1-붙임2-2026-초등돌봄교육-운영-길라잡이.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1594788-1-붙임2.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_edu/na/bbs_2646/ntt_1594788/doc_07b0vbc63=d7v74=4bv4f=9fvef=05d4v8c67v272d_v1178.hwp",
       "priority": 72,
       "tags": [
@@ -6232,11 +5958,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-563299-2-1402-상담기록서식-예시",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-563299-2-1402-상담기록서식-예시-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-56",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-563299-2-1402",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6252,7 +5978,7 @@
       "downloadUrl": "https://www.gbe.kr/uploads/old/data/gbe/upFiles/bbs/999982725500000000/1402%20%EC%83%81%EB%8B%B4%EA%B8%B0%EB%A1%9D%EC%84%9C%EC%8B%9D(%EC%98%88%EC%8B%9C).hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/uploads/old/data/gbe/upFiles/bbs/999982725500000000/1402%20%EC%83%81%EB%8B%B4%EA%B8%B0%EB%A1%9D%EC%84%9C%EC%8B%9D(%EC%98%88%EC%8B%9C).hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-563299-2-1402-상담기록서식-예시-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-563299-2-1402.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/uploads/old/data/gbe/upFiles/bbs/999982725500000000/1402%20%EC%83%81%EB%8B%B4%EA%B8%B0%EB%A1%9D%EC%84%9C%EC%8B%9D(%EC%98%88%EC%8B%9C).hwp",
       "priority": 66,
       "tags": [
@@ -6262,11 +5988,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1592277-0-2026-초등-학적-업무",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1592277-0-2026-초등-학적-업무-매뉴얼-내지-서식-",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-15",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1592277-0-202",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6282,7 +6008,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_con/na/bbs_2660/ntt_1592277/doc_0f14ve95d=1ev16=4fv18=9fvcd=a8e2ve83evc3e1_v1906.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_con/na/bbs_2660/ntt_1592277/doc_0f14ve95d=1ev16=4fv18=9fvcd=a8e2ve83evc3e1_v1906.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1592277-0-2026-초등-학적-업무-매뉴얼-내지-서식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1592277-0-202.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_con/na/bbs_2660/ntt_1592277/doc_0f14ve95d=1ev16=4fv18=9fvcd=a8e2ve83evc3e1_v1906.hwp",
       "priority": 72,
       "tags": [
@@ -6292,11 +6018,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-3-정보공개-운영-매뉴얼",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-3-정보공개-운영-매뉴얼",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-3-정보공",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6313,7 +6039,7 @@
       "previewUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-3-정보공개-운영-매뉴얼.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1670797-3-정보공.docx",
       "priority": 62,
       "tags": [
         "통합자료실 - 정보공개 운영 매뉴얼",
@@ -6322,11 +6048,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-0-제출서류1-착공서류-목록",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-0-제출서류1-착공서류-목록-및-서식-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-0-제출서",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6342,7 +6068,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_df76vab18=4bv19=46vd5=b9v66=aa4avc885vf30e_v6289.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_df76vab18=4bv19=46vd5=b9v66=aa4avc885vf30e_v6289.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-0-제출서류1-착공서류-목록-및-서식-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-0-제출서.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_df76vab18=4bv19=46vd5=b9v66=aa4avc885vf30e_v6289.hwp",
       "priority": 66,
       "tags": [
@@ -6352,11 +6078,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-1-제출서류2-공사중-제출서",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-1-제출서류2-공사중-제출서류-목록-및-서식-h",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-1-제출서",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6372,7 +6098,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_9553vc818=b0v5f=4bv18=90vf2=b2e0v9c43v7f4e_v2263.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_9553vc818=b0v5f=4bv18=90vf2=b2e0v9c43v7f4e_v2263.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-1-제출서류2-공사중-제출서류-목록-및-서식-h.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-1-제출서.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_9553vc818=b0v5f=4bv18=90vf2=b2e0v9c43v7f4e_v2263.hwp",
       "priority": 66,
       "tags": [
@@ -6382,11 +6108,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-2-제출서류3-준공서류-목록",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-2-제출서류3-준공서류-목록-및-서식-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-2-제출서",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6402,7 +6128,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_7d26va768=3fv0b=4fv62=93vff=a16dv0880vb5bb_v596.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_7d26va768=3fv0b=4fv62=93vff=a16dv0880vb5bb_v596.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-2-제출서류3-준공서류-목록-및-서식-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1647994-2-제출서.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_fac/na/bbs_2741/ntt_1647994/doc_7d26va768=3fv0b=4fv62=93vff=a16dv0880vb5bb_v596.hwp",
       "priority": 66,
       "tags": [
@@ -6412,11 +6138,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1634442-0-학교주관-교복구매길라잡이",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1634442-0-학교주관-교복구매길라잡이-각종서식-hwp",
+      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-16",
+      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1634442-0-학교주",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6432,7 +6158,7 @@
       "downloadUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1634442/doc_6894ve704=90v02=45v13=8bv74=4bf4vfb49vc98d_v9449.hwp",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1634442/doc_6894ve704=90v02=45v13=8bv74=4bf4vfb49vc98d_v9449.hwp",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1634442-0-학교주관-교복구매길라잡이-각종서식-hwp.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-integrated-library-1634442-0-학교주.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1634442/doc_6894ve704=90v02=45v13=8bv74=4bf4vfb49vc98d_v9449.hwp",
       "priority": 66,
       "tags": [
@@ -6442,11 +6168,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-2-서식-유-4-4-2-3-특성화프",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-2-서식-유-4-4-2-3-특성화프로그램-강사-면접-계",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-863",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-2-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6462,7 +6188,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=36854f55cdee72310772f63208ba29c7",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=36854f55cdee72310772f63208ba29c7",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-2-서식-유-4-4-2-3-특성화프로그램-강사-면접-계.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-2-서식-유-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=36854f55cdee72310772f63208ba29c7",
       "priority": 66,
       "tags": [
@@ -6472,11 +6198,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-3-서식-유-4-4-2-4-특성화프",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-3-서식-유-4-4-2-4-특성화프로그램-강사-2차-면",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-863",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-3-서식-유-4-",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6485,27 +6211,29 @@
       "category": "staffLabor",
       "hierarchy": null,
       "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "file",
-      "fileName": "",
-      "verifiedFile": false,
+      "format": "hwp",
+      "fileName": "[ìì-ì -4-4-2-4] í¹ì±ííë¡ê·¸ë¨ ê°ì¬ 2ì°¨ ë©´ì  ì¬ì¬ ê²°ê³¼.hwp",
+      "verifiedFile": true,
       "sourceUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b03aa8b0dd6a4e03619881e20043c86d",
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b03aa8b0dd6a4e03619881e20043c86d",
       "previewUrl": "",
-      "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-3-서식-유-4-4-2-4-특성화프로그램-강사-2차-면.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-3-서식-유-4-4-2-4-특성화프로그램-강사-2차-면.docx",
+      "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b03aa8b0dd6a4e03619881e20043c86d",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20894-cntntsid-8633-3-서식-유-4.pdf",
+      "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b03aa8b0dd6a4e03619881e20043c86d",
       "priority": 50,
       "tags": [
         "특성화 프로그램 강사채용 - [서식-유-4-4-2-4] 특성화프로그램 강사 2차 면접 심사 결과",
         "경상북도교육청 학교지원종합자료실",
         "staffLabor",
-        "바로사용"
+        "바로사용",
+        "HWP",
+        "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-0-서식-유특-6-1-2-1-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-0-서식-유특-6-1-2-1-특수교육대상학생-취학의무-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-0-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6521,7 +6249,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8c368b329a31414d9b08651a2621d977",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8c368b329a31414d9b08651a2621d977",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-0-서식-유특-6-1-2-1-특수교육대상학생-취학의무.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-0-서식-유특-6.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8c368b329a31414d9b08651a2621d977",
       "priority": 66,
       "tags": [
@@ -6531,11 +6259,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6-1-2-2-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6-1-2-2-특수교육대상학생-재취학-승",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6551,8 +6279,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7722d46b1cc1a76bd8bd3cdca732d195",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6-1-2-2-특수교육대상학생-재취학-승.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6-1-2-2-특수교육대상학생-재취학-승.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-1-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육대상자 취학 진학 및 유예 면제 - 서식-유특-6-1-2-2 특수교육대상학생 재취학 승인 신청 (공문 양식)",
@@ -6560,11 +6288,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6-1-2-3-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6-1-2-3-특수교육대상학생-취학의무-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6580,8 +6308,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d5ed3b8e7866ff89205794567f18aedf",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6-1-2-3-특수교육대상학생-취학의무.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6-1-2-3-특수교육대상학생-취학의무.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-2-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육대상자 취학 진학 및 유예 면제 - 서식-유특-6-1-2-3 특수교육대상학생 취학의무(유예, 면제) 신청서",
@@ -6589,11 +6317,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6-1-2-4-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6-1-2-4-특수교육대상학생-재취학-신",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6609,8 +6337,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=86c20a0742619fa79780d82cbd8fd793",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6-1-2-4-특수교육대상학생-재취학-신.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6-1-2-4-특수교육대상학생-재취학-신.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-3-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육대상자 취학 진학 및 유예 면제 - 서식-유특-6-1-2-4 특수교육대상학생 재취학 신청서",
@@ -6618,11 +6346,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6-1-2-5-학교장",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6-1-2-5-학교장-의견서-유예-면제",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6638,8 +6366,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a16ad05e81a6ad789ad88b875ce2891c",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6-1-2-5-학교장-의견서-유예-면제.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6-1-2-5-학교장-의견서-유예-면제.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-4-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육대상자 취학 진학 및 유예 면제 - 서식-유특-6-1-2-5 학교장 의견서(유예, 면제)",
@@ -6647,11 +6375,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6-1-2-6-개인정",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6-1-2-6-개인정보-수집-이용에-관한",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6667,8 +6395,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=df41a25ef8149a50020a03b49e3bca38",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6-1-2-6-개인정보-수집-이용에-관한.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6-1-2-6-개인정보-수집-이용에-관한.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-5-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육대상자 취학 진학 및 유예 면제 - 서식-유특-6-1-2-6 개인정보 수집 · 이용에 관한 동의서",
@@ -6676,11 +6404,11 @@
         "privacyRecords",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6-1-2-7-개별화",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6-1-2-7-개별화교육지원팀-협의록",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-864",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6696,8 +6424,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=39edf20f6a243ca61f22f673dc5df0a9",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6-1-2-7-개별화교육지원팀-협의록.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6-1-2-7-개별화교육지원팀-협의록.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20877-cntntsid-8640-6-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육대상자 취학 진학 및 유예 면제 - 서식-유특-6-1-2-7 개별화교육지원팀 협의록",
@@ -6705,11 +6433,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-0-서식-유특-6-5-1-1-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-0-서식-유특-6-5-1-1-특수교육실무사-학교-배치-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-860",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-0-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6725,7 +6453,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f9d2b0702f3d2d9f5572286aba989f2b",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f9d2b0702f3d2d9f5572286aba989f2b",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-0-서식-유특-6-5-1-1-특수교육실무사-학교-배치.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-0-서식-유특-6.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f9d2b0702f3d2d9f5572286aba989f2b",
       "priority": 66,
       "tags": [
@@ -6735,11 +6463,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6-5-1-2-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6-5-1-2-특수교육실무사-지원-요구-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-860",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6755,8 +6483,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=698e00f037acc459404fa3a67b88abe7",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6-5-1-2-특수교육실무사-지원-요구.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6-5-1-2-특수교육실무사-지원-요구.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-1-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육실무사 지원 - 서식-유특-6-5-1-2 특수교육실무사 지원 요구 학생 기초자료",
@@ -6764,11 +6492,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6-5-1-3-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6-5-1-3-특수교육실무사-지원-요구-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-860",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6784,8 +6512,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5eccc1ec24c1c69ebc70f4a57d3e1732",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6-5-1-3-특수교육실무사-지원-요구.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6-5-1-3-특수교육실무사-지원-요구.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-2-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육실무사 지원 - 서식-유특-6-5-1-3 특수교육실무사 지원 요구 학생 행동 평정표",
@@ -6793,11 +6521,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6-5-1-4-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6-5-1-4-특수교육실무사-운용-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-860",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6813,8 +6541,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=283273c452654612c87e7d20a0022c8f",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6-5-1-4-특수교육실무사-운용-계획.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6-5-1-4-특수교육실무사-운용-계획.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-3-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육실무사 지원 - 서식-유특-6-5-1-4 특수교육실무사 운용 계획",
@@ -6822,11 +6550,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6-5-1-5-개인정",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6-5-1-5-개인정보-수집이용에-관한-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-860",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6842,8 +6570,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=38e246fdd771f592475aef1cdfe370a5",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6-5-1-5-개인정보-수집이용에-관한.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6-5-1-5-개인정보-수집이용에-관한.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-4-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육실무사 지원 - 서식-유특-6-5-1-5 개인정보 수집이용에 관한 동의서",
@@ -6851,11 +6579,11 @@
         "privacyRecords",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6-5-1-6-특수교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6-5-1-6-특수교육실무사-업무일지-예",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-860",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6871,8 +6599,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5774291bc99d0ef2b6122208c39b65ad",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6-5-1-6-특수교육실무사-업무일지-예.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6-5-1-6-특수교육실무사-업무일지-예.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20890-cntntsid-8604-5-서식-유특-6.docx",
       "priority": 50,
       "tags": [
         "특수교육실무사 지원 - 서식-유특-6-5-1-6 특수교육실무사 업무일지(예시)",
@@ -6880,11 +6608,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15282-cntntsid-6457-0-서식-행정-5-1-3-1-팩스민",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15282-cntntsid-6457-0-서식-행정-5-1-3-1-팩스민원신청서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15282-cntntsid-645",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15282-cntntsid-6457-0-서식-행정-5",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6900,7 +6628,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=941fc56e118a83c9737a8b3ec943ded6",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=941fc56e118a83c9737a8b3ec943ded6",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15282-cntntsid-6457-0-서식-행정-5-1-3-1-팩스민원신청서.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15282-cntntsid-6457-0-서식-행정-5.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=941fc56e118a83c9737a8b3ec943ded6",
       "priority": 66,
       "tags": [
@@ -6910,11 +6638,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-0-서식-중등-2-5-3-1-202",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-0-서식-중등-2-5-3-1-2026-중학교-학업성적-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-651",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-0-서식-중등-2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6931,7 +6659,7 @@
       "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b71749dfad3def127f651aa634f9ae53",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b71749dfad3def127f651aa634f9ae53",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-0-서식-중등-2-5-3-1-2026-중학교-학업성적.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-0-서식-중등-2.docx",
       "priority": 68,
       "tags": [
         "평가 출제 후 활용 및 보안 관리 - [서식-중등-2-5-3-1] 2026 중학교 학업성적 평가관리 단계별 업무 매뉴얼",
@@ -6940,11 +6668,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-1-서식-중등-2-5-3-2-202",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-1-서식-중등-2-5-3-2-2026-고등학교-학업성적",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-651",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-1-서식-중등-2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6961,7 +6689,7 @@
       "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=891a13ca2c1e7bd010b642845fc579d1",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=891a13ca2c1e7bd010b642845fc579d1",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-1-서식-중등-2-5-3-2-2026-고등학교-학업성적.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14902-cntntsid-6511-1-서식-중등-2.docx",
       "priority": 68,
       "tags": [
         "평가 출제 후 활용 및 보안 관리 - [서식-중등-2-5-3-2] 2026 고등학교 학업성적 평가관리 단계별 업무 매뉴얼",
@@ -6970,11 +6698,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15027-cntntsid-6806-0-서식-중등-7-1-1-1-학교보",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15027-cntntsid-6806-0-서식-중등-7-1-1-1-학교보건-및-건강증진-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15027-cntntsid-680",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15027-cntntsid-6806-0-서식-중등-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -6990,7 +6718,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0cd970cee630547a68914b4ddf2ff260",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0cd970cee630547a68914b4ddf2ff260",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15027-cntntsid-6806-0-서식-중등-7-1-1-1-학교보건-및-건강증진-계획.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15027-cntntsid-6806-0-서식-중등-7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0cd970cee630547a68914b4ddf2ff260",
       "priority": 66,
       "tags": [
@@ -7000,11 +6728,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-0-서식-초등-2-1-7-1-학교교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-0-서식-초등-2-1-7-1-학교교육과정-평가-문항-자",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-655",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-0-서식-초등-2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7020,7 +6748,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f9da5ddbc0e0898938130ecba55d93b5",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f9da5ddbc0e0898938130ecba55d93b5",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-0-서식-초등-2-1-7-1-학교교육과정-평가-문항-자.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-0-서식-초등-2.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f9da5ddbc0e0898938130ecba55d93b5",
       "priority": 66,
       "tags": [
@@ -7030,11 +6758,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2-1-7-2-학교교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2-1-7-2-학교교육과정-평가-자료-업",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-655",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7050,8 +6778,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e68a5ca225b0ed953e01f949f5f41371",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2-1-7-2-학교교육과정-평가-자료-업.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2-1-7-2-학교교육과정-평가-자료-업.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-1-서식-초등-2.docx",
       "priority": 50,
       "tags": [
         "학교교육과정 평가와 개선 - [서식-초등-2-1-7-2] 학교교육과정 평가 자료(업무별 평가)",
@@ -7059,11 +6787,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2-1-7-3-학교교",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2-1-7-3-학교교육과정-평가-자료-부",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-655",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7079,8 +6807,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e34caece0dcb7384bd67684e94901b0a",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2-1-7-3-학교교육과정-평가-자료-부.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2-1-7-3-학교교육과정-평가-자료-부.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14562-cntntsid-6552-2-서식-초등-2.docx",
       "priority": 50,
       "tags": [
         "학교교육과정 평가와 개선 - [서식-초등-2-1-7-3] 학교교육과정 평가 자료(부서별 협의)",
@@ -7088,11 +6816,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7-15-8-1-학생",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7-15-8-1-학생선수-기숙사-운영규정",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-696",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7108,8 +6836,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=45436899e9dba7be653cca06498baf77",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7-15-8-1-학생선수-기숙사-운영규정.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7-15-8-1-학생선수-기숙사-운영규정.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-0-서식-중등-7.docx",
       "priority": 50,
       "tags": [
         "학교운동부 기숙사 운영 - [서식-중등-7-15-8-1] 학생선수 기숙사 운영규정(예시)",
@@ -7117,11 +6845,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-1-서식-중등-7-15-8-2-학생",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-1-서식-중등-7-15-8-2-학생선수-기숙사-안전관리",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-696",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-1-서식-중등-7",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7137,7 +6865,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66b24e6ae9eb63eafc9b5a3d4b327e04",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66b24e6ae9eb63eafc9b5a3d4b327e04",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-1-서식-중등-7-15-8-2-학생선수-기숙사-안전관리.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15109-cntntsid-6966-1-서식-중등-7.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=66b24e6ae9eb63eafc9b5a3d4b327e04",
       "priority": 78,
       "tags": [
@@ -7147,11 +6875,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-registry-fieldexperienceguide-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14848-cntntsid-6404-0-서식-중등-",
-      "sourceResourceId": "acquisition-harvest-registry-fieldexperienceguide-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14848-cntntsid-6404-0-서식-중등-1-13-1-1-학교",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14848-c",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14848-cntntsid-640",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7167,7 +6895,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b049f3f05f1fd30573dc10a31074f981",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b049f3f05f1fd30573dc10a31074f981",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-registry-fieldexperienceguide-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14848-cntntsid-6404-0-서식-중등-1-13-1-1-학교.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-registry-fieldexperienceguide-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14848-cntntsid-640.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b049f3f05f1fd30573dc10a31074f981",
       "priority": 69,
       "tags": [
@@ -7177,11 +6905,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14930-cntntsid-6586-0-서식-중등-3-8-2-1-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14930-cntntsid-6586-0-서식-중등-3-8-2-1-학교평가-평가지표",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14930-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14930-cntntsid-6586-0-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7197,7 +6925,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f50fe4bb6b6f48499c9f96f68984c2b1",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f50fe4bb6b6f48499c9f96f68984c2b1",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14930-cntntsid-6586-0-서식-중등-3-8-2-1-학교평가-평가지표.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14930-cntntsid-6586-0-서식-중등-3.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f50fe4bb6b6f48499c9f96f68984c2b1",
       "priority": 66,
       "tags": [
@@ -7207,11 +6935,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-0-서식-중등-3-8-1-1-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-0-서식-중등-3-8-1-1-학교평가-위원회-구성-및-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-0-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7227,7 +6955,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6bf024f6f3f2be9e974aeb241172aa62",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6bf024f6f3f2be9e974aeb241172aa62",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-0-서식-중등-3-8-1-1-학교평가-위원회-구성-및.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-0-서식-중등-3.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6bf024f6f3f2be9e974aeb241172aa62",
       "priority": 66,
       "tags": [
@@ -7237,11 +6965,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3-8-1-2-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3-8-1-2-학교평가-추진-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7257,8 +6985,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5eff610c8c302247d33fa8a16b55e581",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3-8-1-2-학교평가-추진-계획.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3-8-1-2-학교평가-추진-계획.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-1-서식-중등-3.docx",
       "priority": 50,
       "tags": [
         "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-2] 학교평가 추진 계획",
@@ -7266,11 +6994,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3-8-1-3-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3-8-1-3-학교평가-연수-및-등록부",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7286,8 +7014,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=988117d19e3679e43e6c340e27279b3d",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3-8-1-3-학교평가-연수-및-등록부.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3-8-1-3-학교평가-연수-및-등록부.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-2-서식-중등-3.docx",
       "priority": 50,
       "tags": [
         "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-3] 학교평가 연수 및 등록부",
@@ -7295,11 +7023,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-3-서식-중등-3-8-1-4-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-3-서식-중등-3-8-1-4-학교평가-실행-양식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-3-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7315,22 +7043,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=481105bbcebf8b67606f5764d9466ada",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=481105bbcebf8b67606f5764d9466ada",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-3-서식-중등-3-8-1-4-학교평가-실행-양식.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-3-서식-중등-3.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=481105bbcebf8b67606f5764d9466ada",
-      "priority": 50,
+      "priority": 66,
       "tags": [
         "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-4] 학교평가 실행 양식",
         "경상북도교육청 학교지원종합자료실",
         "studentLife",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3-8-1-5-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3-8-1-5-학교평가-결과-확인서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7346,8 +7073,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7b2bd3ef3a648545c61cfd55d7a62f2f",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3-8-1-5-학교평가-결과-확인서.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3-8-1-5-학교평가-결과-확인서.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-4-서식-중등-3.docx",
       "priority": 50,
       "tags": [
         "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-5] 학교평가 결과 확인서",
@@ -7355,11 +7082,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3-8-1-6-학교평",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3-8-1-6-학교평가-결과-나눔-공유",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-658",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7375,8 +7102,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=124c10fb35f5fa1be87d88c8903d0ca9",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3-8-1-6-학교평가-결과-나눔-공유.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3-8-1-6-학교평가-결과-나눔-공유.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14929-cntntsid-6582-5-서식-중등-3.docx",
       "priority": 50,
       "tags": [
         "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-6] 학교평가 결과 나눔(공유)",
@@ -7384,11 +7111,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14954-cntntsid-6675-0-서식-중등-4-6-1-3-학교폭",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14954-cntntsid-6675-0-서식-중등-4-6-1-3-학교폭력-사안처리-길라잡이",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14954-cntntsid-667",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14954-cntntsid-6675-0-서식-중등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7405,7 +7132,7 @@
       "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e669a89197b18e40ef890cb441de5a33",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e669a89197b18e40ef890cb441de5a33",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14954-cntntsid-6675-0-서식-중등-4-6-1-3-학교폭력-사안처리-길라잡이.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14954-cntntsid-6675-0-서식-중등-4.docx",
       "priority": 74,
       "tags": [
         "학교폭력 사안 조사 - [서식-중등-4-6-1-3] 학교폭력 사안처리 길라잡이",
@@ -7414,11 +7141,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14593-cntntsid-6602-0-서식-교무학사-3-2-1-2-2",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14593-cntntsid-6602-0-서식-교무학사-3-2-1-2-2026학교폭력사안처리",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14593-cntntsid-660",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14593-cntntsid-6602-0-서식-교무학사",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7435,7 +7162,7 @@
       "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=931fd83dcf820df98bf78876ec2ddbdf",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=931fd83dcf820df98bf78876ec2ddbdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14593-cntntsid-6602-0-서식-교무학사-3-2-1-2-2026학교폭력사안처리.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14593-cntntsid-6602-0-서식-교무학사.docx",
       "priority": 80,
       "tags": [
         "학교폭력예방 및 근절 대책 수립 - [서식-교무학사-3-2-1-2] 2026학교폭력사안처리길라잡이(최종)",
@@ -7444,11 +7171,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-0-서식-초등-8-9-1-1-학생생",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-0-서식-초등-8-9-1-1-학생생활교육",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-724",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-0-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7464,7 +7191,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2a9a73c441732d1ea6bc9e3f040cdae",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2a9a73c441732d1ea6bc9e3f040cdae",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-0-서식-초등-8-9-1-1-학생생활교육.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-0-서식-초등-8.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2a9a73c441732d1ea6bc9e3f040cdae",
       "priority": 66,
       "tags": [
@@ -7474,11 +7201,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8-9-1-2-202",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8-9-1-2-2020년-회복적-생활교육",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-724",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7494,8 +7221,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6e2c3fa4adc6e69ceccb1bb78f8a6ac7",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8-9-1-2-2020년-회복적-생활교육.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8-9-1-2-2020년-회복적-생활교육.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14784-cntntsid-7245-1-서식-초등-8.docx",
       "priority": 50,
       "tags": [
         "학생생활교육 - [서식-초등-8-9-1-2] 2020년 회복적 생활교육 안내 자료",
@@ -7503,11 +7230,11 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-1-서식-중등-1-11-1-1-복학",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-1-서식-중등-1-11-1-1-복학통지서-예시",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-639",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-1-서식-중등-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7523,7 +7250,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2a8c72db9d05b16afad07f3fe70b4ad8",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2a8c72db9d05b16afad07f3fe70b4ad8",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-1-서식-중등-1-11-1-1-복학통지서-예시.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-1-서식-중등-1.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2a8c72db9d05b16afad07f3fe70b4ad8",
       "priority": 66,
       "tags": [
@@ -7533,11 +7260,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1-11-1-2-의무",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1-11-1-2-의무교육관리위원회-협의록",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-639",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7553,8 +7280,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3569139fbea10aca61d2fc721d4de92f",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1-11-1-2-의무교육관리위원회-협의록.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1-11-1-2-의무교육관리위원회-협의록.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-2-서식-중등-1.docx",
       "priority": 50,
       "tags": [
         "학적관리(유예,면제 및 정원 외 관리) - [서식-중등-1-11-1-2] 의무교육관리위원회 협의록(예시)",
@@ -7562,11 +7289,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1-11-1-3-취학",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1-11-1-3-취학의무-유예-면제-신청",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-639",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7582,8 +7309,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=05e1e9ed5b14bc0ebc07336d96f75cc1",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1-11-1-3-취학의무-유예-면제-신청.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1-11-1-3-취학의무-유예-면제-신청.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-3-서식-중등-1.docx",
       "priority": 50,
       "tags": [
         "학적관리(유예,면제 및 정원 외 관리) - [서식-중등-1-11-1-3] 취학의무 유예(면제) 신청서(예시)",
@@ -7591,11 +7318,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1-11-1-4-취학",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1-11-1-4-취학의무-유예-면제-통지",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-639",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7611,8 +7338,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=725f75e5219bfb14dd4b7de253f81635",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1-11-1-4-취학의무-유예-면제-통지.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1-11-1-4-취학의무-유예-면제-통지.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-4-서식-중등-1.docx",
       "priority": 50,
       "tags": [
         "학적관리(유예,면제 및 정원 외 관리) - [서식-중등-1-11-1-4] 취학의무 유예(면제) 통지문(예시)",
@@ -7620,11 +7347,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적업무관련서식",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적업무관련서식",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-639",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7640,8 +7367,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e89bbc1c6d7141fe5b329efbb29d7d20",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적업무관련서식.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적업무관련서식.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14859-cntntsid-6399-0-2022-학적.docx",
       "priority": 52,
       "tags": [
         "학적관리(유예,면제 및 정원 외 관리) - 2022 학적업무관련서식",
@@ -7649,11 +7376,11 @@
         "studentLife",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-6753-0-서식-행정-16-5-1-1-재난",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-6753-0-서식-행정-16-5-1-1-재난상황조서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-675",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-6753-0-서식-행정-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7669,7 +7396,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-6753-0-서식-행정-16-5-1-1-재난상황조서.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-6753-0-서식-행정-1.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
       "priority": 78,
       "tags": [
@@ -7679,11 +7406,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-0-서식-중등-4-3-2-1-학교폭",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-0-서식-중등-4-3-2-1-학교폭력예방-및-근절계획-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-664",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-0-서식-중등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7699,7 +7426,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=71a67f42db947b83ee79779b427fc2e1",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=71a67f42db947b83ee79779b427fc2e1",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-0-서식-중등-4-3-2-1-학교폭력예방-및-근절계획.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-0-서식-중등-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=71a67f42db947b83ee79779b427fc2e1",
       "priority": 78,
       "tags": [
@@ -7709,11 +7436,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4-3-2-2-학생자",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4-3-2-2-학생자치순찰대-운영-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-664",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7729,8 +7456,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2646f1ecf8549092535b02061277edfa",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4-3-2-2-학생자치순찰대-운영-계획.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4-3-2-2-학생자치순찰대-운영-계획.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-1-서식-중등-4.docx",
       "priority": 62,
       "tags": [
         "행복한 학교문화 정착을 위한 학교폭력 예방 활동 강화 - [서식-중등-4-3-2-2]학생자치순찰대 운영 계획",
@@ -7738,11 +7465,11 @@
         "schoolViolenceSafety",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4-3-2-3-사이버",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4-3-2-3-사이버폭력-인식-및-대처-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-664",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7758,8 +7485,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=db5542c6015fefc84f7aae15e6b3cc0d",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4-3-2-3-사이버폭력-인식-및-대처.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4-3-2-3-사이버폭력-인식-및-대처.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-2-서식-중등-4.docx",
       "priority": 62,
       "tags": [
         "행복한 학교문화 정착을 위한 학교폭력 예방 활동 강화 - [서식-중등-4-3-2-3]사이버폭력 인식 및 대처 학년별 학습지",
@@ -7767,11 +7494,11 @@
         "schoolViolenceSafety",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-3-서식-중등-4-3-2-4-불법촬",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-3-서식-중등-4-3-2-4-불법촬영-및-유포-행위-관",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-664",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-3-서식-중등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7787,22 +7514,21 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5b5dd0cd7513b71dd135887969937b51",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5b5dd0cd7513b71dd135887969937b51",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-3-서식-중등-4-3-2-4-불법촬영-및-유포-행위-관.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-3-서식-중등-4.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5b5dd0cd7513b71dd135887969937b51",
-      "priority": 62,
+      "priority": 78,
       "tags": [
         "행복한 학교문화 정착을 위한 학교폭력 예방 활동 강화 - [서식-중등-4-3-2-4]불법촬영 및 유포 행위 관련 가정통신문(예시",
         "경상북도교육청 학교지원종합자료실",
         "schoolViolenceSafety",
         "바로사용",
-        "HWP",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4-3-2-5-도박중",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4-3-2-5-도박중독-예방교육-가정통신",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-664",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7818,8 +7544,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b7dd8a75897d0e31647e9137926e138f",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4-3-2-5-도박중독-예방교육-가정통신.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4-3-2-5-도박중독-예방교육-가정통신.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14944-cntntsid-6643-4-서식-중등-4.docx",
       "priority": 62,
       "tags": [
         "행복한 학교문화 정착을 위한 학교폭력 예방 활동 강화 - [서식-중등-4-3-2-5]도박중독 예방교육 가정통신문(예시",
@@ -7827,37 +7553,7 @@
         "schoolViolenceSafety",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
-    },
-    {
-      "id": "form-ready-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-law-cm-cnt",
-      "sourceResourceId": "acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-law-cm-cntnts-cntntsv",
-      "kind": "ready",
-      "status": "ready",
-      "statusLabel": "바로 사용",
-      "title": "행정심판 - 법률상담신청서 양식 다운로드",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "category": "schoolAdmin",
-      "hierarchy": null,
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "format": "hwp",
-      "fileName": "ë¬´ë£ ë²ë¥  ìë´ ì ì²­ì(ìì).hwp",
-      "verifiedFile": true,
-      "sourceUrl": "https://www.gbe.kr/law/cf/fileDownload.do?fileKey=a9a87d64fcbf1d3fad51e0f7a9b54914",
-      "downloadUrl": "https://www.gbe.kr/law/cf/fileDownload.do?fileKey=a9a87d64fcbf1d3fad51e0f7a9b54914",
-      "previewUrl": "",
-      "editableUrl": "https://www.gbe.kr/law/cf/fileDownload.do?fileKey=a9a87d64fcbf1d3fad51e0f7a9b54914",
-      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-law-cm-cntnts-cntntsv.pdf",
-      "plannedEditableUrl": "https://www.gbe.kr/law/cf/fileDownload.do?fileKey=a9a87d64fcbf1d3fad51e0f7a9b54914",
-      "priority": 66,
-      "tags": [
-        "행정심판 - 법률상담신청서 양식 다운로드",
-        "경상북도교육청 학교지원종합자료실",
-        "schoolAdmin",
-        "바로사용",
-        "편집가능"
-      ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-employment-policy-5532-0-붙임1-2021학년도-현장실습-지원금-신청-매뉴얼-pdf",
@@ -7887,7 +7583,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-employment-policy-5532-1-붙임2-2021학년도-현장실습-지원금-업무처리기준-안-pdf",
@@ -7917,7 +7613,7 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
       "id": "form-ready-acquisition-harvest-sen-highjob-employment-policy-5532-2-붙임3-2021학년도-현장실습-지원금-q-a-pdf",
@@ -7947,11 +7643,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15891-cntntsid-7097-0-서식-관리-12-1-1-1-20",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15891-cntntsid-7097-0-서식-관리-12-1-1-1-2023학년도-수학여행-",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15891-cntntsid-709",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15891-cntntsid-7097-0-서식-관리-1",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7968,7 +7664,7 @@
       "previewUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=feb254489c20bf06418fe3dfb55e6175",
       "editableUrl": "",
       "plannedPdfUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=feb254489c20bf06418fe3dfb55e6175",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15891-cntntsid-7097-0-서식-관리-12-1-1-1-2023학년도-수학여행.docx",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15891-cntntsid-7097-0-서식-관리-1.docx",
       "priority": 65,
       "tags": [
         "현장체험학습 - [서식-관리-12-1-1-1] 2023학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
@@ -7977,11 +7673,11 @@
         "바로사용",
         "PDF미리보기"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-9-서식-교원인사-1-5-1-10-",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-9-서식-교원인사-1-5-1-10-유학휴직-서약서-계획",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-689",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-9-서식-교원인사",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -7997,7 +7693,7 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cdd3e0affa643fdd3d99f8860ba53333",
       "previewUrl": "",
       "editableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cdd3e0affa643fdd3d99f8860ba53333",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-9-서식-교원인사-1-5-1-10-유학휴직-서약서-계획.pdf",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-9-서식-교원인사.pdf",
       "plannedEditableUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cdd3e0affa643fdd3d99f8860ba53333",
       "priority": 66,
       "tags": [
@@ -8007,11 +7703,11 @@
         "바로사용",
         "편집가능"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     },
     {
-      "id": "form-ready-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사-1-5-1-4-학",
-      "sourceResourceId": "acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사-1-5-1-4-학교장-의견서",
+      "id": "form-ready-acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-689",
+      "sourceResourceId": "acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사",
       "kind": "ready",
       "status": "ready",
       "statusLabel": "바로 사용",
@@ -8027,8 +7723,8 @@
       "downloadUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=80ccb54900397ec3c2d12250f148ceb1",
       "previewUrl": "",
       "editableUrl": "",
-      "plannedPdfUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사-1-5-1-4-학교장-의견서.pdf",
-      "plannedEditableUrl": "generated/forms/acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사-1-5-1-4-학교장-의견서.docx",
+      "plannedPdfUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사.pdf",
+      "plannedEditableUrl": "generated/forms/acquisition-existing-acquisition-harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15954-cntntsid-6891-3-서식-교원인사.docx",
       "priority": 50,
       "tags": [
         "휴(복)직 관련 공문 및 서식 - [서식-교원인사-1-5-1-4] 학교장 의견서",
@@ -8036,7 +7732,7 @@
         "general",
         "바로사용"
       ],
-      "generatedAt": "2026-12-22T07:14:29.447Z"
+      "generatedAt": "2026-12-22T16:03:40.060Z"
     }
   ]
 }; });
