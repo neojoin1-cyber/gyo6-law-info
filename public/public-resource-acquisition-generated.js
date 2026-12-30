@@ -6,24 +6,24 @@
     root.GYO6_PUBLIC_RESOURCE_ACQUISITION = data;
   }
 })(typeof globalThis !== "undefined" ? globalThis : window, function createPublicResourceAcquisition() { return {
-  "version": "generated-2026-12-30T16-17-45-768Z",
-  "generatedAt": "2026-12-30T16:17:45.768Z",
+  "version": "generated-2026-12-30T22-15-14-139Z",
+  "generatedAt": "2026-12-30T22:15:14.139Z",
   "stats": {
     "existingResources": 1419,
     "missions": 8,
-    "candidates": 1507,
-    "publicCandidates": 1425,
-    "harvestedFiles": 241,
-    "highPriority": 196,
+    "candidates": 1510,
+    "publicCandidates": 1428,
+    "harvestedFiles": 409,
+    "highPriority": 332,
     "directUrlNeeded": 85,
     "byCategory": {
       "careerEmployment": 43,
       "fieldTraining": 181,
       "general": 202,
+      "privacyRecords": 81,
       "schoolAdmin": 256,
       "schoolViolenceSafety": 248,
-      "privacyRecords": 81,
-      "staffLabor": 88,
+      "staffLabor": 91,
       "studentLife": 408
     }
   },
@@ -197,7 +197,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6472-0-리플렛-2023-고졸채용기업-지원정책-pdf",
@@ -221,7 +221,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7004-0-고교-졸업생-지원-혜택-2024-7-pdf",
@@ -245,7 +245,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7195-0-2-2024년-고졸채용기업-지원정책-리플릿-pdf",
@@ -269,7 +269,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7196-1-2024년-고졸청년-지원정책-pdf",
@@ -293,7 +293,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7196-0-4-2024년-고졸청년-지원정책-리플릿-pdf",
@@ -317,7 +317,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145569-0-2025년-고졸채용기업-지원정책-리플릿-pdf",
@@ -341,7 +341,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7492-0-2025년-고졸채용기업-지원정책-자료집-pdf",
@@ -365,7 +365,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145569-1-2025년-고졸채용기업-지원정책-자료집-pdf",
@@ -389,7 +389,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7351-0-자료집-2025년-고졸청년-지원사업-pdf",
@@ -413,7 +413,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7618-0-2-중앙취업지원센터-2026년-고졸채용기업-지원정책-자료집-pdf",
@@ -437,7 +437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7618-1-4-중앙취업지원센터-2026년-고졸채용기업-지원정책-리플릿-pdf",
@@ -461,7 +461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7617-0-1-중앙취업지원센터-2026년-고졸청년-지원정책-자료집-pdf",
@@ -485,7 +485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-7617-1-3-중앙취업지원센터-2026년-고졸청년-지원정책-리플릿-pdf",
@@ -509,7 +509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5531-0-붙임1-고교-취업연계-장려금-신청-매뉴얼-pdf",
@@ -537,7 +537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5531-1-붙임1-법정대리인-동의서-양식-pdf",
@@ -565,7 +565,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-0-붙임-1-1-2026년-고졸청년-지원정책-자료집-pdf",
@@ -593,7 +593,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-1-붙임-1-2-2026년-고졸청년-지원정책-리플릿-pdf",
@@ -621,7 +621,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-2-붙임-2-1-2026년-고졸채용기업-지원정책-자료집-pdf",
@@ -649,7 +649,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145654-3-붙임-2-2-2026년-고졸채용기업-지원정책-리플릿-pdf",
@@ -677,7 +677,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-career-employment-library-6716-0-인천-취업지원센터-리플렛-pdf",
@@ -701,7 +701,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5522-0-2021년-청년내일채움공제-시행지침-게시-pdf",
@@ -725,7 +725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-44049-0-공문-안전-권익-확보를-위한-직업계고-현장실습-추가-개선방안-알림-pdf",
@@ -749,7 +749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-38919-0-공문-직업계고-현장실습-안전점검-등을-통한-안전사고-예방-철저-pdf",
@@ -773,7 +773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-146624-1-기특한명장-명장진로프로그램-매뉴얼-명장용-pdf",
@@ -797,7 +797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-146624-0-기특한명장-명장진로프로그램-매뉴얼-학교용-pdf",
@@ -821,7 +821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-38919-1-붙임1-산업안전점검표-공통-hwp",
@@ -849,7 +849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-38919-2-붙임2-2021-직업계고-산업안전-매뉴얼-pdf",
@@ -877,7 +877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7291-0-2025년-hifive-현장실습-관리시스템-매뉴얼-학교용-pdf",
@@ -901,7 +901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7349-0-2025-현장실습-바로가기-및-실습일지-작성방법-휴대폰용-pdf",
@@ -925,7 +925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7292-0-2025년-hifive-사용자-매뉴얼-학생용-pdf",
@@ -949,7 +949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7287-0-서식-2025년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -977,7 +977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7290-0-2025년-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf",
@@ -1001,7 +1001,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7290-1-2025-직업계고-현장실습생-보험가입-및-수당-세무회계처리-pdf",
@@ -1025,7 +1025,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-126838-0-교안-반도체-사업장-현장실습생을-위한-건강관리-길잡이-ppt-pptx",
@@ -1049,7 +1049,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-37096-0-붙임1-2021학년도-직업계고-현장실습-운영-매뉴얼-서식-hwp",
@@ -1077,7 +1077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-37096-1-붙임2-안내-산업체-현장실습-참여-동의서-학부모-동의서-서식-안내-pptx",
@@ -1105,7 +1105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-3-서식-2025년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1133,7 +1133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-4-서식-2026년-개정-직업계고-현장실습-공통매뉴얼-서식모음집-hwp",
@@ -1161,7 +1161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-4-서식-2024년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1189,7 +1189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-0-안전보건공단-직업계고-카드북1-차량계-건설기계작업-웹용-pdf",
@@ -1213,7 +1213,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-1-안전보건공단-직업계고-카드북2-중량물운반-웹용-pdf",
@@ -1237,7 +1237,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-2-안전보건공단-직업계고-카드북3-금속성형기계작업-웹용-pdf",
@@ -1261,7 +1261,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-3-안전보건공단-직업계고-카드북4-금속절삭기계-웹용-pdf",
@@ -1285,7 +1285,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-4-안전보건공단-직업계고-카드북5-식품제조작업-웹용-pdf",
@@ -1309,7 +1309,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-132949-5-안전보건공단-직업계고-카드북6-세척제취급작업-웹용-pdf",
@@ -1333,7 +1333,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134917-0-붙임-2024-현장실습-매뉴얼-주요-변경사항-신구대조표-hwpx",
@@ -1361,7 +1361,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-3-2025-직업계고-현장실습생-강의안-최종-25-06-30-pdf",
@@ -1385,7 +1385,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-4-2026-직업계고-현장실습생-강의안-최종-pdf",
@@ -1409,7 +1409,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-72151-0-산업안전-매뉴얼-pdf",
@@ -1433,7 +1433,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-65570-0-최종-2022-직업계고-현장실습생-대상-강의안-pdf",
@@ -1457,7 +1457,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127332-0-1-1-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf",
@@ -1481,7 +1481,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127332-2-1-2-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-학교용-hwp",
@@ -1505,7 +1505,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-2-1-통합본-2026년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -1529,7 +1529,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-128160-0-1-2023년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -1553,7 +1553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-0-1-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-학교용-pdf",
@@ -1577,7 +1577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134988-0-1-직업계고-현장실습-운영-공통-매뉴얼-안내-2024년-개정-주요-변경사항-pdf",
@@ -1601,7 +1601,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-38639-0-1-한국공인노무사회-2021-직업계고-산업안전-매뉴얼-pdf",
@@ -1625,7 +1625,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-0-1-한국공인노무사회-직업계고-실험-실습실-안전보건관리-매뉴얼-pdf",
@@ -1649,7 +1649,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-3-2-공업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -1673,7 +1673,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127332-1-2-2023년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -1701,7 +1701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-1-2-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-기업용-pdf",
@@ -1725,7 +1725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134988-1-2-직업계고-현장실습-운영의-이해-pdf",
@@ -1749,7 +1749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-1-2-한국공인노무사회-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -1773,7 +1773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-30450-0-2019학년도-직업계고-현장실습-운영-매뉴얼-수정본-hwp",
@@ -1797,7 +1797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-29681-0-2019학년도-직업계고-현장실습-운영-안내자료-배포용-pptx",
@@ -1821,7 +1821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-4237-0-현장실습-참여-기업-지원정책-현황-수정-pdf",
@@ -1845,7 +1845,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-32692-0-2020학년도-직업계고-현장실습-운영-안내자료-배부용-pdf",
@@ -1869,7 +1869,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-73129-0-2022개정-직업계고현장실습운영공통매뉴얼-학교용-최종본-0630-hwp",
@@ -1893,7 +1893,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-65309-0-2022년-개정-직업계고-현장실습-운영-공통-매뉴얼-학교용-1-pdf",
@@ -1917,7 +1917,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6641-0-매뉴얼-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-pdf",
@@ -1941,7 +1941,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-6465-0-붙임1-2023학년도-현장실습-지원금-통합신청-사전신청-매뉴얼-학생용-pdf",
@@ -1969,7 +1969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-6465-1-붙임2-2023학년도-현장실습-지원금-faq-pdf",
@@ -1997,7 +1997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6470-0-1-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-기업용-1-pdf",
@@ -2021,7 +2021,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6470-1-2-2023년-개정-현장실습-간편-매뉴얼-기업용-1-pdf",
@@ -2045,7 +2045,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127566-0-2023년-개정-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf",
@@ -2069,7 +2069,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127566-1-2023년-개정-현장실습-간편-매뉴얼-기업용-pdf",
@@ -2093,7 +2093,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127647-0-2023년-개정-현장실습-간편-매뉴얼-학교용-pdf",
@@ -2117,7 +2117,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127696-1-2023년-hifive-현장실습-관리시스템-매뉴얼-학교-pdf",
@@ -2141,7 +2141,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-127696-0-2023년-hifive-현장실습-활용-매뉴얼-학생-pdf",
@@ -2165,7 +2165,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7128-0-2024-직업계고-취업실무-매뉴얼-내지-학생용-pdf",
@@ -2189,7 +2189,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7147-0-최종-2024-직업계고-취업실무-매뉴얼-내지-교사용-pdf",
@@ -2213,7 +2213,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6962-0-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf-pdf",
@@ -2241,7 +2241,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6963-0-서식-2024년-개정-직업계고-현장실습-매뉴얼-서식모음집-hwp",
@@ -2269,7 +2269,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6961-0-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-한글-hwp",
@@ -2297,7 +2297,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6961-1-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf-pdf",
@@ -2325,7 +2325,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-3-2024년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -2349,7 +2349,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-0-2024년-직업계고-현장실습-산업안전-핸드북-건설-pdf",
@@ -2373,7 +2373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-1-2024년-직업계고-현장실습-산업안전-핸드북-공업-pdf",
@@ -2397,7 +2397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-2-2024년-직업계고-현장실습-산업안전-핸드북-농수산상업및가사-pdf",
@@ -2421,7 +2421,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-135480-4-2024년-직업계고-현장실습생-대상-강의안-pdf",
@@ -2445,7 +2445,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134651-0-2024년-hifive-현장실습-관리시스템-매뉴얼-학교용-pdf",
@@ -2469,7 +2469,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134651-1-2024년-hifive-현장실습-관리시스템-매뉴얼-학생용-pdf",
@@ -2493,7 +2493,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6959-0-2024년-hifive-현장실습-관리시스템-매뉴얼-학생용-pdf",
@@ -2517,7 +2517,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7198-0-2024학년도-고졸-취업-활성화-지원-사업-안내-리플릿-pdf",
@@ -2541,7 +2541,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7347-0-2025-직업계고-취업실무-매뉴얼-내지-학생용-최종-pdf",
@@ -2565,7 +2565,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7331-0-2025-직업계고-취업실무-매뉴얼-최종-pdf",
@@ -2589,7 +2589,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-141253-0-2025-현장실습-바로가기-및-실습일지-작성방법-휴대폰용-pdf",
@@ -2613,7 +2613,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-0-2025년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -2637,7 +2637,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-1-2025년-직업계고-현장실습-산업안전-핸드북-건설-pdf",
@@ -2661,7 +2661,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-4-2025년-직업계고-현장실습-산업안전-핸드북-공업-pdf",
@@ -2685,7 +2685,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-141274-2-2025년-직업계고-현장실습-산업안전-핸드북-농업-수산-해운-상업-및-가사-실업-pdf",
@@ -2709,7 +2709,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7313-0-2025-직업계고-현장실습생-보험가입-및-수당-세무회계처리-pdf",
@@ -2733,7 +2733,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-2-2025년-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf",
@@ -2757,7 +2757,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-0-2025년-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf",
@@ -2781,7 +2781,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140473-1-2025년-hifive-사용자-매뉴얼-학생용-250820-pdf",
@@ -2805,7 +2805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140473-0-2025년-hifive-현장실습-관리시스템-매뉴얼-학교용-v-1-4-250820-pdf",
@@ -2829,7 +2829,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7294-0-01-2025학년도-현장실습-지원금-통합신청-매뉴얼-pdf",
@@ -2853,7 +2853,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7294-1-02-2025학년도-현장실습-지원금-faq-pdf",
@@ -2877,7 +2877,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7638-0-2026-직업계고-취업실무매뉴얼-교사용-최종-pdf",
@@ -2901,7 +2901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7637-0-2026-직업계고-취업실무매뉴얼-학생용-최종-pdf",
@@ -2925,7 +2925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7607-0-2026-현장실습-기업현장교육-지원-pdf",
@@ -2949,7 +2949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7606-0-2026-현장실습-지원금-신청방법-pdf",
@@ -2973,7 +2973,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145403-0-2026-hifive-시스템-매뉴얼-학교용-0907-pdf",
@@ -2997,7 +2997,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145403-1-2026-hifive-시스템-매뉴얼-학생용-0819-pdf",
@@ -3021,7 +3021,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7578-0-서식-2026년-개정-직업계고-현장실습-공통매뉴얼-서식모음집-hwp",
@@ -3049,7 +3049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-3-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-리플릿-기업용-pdf",
@@ -3073,7 +3073,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145174-2-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-리플릿-학교용-pdf",
@@ -3097,7 +3097,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-0-1-통합본-2026년-직업계고-현장실습-산업안전-매뉴얼-pdf",
@@ -3121,7 +3121,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-1-2-공업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3145,7 +3145,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-2-3-건설-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3169,7 +3169,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7634-3-4-농업-수산해운-상업-가사실업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3193,7 +3193,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7574-0-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-책자-기업용-pdf",
@@ -3217,7 +3217,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7574-1-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-기업용-pdf",
@@ -3241,7 +3241,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7553-0-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-책자-학교용-pdf",
@@ -3265,7 +3265,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7553-1-2026년-개정-직업계고-현장실습-운영-공통매뉴얼-학교용-pdf",
@@ -3289,7 +3289,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7575-0-2026-hifive-시스템-매뉴얼-학교용-0519-압축-pdf",
@@ -3313,7 +3313,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7575-1-2026-hifive-시스템-매뉴얼-학생용-0818-pdf",
@@ -3337,7 +3337,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-6958-0-2024년-개인정보활용동의서-서식-hwp",
@@ -3365,7 +3365,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-0-3-건설-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3389,7 +3389,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-128161-0-3-2023년-직업계고-현장실습생-대상-강의안-pdf",
@@ -3413,7 +3413,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-38639-1-3-한국공인노무사회-2021-실습생을-위한-꼭-알아야-할-현장실습-미니책자-pdf",
@@ -3437,7 +3437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-2-3-한국공인노무사회-직업계고-현장실습-기업지원정책-전단-pdf",
@@ -3461,7 +3461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-145895-1-4-농업-수산해운-상업-가사실업-2026년-직업계고-현장실습-산업안전-핸드북-pdf",
@@ -3485,7 +3485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-33248-3-4-한국공인노무사회-2020-실습생을-위한-꼭-알아야-할-현장실습-미니책자-pdf",
@@ -3509,7 +3509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7314-0-서식-기업현장교사-자격-확인서-hwp",
@@ -3537,7 +3537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-1-리플릿-직업계고-현장실습-운영-공통-매뉴얼-기업용-최종-pdf",
@@ -3561,7 +3561,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-140762-4-리플릿-직업계고-현장실습-운영-공통-매뉴얼-학교용-최종-pdf",
@@ -3585,7 +3585,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-126838-1-반도체사업장-현장실습생-건강관리-길잡이-웹용-단면-pdf",
@@ -3609,7 +3609,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-65389-0-붙임-2022학년도-현장실습-지원금-사전신청-매뉴얼-최종-pdf",
@@ -3637,7 +3637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-1-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-한글-hwp",
@@ -3665,7 +3665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-0-붙임1-2024-직업계고-현장실습-운영-공통-매뉴얼-학교용-pdf-pdf",
@@ -3693,7 +3693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-3-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-한글-hwp",
@@ -3721,7 +3721,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134743-2-붙임2-2024-직업계고-현장실습-운영-공통-매뉴얼-기업용-pdf-pdf",
@@ -3749,7 +3749,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-46051-0-붙임2-실습기업-수정-기능-이용-매뉴얼-pdf",
@@ -3777,7 +3777,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-44049-1-안전-권익-확보를-위한-직업계고-현장실습-추가-개선방안-hwp",
@@ -3801,7 +3801,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-0-직업계고-현장실습-운영-간편-매뉴얼-기업용-0713-pdf",
@@ -3825,7 +3825,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-1-직업계고-현장실습-운영-간편-매뉴얼-학생-학교용-0713-pdf",
@@ -3849,7 +3849,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-2-직업계고-현장실습-운영-매뉴얼-기업용-내지0713-pdf",
@@ -3873,7 +3873,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-75109-3-직업계고-현장실습-운영-매뉴얼-학교용-내지0713-pdf",
@@ -3897,7 +3897,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7767-0-현장실습-중점관리-기업-현황-xls",
@@ -3921,7 +3921,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5532-0-붙임1-2021학년도-현장실습-지원금-신청-매뉴얼-pdf",
@@ -3949,7 +3949,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5532-1-붙임2-2021학년도-현장실습-지원금-업무처리기준-안-pdf",
@@ -3977,7 +3977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5532-2-붙임3-2021학년도-현장실습-지원금-q-a-pdf",
@@ -4005,7 +4005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-field-training-7576-0-현장실습생-노동인권-권익보호-및-산업안전보건교육-관리자-매뉴얼-총괄교사용-pdf",
@@ -4029,7 +4029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134596-1-hifive-권한-부여-사용자-매뉴얼-공인노무사회-pdf",
@@ -4053,7 +4053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-134596-0-hifive-권한-부여-사용자-매뉴얼-학교-pdf",
@@ -4077,7 +4077,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-hifive-education-library-143951-0-q-실습일지-휴무일-처리-매뉴얼-pdf",
@@ -4101,7 +4101,415 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16564-cntntsid-7008-0-서식-중특-8-4-4-1-1가정-2자녀-특수교육대상학생-지원-신청서",
+      "category": "general",
+      "type": "form",
+      "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-중특-8-4-4-1] 1가정 2자녀 특수교육대상학생 지원 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "1가정 2자녀 특수교육대상학생 지원 [서식-중특-8-4-4-1] 1가정 2자녀 특수교육대상학생 지원 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=24ba80100c81c5974016877b2b74ca8a",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=24ba80100c81c5974016877b2b74ca8a",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16564-cntntsid-7008-1-서식-중특-8-4-4-2-1가정-2자녀-특수교육대상학생-지원-내역-학교-보관용",
+      "category": "general",
+      "type": "form",
+      "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-중특-8-4-4-2] 1가정 2자녀 특수교육대상학생 지원 내역(학교 보관용)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "1가정 2자녀 특수교육대상학생 지원 [서식-중특-8-4-4-2] 1가정 2자녀 특수교육대상학생 지원 내역(학교 보관용)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=efe30577730c31584e5299ddd0046ddb",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=efe30577730c31584e5299ddd0046ddb",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-16564-cntntsid-7008-2-서식-중특-8-4-4-3-1가정-2자녀-특수교육대상학생-지원-내역-체크리스트-지원-제외-항목-포함",
+      "category": "general",
+      "type": "form",
+      "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-중특-8-4-4-3] 1가정 2자녀 특수교육대상학생 지원 내역-체크리스트(지원 제외 항목 포함)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "1가정 2자녀 특수교육대상학생 지원 [서식-중특-8-4-4-3] 1가정 2자녀 특수교육대상학생 지원 내역-체크리스트(지원 제외 항목 포함)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d0d57d436676138b303fbbf6b43150d",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d0d57d436676138b303fbbf6b43150d",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15625-cntntsid-7035-0-2023학년도-교육공무원-초등-인사관리지침-pdf",
+      "category": "general",
+      "type": "rule",
+      "title": "근무성적 평정 관련 규정 - 2023학년도 교육공무원(초등) 인사관리지침",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "근무성적 평정 근무성적 평정 관련 규정 2023학년도 교육공무원(초등) 인사관리지침.pdf",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a5affddbdecf16c5aa7e23083491a3dd",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15625-cntntsid-7035-2-2026학년도-교육공무원-중등-인사관리지침",
+      "category": "general",
+      "type": "rule",
+      "title": "근무성적 평정 관련 규정 - 2026학년도 교육공무원(중등) 인사관리지침",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "근무성적 평정 근무성적 평정 관련 규정 2026학년도 교육공무원(중등) 인사관리지침",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d589d548f2c48b10cc91d41151c85b4a",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15626-cntntsid-7037-0-서식-교원인사-4-3-2-1-근무성적-평정점",
+      "category": "general",
+      "type": "form",
+      "title": "근무성적 평정 세부 방법 - [서식-교원인사-4-3-2-1]근무성적 평정점",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "근무성적 평정 세부 방법 [서식-교원인사-4-3-2-1]근무성적 평정점",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbe05ed69a24f213cff6748414d90023",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbe05ed69a24f213cff6748414d90023",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15629-cntntsid-7041-0-서식-교원인사-7-7-4-2-교육성적-환산점-조견표",
+      "category": "general",
+      "type": "form",
+      "title": "연수성적 평정 세부 방법 - [서식-교원인사-7-7-4-2] 교육성적 환산점 조견표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "연수성적 평정 세부 방법 [서식-교원인사-7-7-4-2] 교육성적 환산점 조견표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8308fa078373ed3870b75925cedc65e1",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8308fa078373ed3870b75925cedc65e1",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-0-서식-초등-6-6-1-1-개인별상담카드",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-1] 개인별상담카드",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-1] 개인별상담카드",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-1-서식-초등-6-6-1-2-식습관조사",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-2] 식습관조사",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-2] 식습관조사",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-2-서식-초등-6-6-1-3-운동습관조사",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-3] 운동습관조사",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-3] 운동습관조사",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-3-서식-초등-6-6-1-4-행동습관조사",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-4] 행동습관조사",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-4] 행동습관조사",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-4-서식-초등-6-6-1-5-감정과-식품섭취에-대한-조사",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-5] 감정과 식품섭취에 대한 조사",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-5] 감정과 식품섭취에 대한 조사",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-5-서식-초등-6-6-1-6-가족-식습관-조사",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-6] 가족 식습관 조사",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-6] 가족 식습관 조사",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-6-서식-초등-6-6-1-7-개인별상담카드개인별-상담자-카드-학생",
+      "category": "general",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-7] 개인별상담카드개인별 상담자 카드(학생)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-7] 개인별상담카드개인별 상담자 카드(학생)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-9-학교-영양상담-매뉴얼",
+      "category": "general",
+      "type": "guide",
+      "title": "영양상담의 계획 - 학교 영양상담 매뉴얼",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 학교 영양상담 매뉴얼",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1cac6bb045765da905de85bbbdea8c07",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5469-0-조기취업형-계약학과-선도대학육성-사업개요-pdf",
@@ -4125,7 +4533,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-sen-highjob-employment-policy-5469-1-조기취업형-계약학과-참여대학-홈페이지-및-연락처-pdf",
@@ -4149,16 +4557,540 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "harvest-gbe-school-accounting-1475036-0-일잘러의학교회계실무-pdf",
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-23517-cntntsid-9547-0-서식-유특-6-5-2-1-자원봉사자-모집공고",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-1 자원봉사자 모집공고",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-1 자원봉사자 모집공고",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d471f6fc09d32d714829ba89499a0bd5",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d471f6fc09d32d714829ba89499a0bd5",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-23517-cntntsid-9547-1-서식-유특-6-5-2-2-자원봉사활동-참여-신청서",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-2 자원봉사활동 참여 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-2 자원봉사활동 참여 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f4dbe16efa5fecfcada7c2f700cd8b12",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f4dbe16efa5fecfcada7c2f700cd8b12",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-23517-cntntsid-9547-2-서식-유특-6-5-2-3-특수교육지원-자원봉사자-위촉장",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-3 특수교육지원 자원봉사자 위촉장",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-3 특수교육지원 자원봉사자 위촉장",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7f510645dcd5231d4e26e45a57236c24",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7f510645dcd5231d4e26e45a57236c24",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-23517-cntntsid-9547-3-서식-유특-6-5-2-4-특수교육지원-자원봉사-확인서-및-활동-내역",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-4 특수교육지원 자원봉사 확인서 및 활동 내역",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-4 특수교육지원 자원봉사 확인서 및 활동 내역",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa0258fcb145111226db63397d1836bf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa0258fcb145111226db63397d1836bf",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-23517-cntntsid-9547-5-서식-유특-6-5-2-6-장애인학대관련범죄-등-경력-조회-동의서",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-6 장애인학대관련범죄 등 경력 조회 동의서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-6 장애인학대관련범죄 등 경력 조회 동의서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba296cffc75956bf51a2aedd8ab11bd3",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba296cffc75956bf51a2aedd8ab11bd3",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-1-서식-유특-6-1-1-2-특수교육대상학생-선정-배치-신청서",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-2 특수교육대상학생 선정 · 배치 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-2 특수교육대상학생 선정 · 배치 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8867f24da36aadcd371982e89d0d842f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8867f24da36aadcd371982e89d0d842f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-2-서식-유특-6-1-1-3-학교장-의견서",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-3 학교장 의견서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-3 학교장 의견서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c8747ba906ec4875acfd69d49df4aeff",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c8747ba906ec4875acfd69d49df4aeff",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-4-서식-유특-6-1-1-5-기초-조사-카드-담임교사용",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-5 기초 조사 카드(담임교사용)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-5 기초 조사 카드(담임교사용)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba8b0dd252f9333827e7b28f4068df2",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba8b0dd252f9333827e7b28f4068df2",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-5-서식-유특-6-1-1-6-기초-조사-카드-보호자용",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-6 기초 조사 카드(보호자용)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-6 기초 조사 카드(보호자용)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=68c6609c70815258097f119d4adc2de9",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=68c6609c70815258097f119d4adc2de9",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-6-서식-유특-6-1-1-7-선정-배치-결과-통지서",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-7 선정 배치 결과 통지서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-7 선정 배치 결과 통지서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ea2ed87e8e871f228ae616da29d0e1be",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ea2ed87e8e871f228ae616da29d0e1be",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-7-서식-유특-6-1-1-8-학교장-기관장-의견서-건강장애학생용",
+      "category": "general",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-8 학교장(기관장)의견서(건강장애학생용)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-8 학교장(기관장)의견서(건강장애학생용)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=950bdfc53ee37fb68c8311bf925651e6",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=950bdfc53ee37fb68c8311bf925651e6",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-7-서식-초등-6-6-1-8-월-상담기록부",
+      "category": "privacyRecords",
+      "type": "form",
+      "title": "영양상담의 계획 - [서식-초등–6-6-1-8] ( )월 상담기록부",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-8] ( )월 상담기록부",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-3-정보공개-매뉴얼",
+      "category": "privacyRecords",
+      "type": "guide",
+      "title": "정보공개 청구 및 접수 - 정보공개 매뉴얼",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "정보공개 정보공개 청구 및 접수 정보공개 매뉴얼",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a64155a1f38aaf37da5914182865b147",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-integrated-library-1561095-1-정보공개-운영-매뉴얼",
+      "category": "privacyRecords",
+      "type": "guide",
+      "title": "통합자료실 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청",
+      "query": "학교운영 통합자료실 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 통합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 통합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-3-서식-유특-6-1-1-4-개인정보-수집-이용에-관한-동의서",
+      "category": "privacyRecords",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-4 개인정보 수집 · 이용에 관한 동의서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-4 개인정보 수집 · 이용에 관한 동의서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5ea758954420e4ccc7362082a772fe45",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5ea758954420e4ccc7362082a772fe45",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20861-cntntsid-8630-0-서식-유-4-3-2-1-유치원-긴급돌봄-운영계획",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "긴급 돌봄 - [서식-유-4-3-2-1] 유치원 긴급돌봄 운영계획",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "긴급 돌봄 [서식-유-4-3-2-1] 유치원 긴급돌봄 운영계획",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=810ac12e00e0921f38e990a96ce49139",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=810ac12e00e0921f38e990a96ce49139",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20861-cntntsid-8630-1-서식-유-4-3-2-2-유치원-긴급돌봄-안내장",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "긴급 돌봄 - [서식-유-4-3-2-2] 유치원 긴급돌봄 안내장",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "긴급 돌봄 [서식-유-4-3-2-2] 유치원 긴급돌봄 안내장",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=147ef82d9613df1b76c56c26d9d43646",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=147ef82d9613df1b76c56c26d9d43646",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20861-cntntsid-8630-2-서식-유-4-3-2-3-유치원-긴급돌봄-운영-및-귀가-일지",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "긴급 돌봄 - [서식-유-4-3-2-3] 유치원 긴급돌봄 운영 및 귀가 일지",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "긴급 돌봄 [서식-유-4-3-2-3] 유치원 긴급돌봄 운영 및 귀가 일지",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b6be28e93c93a96e4e7b92c693e06803",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b6be28e93c93a96e4e7b92c693e06803",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20861-cntntsid-8630-3-서식-유-4-3-2-4-유치원-긴급돌봄-비상연락망",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "긴급 돌봄 - [서식-유-4-3-2-4] 유치원 긴급돌봄 비상연락망",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "긴급 돌봄 [서식-유-4-3-2-4] 유치원 긴급돌봄 비상연락망",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b0f68c40444578dc064d0be33ee7245f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b0f68c40444578dc064d0be33ee7245f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1297292-0-2023-3-2-2023학년도-학교회계-예산편성-기본지침-최종-개정사항-반영-pdf",
       "category": "schoolAdmin",
       "type": "guide",
-      "title": "안내·지침서 - 일잘러의학교회계실무",
+      "title": "안내·지침서 - ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영",
       "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 일잘러의학교회계실무.pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1475036/doc_5d34v1f14=d7vb6=48v7c=81vbb=4451v2439v2bdb_v2384.pdf",
+      "query": "예산편성 안내·지침서 ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영.pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1297292/doc_6963v319b=37vbf=42ve8=93vf3=6406v8298vc299_v8158.pdf",
       "searchDomain": "gbe.kr",
       "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
       "priority": "high",
@@ -4173,15 +5105,135 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "harvest-gbe-school-accounting-1475036-1-정보공개-운영-매뉴얼",
+      "id": "harvest-gbe-school-accounting-1459768-0-2025-공립학교회계예산편성-지침-최종-인쇄본-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본).pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_9a98vc876=72v84=4dv2b=b3v1f=f910vaa81v044b_v4304.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1459768-1-2025학년도-공립학교회계-예산편성-기본지침-인쇄본-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본).hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_97edv79dc=ebv17=4cvd1=94vc9=d1c4vc4b0vbd1d_v6834.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-983816-0-2022학년도-학교회계-예산편성-기본지침-최종-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - ★2022학년도_학교회계_예산편성_기본지침(최종)",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 ★2022학년도_학교회계_예산편성_기본지침(최종).hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_983816/doc_4524v967d=edv21=4fv76=a7vf3=5c61v609ev448c_v2162.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-389975-0-2020학년도-학교회계-예산편성-기본지침-2019-11-29-홈페이지-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지.hwp",
+      "url": "https://www.gbe.kr/uploads/BOARD/2019/12/BOARD_201912031155438051691859.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-884918-0-2021학년도-학교회계-예산편성-기본지침-2021-홈페이지-hwp",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "안내·지침서 - 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지",
+      "provider": "경상북도교육청",
+      "query": "예산편성 안내·지침서 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지.hwp",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_884918/doc_941dvfdba=24v92=4cvcb=bcvb3=5776va1e9vd0b7_v5335.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교회계 안내·지침서",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-school-accounting-1459768-2-정보공개-운영-매뉴얼",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - 정보공개 운영 매뉴얼",
       "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 정보공개 운영 매뉴얼",
+      "query": "예산편성 안내·지침서 정보공개 운영 매뉴얼",
       "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
       "searchDomain": "gbe.kr",
       "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
@@ -4197,15 +5249,15 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "harvest-gbe-school-accounting-1475036-2-pdf-다운로드",
+      "id": "harvest-gbe-school-accounting-1459768-3-pdf-다운로드",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - PDF 다운로드",
       "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 PDF 다운로드",
+      "query": "예산편성 안내·지침서 PDF 다운로드",
       "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
       "searchDomain": "gbe.kr",
       "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
@@ -4221,7 +5273,495 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-0-서식-유-4-3-1-1-엄마품돌봄-운영-계획",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "엄마품 돌봄 - [서식-유-4-3-1-1] 엄마품돌봄 운영 계획",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "엄마품 돌봄 [서식-유-4-3-1-1] 엄마품돌봄 운영 계획",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-1-서식-유-4-3-1-2-엄마품-돌봄-신청서",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "엄마품 돌봄 - [서식-유-4-3-1-2] 엄마품 돌봄 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "엄마품 돌봄 [서식-유-4-3-1-2] 엄마품 돌봄 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-2-서식-유-4-3-1-3-엄마품돌봄-비상연락망",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "엄마품 돌봄 - [서식-유-4-3-1-3] 엄마품돌봄 비상연락망",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "엄마품 돌봄 [서식-유-4-3-1-3] 엄마품돌봄 비상연락망",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-3-서식-유-4-3-1-4-엄마품돌봄-운영-및-귀가일지",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "엄마품 돌봄 - [서식-유-4-3-1-4] 엄마품돌봄 운영 및 귀가일지",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "엄마품 돌봄 [서식-유-4-3-1-4] 엄마품돌봄 운영 및 귀가일지",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-5-서식-유-4-3-1-6-2026학년도-돌봄유치원-운영계획",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "엄마품 돌봄 - [서식-유-4-3-1-6] 2026학년도 돌봄유치원 운영계획",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "엄마품 돌봄 [서식-유-4-3-1-6] 2026학년도 돌봄유치원 운영계획",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15358-cntntsid-6639-0-서식-행정-11-1-2-1-지출품의서",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "예산집행 품의[발의] - [서식-행정-11-1-2-1] 지출품의서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "예산집행 품의[발의] [서식-행정-11-1-2-1] 지출품의서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=edf5a4c6b37f625c15adb79c6c4a4599",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=edf5a4c6b37f625c15adb79c6c4a4599",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-0-서식-행정-5-2-1-1-정보공개청구서",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "정보공개 청구 및 접수 - [서식-행정-5-2-1-1] 정보공개청구서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "정보공개 정보공개 청구 및 접수 [서식-행정-5-2-1-1] 정보공개청구서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-1-서식-행정-5-2-1-2-정보공개구술청구서",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "정보공개 청구 및 접수 - [서식-행정-5-2-1-2] 정보공개구술청구서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "정보공개 정보공개 청구 및 접수 [서식-행정-5-2-1-2] 정보공개구술청구서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15284-cntntsid-6458-2-서식-행정-5-2-1-3-정보공개처리대장",
+      "category": "schoolAdmin",
+      "type": "form",
+      "title": "정보공개 청구 및 접수 - [서식-행정-5-2-1-3] 정보공개처리대장",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "정보공개 정보공개 청구 및 접수 [서식-행정-5-2-1-3] 정보공개처리대장",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-integrated-library-1561095-0-2025-학교운영위원회-길잡이-최종본-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "통합자료실 - 2025 학교운영위원회 길잡이(최종본)",
+      "provider": "경상북도교육청",
+      "query": "학교운영 통합자료실 2025 학교운영위원회 길잡이(최종본).pdf",
+      "url": "https://www.gbe.kr/upload/dep_asn/na/bbs_2710/ntt_1561095/doc_95d5vdab7=d0vdf=41vec=80v9c=1ea6vd1cev2d04_v5649.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 통합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 통합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-integrated-library-1361451-0-학교운영위원회-핸드북-2023년-개정-pdf",
+      "category": "schoolAdmin",
+      "type": "guide",
+      "title": "통합자료실 - 학교운영위원회 핸드북(2023년 개정)",
+      "provider": "경상북도교육청",
+      "query": "학교운영 통합자료실 학교운영위원회 핸드북(2023년 개정).pdf",
+      "url": "https://www.gbe.kr/upload/dep_asn/na/bbs_2710/ntt_1361451/doc_fd64v90db=41v17=4dv7b=8cv4c=2929vf8bcv3d6b_v8142.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 통합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 통합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14946-cntntsid-6652-0-서식-중등-4-3-4-1-의무교육단계-미인정결석-학생-관리-기준",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-1]의무교육단계 미인정결석 학생 관리 기준",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-1]의무교육단계 미인정결석 학생 관리 기준",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=01d0f3a9a5507b592af87332b436478c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=01d0f3a9a5507b592af87332b436478c",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15889-cntntsid-7076-0-서식-관리-10-4-1-1-학교-식중독-의심환자-발생-보고-서식",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "급식 안전 관리 - [서식-관리-10-4-1-1] 학교 식중독 의심환자 발생 보고 서식",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "급식 안전 관리 [서식-관리-10-4-1-1] 학교 식중독 의심환자 발생 보고 서식",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ffe80c04dc710f44b15178f47ccc9ebd",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ffe80c04dc710f44b15178f47ccc9ebd",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-health-response-781596-0-정보공개-운영-매뉴얼",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "대응지침 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청",
+      "query": "마스크 대응지침 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 감염병 대응지침에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 감염병 대응지침",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-health-response-781596-1-pdf-다운로드",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "대응지침 - PDF 다운로드",
+      "provider": "경상북도교육청",
+      "query": "마스크 대응지침 PDF 다운로드",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 감염병 대응지침에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 감염병 대응지침",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-0-서식-초등-5-3-1-1-보건교육-운영계획-예시",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-1] 보건교육 운영계획(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "보건교육 보건교육 계획수립 및 운영 [서식-초등-5-3-1-1] 보건교육 운영계획(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-1-서식-초등-5-3-1-2-학생-건강증진-프로그램-계획-예시",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-2] 학생 건강증진 프로그램 계획(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "보건교육 보건교육 계획수립 및 운영 [서식-초등-5-3-1-2] 학생 건강증진 프로그램 계획(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14699-cntntsid-6955-2-서식-초등-5-3-1-3-유인물-및-홍보-교육자료-예시",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-3] 유인물 및 홍보 교육자료(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "보건교육 보건교육 계획수립 및 운영 [서식-초등-5-3-1-3] 유인물 및 홍보 교육자료(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1548192-0-25-학교폭력-사안처리-가이드북-pdf",
@@ -4245,7 +5785,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1569593-0-26-학교폭력-사안처리-가이드북-pdf",
@@ -4269,7 +5809,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-588219-1-서식-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-hwp",
@@ -4297,7 +5837,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1562027-0-교육부-학교-내-성희롱-성폭력-사안대응-업무안내서-2025년-개정-pdf",
@@ -4321,7 +5861,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-588219-0-학교-성희롱성폭력-사안처리-컨설팅-매뉴얼-pdf",
@@ -4345,7 +5885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1509624-0-1-2023년-사안처리-가이드북-hwpx",
@@ -4369,7 +5909,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1560985-0-16-디지털-성폭력-및-딥페이크등-예방교육자료-제작-최종-보고서-제출-pdf",
@@ -4397,7 +5937,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1512170-0-2-2023-학교폭력-사안처리-세부설명-a-to-z-pdf",
@@ -4421,7 +5961,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-583028-0-2022년-폭력예방교육-운영안내-지침-pdf",
@@ -4445,7 +5985,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1535303-0-2024-1차-학교폭력-실태조사-결과-hwp",
@@ -4469,7 +6009,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1549081-0-2024-2차-학교폭력-실태-표본-조사-결과-최종-pdf",
@@ -4493,7 +6033,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1525064-0-2024년-사건통보서-및-재발방지대책-제출-서식-hwp",
@@ -4521,7 +6061,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1532095-0-2024년-학교폭력-사안처리-가이드북-개정안-hwpx",
@@ -4545,7 +6085,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1559065-0-2025-1차-학교폭력-실태-전수-조사-결과-누리집용-hwp",
@@ -4569,7 +6109,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1548192-1-2025-학교폭력-사안처리-세부설명-a-to-z-서식모음집-hwpx",
@@ -4597,7 +6137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1570140-0-2025년-2차-학교폭력-실태-표본-조사-결과-누리집-탑재용-hwpx",
@@ -4621,7 +6161,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1580132-0-2026-1차-학교폭력-실태조사-결과-누리집용-hwpx",
@@ -4645,7 +6185,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1576546-0-2026-학교폭력-피해학생-전문교육기관-선정-결과-공고문-안내용-hwpx",
@@ -4669,7 +6209,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-1511311-0-23년-학교폭력-사안처리-가이드북-한글파일-hwpx",
@@ -4693,7 +6233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1575631-0-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
@@ -4721,7 +6261,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-583659-0-게시용-2022-성희롱-성폭력-사안처리지원단-구성-운영-계획-hwp",
@@ -4745,7 +6285,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-573475-0-교육부-양성평등정책담당관-학교-내-성희롱-성폭력-사안처리-사례집-배포용-2020-12월-pdf",
@@ -4769,7 +6309,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1562027-1-단계별-관련-서식-2025개정판-학교내성희롱성폭력사안대응업무안내서-hwpx",
@@ -4797,7 +6337,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-572186-0-사안처리-핸드북-발송용-pdf",
@@ -4821,7 +6361,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-583659-1-성희롱-성폭력-사안처리지원단-외부지원-신청서-hwp",
@@ -4849,7 +6389,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1575631-1-성희롱성폭력-사안발생-미-통보-동의서-서식-hwpx",
@@ -4877,7 +6417,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-568298-0-여성가족부-권익기반과-2021년-폭력예방교육-운영안내-지침-최종-pdf",
@@ -4901,7 +6441,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1544100-0-여성가족부-성폭력방지과-번-각급학교-유치원등-성희롱-성폭력-사건-통보-및-재발방지대책-제출-서식-xlsx",
@@ -4929,7 +6469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1541549-0-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-pdf",
@@ -4953,7 +6493,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-1541549-1-충청북도교육청-학교-기관-내-성희롱-성폭력-사안-대응-매뉴얼-단계별-관련-서식-hwp",
@@ -4981,7 +6521,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-578707-0-충청북도교육청용-교직원-성희롱-성폭력-사안처리-대응-매뉴얼-2021-9-hwp",
@@ -5005,7 +6545,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-sexual-awareness-588221-0-학교-내-성희롱-성폭력-사안처리지원단-업무매뉴얼-pdf",
@@ -5029,7 +6569,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "harvest-cbe-school-violence-545690-0-학교폭력-사안처리-가이드북-일부개정판-pdf",
@@ -5053,7 +6593,2159 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14755-cntntsid-7178-8-영양-교-사를-위한-학교급식업무매뉴얼",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "영양상담의 계획 - 영양(교)사를 위한 학교급식업무매뉴얼",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "영양상담 영양상담의 계획 영양(교)사를 위한 학교급식업무매뉴얼",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=26a1438f5a273a048c296b88b0dfc7f3",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-23517-cntntsid-9547-4-서식-유특-6-5-2-5-성범죄-경력-및-아동학대관련-범죄전력-조회-동의서",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-5 성범죄 경력 및 아동학대관련 범죄전력 조회 동의서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-5 성범죄 경력 및 아동학대관련 범죄전력 조회 동의서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbaca2f2ec962f3b91408232e0e59a8f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbaca2f2ec962f3b91408232e0e59a8f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15887-cntntsid-7074-2-2026학교폭력사안처리길라잡이-최종",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "학교폭력예방 및 대처 방안 - 2026학교폭력사안처리길라잡이(최종)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학교폭력예방 및 대처 방안 2026학교폭력사안처리길라잡이(최종)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=931fd83dcf820df98bf78876ec2ddbdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15887-cntntsid-7074-0-25년-학교폭력-사안-발생-시-처리-절차-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "학교폭력예방 및 대처 방안 - 25년 학교폭력 사안 발생 시 처리 절차",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학교폭력예방 및 대처 방안 25년 학교폭력 사안 발생 시 처리 절차.pdf",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d85b38d524739e63732479cae52b7b3",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15887-cntntsid-7074-1-학교내-성희롱성폭력-대응-절차-pdf",
+      "category": "schoolViolenceSafety",
+      "type": "guide",
+      "title": "학교폭력예방 및 대처 방안 - 학교내 성희롱성폭력 대응 절차",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학교폭력예방 및 대처 방안 학교내 성희롱성폭력 대응 절차.pdf",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2e8c972a439392fa3025064055ad9632",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15458-cntntsid-6753-0-서식-행정-16-5-1-1-재난상황조서",
+      "category": "schoolViolenceSafety",
+      "type": "form",
+      "title": "한국교육시설안전원 공제 가입 - [서식-행정-16-5-1-1] 재난상황조서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "한국교육시설안전원 한국교육시설안전원 공제 가입 [서식-행정-16-5-1-1] 재난상황조서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14818-cntntsid-7249-0-서식-초등-8-7-5-1-기간제-교원-근무실적평가서-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-1] 기간제 교원 근무실적평가서(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-1] 기간제 교원 근무실적평가서(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e7a6b73e6b3ed962fd53c3d8357821d1",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e7a6b73e6b3ed962fd53c3d8357821d1",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14818-cntntsid-7249-1-서식-초등-8-7-5-2-기간제-교원-평가결과보고서-보고용-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-2] 기간제 교원 평가결과보고서_보고용(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-2] 기간제 교원 평가결과보고서_보고용(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ea06365bb416344bf216906b6e6fb39a",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ea06365bb416344bf216906b6e6fb39a",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14818-cntntsid-7249-2-서식-초등-8-7-5-3-기간제-교원-연수실적관리대장-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-3] 기간제 교원 연수실적관리대장(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-3] 기간제 교원 연수실적관리대장(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=16d18cceccc1d57e17d1595a9cffb569",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=16d18cceccc1d57e17d1595a9cffb569",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14818-cntntsid-7249-3-서식-초등-8-7-5-4-기간제-교원-조기퇴직-기안및사직원-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-4] 기간제 교원 조기퇴직 기안및사직원(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-4] 기간제 교원 조기퇴직 기안및사직원(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a7081a13cb82438e6186deaf661348ea",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a7081a13cb82438e6186deaf661348ea",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14818-cntntsid-7249-4-서식-초등-8-7-5-5-계약제-교원-운영현황-자체점검표-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-5] 계약제 교원 운영현황 자체점검표(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-5] 계약제 교원 운영현황 자체점검표(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3d5e4b398cf78799390a86a68ba56e89",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3d5e4b398cf78799390a86a68ba56e89",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15203-cntntsid-7091-0-서식-관리-11-9-1-1-특별민원-29개-유형-대응-매뉴얼-예시",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "민원 응대 요령 - [서식-관리-11-9-1-1] 특별민원 29개 유형 대응 매뉴얼(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학부모(민원인) 항의성 전화/방문 대응 민원 응대 요령 [서식-관리-11-9-1-1] 특별민원 29개 유형 대응 매뉴얼(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d7125cffe187470f6a88d396cb5d3be8",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d7125cffe187470f6a88d396cb5d3be8",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15203-cntntsid-7091-1-국민권익위원회-특별민원-대응-매뉴얼-pdf",
+      "category": "staffLabor",
+      "type": "guide",
+      "title": "민원 응대 요령 - 국민권익위원회『특별민원 대응 매뉴얼』",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학부모(민원인) 항의성 전화/방문 대응 민원 응대 요령 국민권익위원회『특별민원 대응 매뉴얼』.pdf",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3f11d6fb6f76ffd22aca0b47661107ca",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-0-서식-관리-7-1-1-1-복무-보고-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무 관리 사항 - [서식-관리-7-1-1-1] 복무 보고 서식",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-1] 복무 보고 서식",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-1-서식-관리-7-1-1-2-복무-관리-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무 관리 사항 - [서식-관리-7-1-1-2] 복무 관리 서식",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-2] 복무 관리 서식",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-2-서식-관리-7-1-1-3-유연근무제-서식",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무 관리 사항 - [서식-관리-7-1-1-3] 유연근무제 서식",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-3] 유연근무제 서식",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15163-cntntsid-7062-3-서식-관리-7-1-1-4-개정-주요-내용-2023",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무 관리 사항 - [서식-관리-7-1-1-4] 개정 주요 내용(2023)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-4] 개정 주요 내용(2023)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-0-서식-행정-6-1-2-1-임신기-근로시간-단축-신청서",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무관리 - [서식-행정-6-1-2-1] 임신기 근로시간 단축 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무관리 [서식-행정-6-1-2-1] 임신기 근로시간 단축 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=45a31e89fc8b6f8f243e194d32762608",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=45a31e89fc8b6f8f243e194d32762608",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-1-서식-행정-6-1-2-2-육아기-근로시간-단축-신청서",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무관리 - [서식-행정-6-1-2-2] 육아기 근로시간 단축 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무관리 [서식-행정-6-1-2-2] 육아기 근로시간 단축 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbf7c74d522407c6cd881687bac1da77",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbf7c74d522407c6cd881687bac1da77",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15294-cntntsid-6479-2-서식-행정-6-1-2-3-가족돌봄-등을-위한-근로시간-단축-신청서",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "복무관리 - [서식-행정-6-1-2-3] 가족돌봄 등을 위한 근로시간 단축 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "복무관리 [서식-행정-6-1-2-3] 가족돌봄 등을 위한 근로시간 단축 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=80cbd03d69a1a2dedec8c191b3a5602c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=80cbd03d69a1a2dedec8c191b3a5602c",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14796-cntntsid-7215-3-서식-초등-8-4-4-교육공무원및기간제교사성과상여금지급업무추진계획-내부결재",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "성과상여금 평가(교사) - [서식-초등-8-4-4] 교육공무원및기간제교사성과상여금지급업무추진계획(내부결재)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "성과상여금 평가(교사) [서식-초등-8-4-4] 교육공무원및기간제교사성과상여금지급업무추진계획(내부결재)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=df388959883ed985fffd561d0fe3b8a5",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=df388959883ed985fffd561d0fe3b8a5",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20860-cntntsid-8629-4-서식-유-4-3-1-5-엄마품돌봄-근무상황부",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "엄마품 돌봄 - [서식-유-4-3-1-5] 엄마품돌봄 근무상황부",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "엄마품 돌봄 [서식-유-4-3-1-5] 엄마품돌봄 근무상황부",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15247-cntntsid-6397-0-서식-행정-2-3-2-1-휴직자-복무상황-신고서",
+      "category": "staffLabor",
+      "type": "form",
+      "title": "휴직자 복무관리 - [서식-행정-2-3-2-1] 휴직자 복무상황 신고서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "휴직자 복무관리 [서식-행정-2-3-2-1] 휴직자 복무상황 신고서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=30aef785d0b90818df9e73afe3550fdc",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=30aef785d0b90818df9e73afe3550fdc",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14946-cntntsid-6652-1-서식-중등-4-3-4-2-학업중단숙려제-new-start프로그램-운영-계획서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14946-cntntsid-6652-2-서식-중등-4-3-4-3-학업중단숙려제-new-start프로그램-안내-가정통신문",
+      "category": "studentLife",
+      "type": "form",
+      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-3]학업중단숙려제 New-Start프로그램 안내 가정통신문",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-3]학업중단숙려제 New-Start프로그램 안내 가정통신문",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=02f66a164880bf69edfefd52079c2e39",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=02f66a164880bf69edfefd52079c2e39",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14946-cntntsid-6652-3-서식-중등-4-3-4-4-2023-학업중단숙려제-운영-기준-pdf",
+      "category": "studentLife",
+      "type": "form",
+      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-4]2023 학업중단숙려제 운영 기준",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-4]2023 학업중단숙려제 운영 기준.pdf",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=83266fd7ee3e85eb622baac84628ef5f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=83266fd7ee3e85eb622baac84628ef5f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15093-cntntsid-6929-0-서식-중등-7-13-9-1-학교스포츠클럽-활동사항-입력-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "생활기록부 기재 요령 - [서식 중등 7-13-9-1] 학교스포츠클럽 활동사항 입력(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "생활기록부 기재 요령 [서식 중등 7-13-9-1] 학교스포츠클럽 활동사항 입력(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf5956ba9bb99304a4e2025446ff81ec",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf5956ba9bb99304a4e2025446ff81ec",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15093-cntntsid-6929-1-서식-중등-7-13-9-2-자유학기-예술-체육-특기사항-입력-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "생활기록부 기재 요령 - [서식 중등 7-13-9-2] 자유학기 예술·체육 특기사항 입력(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "생활기록부 기재 요령 [서식 중등 7-13-9-2] 자유학기 예술·체육 특기사항 입력(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b947a0186edeb888c931795a02ce4a1b",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b947a0186edeb888c931795a02ce4a1b",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-15093-cntntsid-6929-2-서식-중등-7-13-9-3-체육-교과-세부능력-및-특기사항-입력-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "생활기록부 기재 요령 - [서식 중등 7-13-9-3] 체육 교과 세부능력 및 특기사항 입력(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "생활기록부 기재 요령 [서식 중등 7-13-9-3] 체육 교과 세부능력 및 특기사항 입력(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=dfbeb787b1877c19f0c7348c3df5b62e",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=dfbeb787b1877c19f0c7348c3df5b62e",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14796-cntntsid-7215-0-서식-초등-8-4-1-성과상여금-개인정보제공동의서-서식",
+      "category": "studentLife",
+      "type": "form",
+      "title": "성과상여금 평가(교사) - [서식-초등-8-4-1] 성과상여금-개인정보제공동의서(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "성과상여금 평가(교사) [서식-초등-8-4-1] 성과상여금-개인정보제공동의서(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=84c89c6d5c1db534646de41c9b3cfafd",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=84c89c6d5c1db534646de41c9b3cfafd",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14796-cntntsid-7215-1-서식-초등-8-4-2-성과상여금-최상위등급심사의결서-서식",
+      "category": "studentLife",
+      "type": "form",
+      "title": "성과상여금 평가(교사) - [서식-초등-8-4-2] 성과상여금-최상위등급심사의결서(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "성과상여금 평가(교사) [서식-초등-8-4-2] 성과상여금-최상위등급심사의결서(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=923ca9e25bac256858d8f6b18b1aa007",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=923ca9e25bac256858d8f6b18b1aa007",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14796-cntntsid-7215-2-서식-초등-8-4-3-성과상여금-이의신청서-서식",
+      "category": "studentLife",
+      "type": "form",
+      "title": "성과상여금 평가(교사) - [서식-초등-8-4-3] 성과상여금-이의신청서(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "성과상여금 평가(교사) [서식-초등-8-4-3] 성과상여금-이의신청서(서식)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=260b7a431a08848ed750c615b4a1256b",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=260b7a431a08848ed750c615b4a1256b",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14898-cntntsid-6501-0-서식-중등-2-4-1-1-서술형평가-문제지-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "수행평가 - [서식-중등-2-4-1-1] 서술형평가 문제지(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "수행평가 [서식-중등-2-4-1-1] 서술형평가 문제지(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3c90d15bf05014de0007a7885e189e06",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3c90d15bf05014de0007a7885e189e06",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14898-cntntsid-6501-1-서식-중등-2-4-1-2-서술형평가-채점기준표-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "수행평가 - [서식-중등-2-4-1-2] 서술형평가 채점기준표(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "수행평가 [서식-중등-2-4-1-2] 서술형평가 채점기준표(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=06e53c03831880379f94c6ce97a1319d",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=06e53c03831880379f94c6ce97a1319d",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14898-cntntsid-6501-2-서식-중등-2-4-1-3-수행평가-반영-비율-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "수행평가 - [서식-중등-2-4-1-3] 수행평가 반영 비율(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "수행평가 [서식-중등-2-4-1-3] 수행평가 반영 비율(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c436e43db5b399cc4e5dd738c3247698",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c436e43db5b399cc4e5dd738c3247698",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14898-cntntsid-6501-3-서식-중등-2-4-1-4-가정통신문-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "수행평가 - [서식-중등-2-4-1-4] 가정통신문(예시)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "수행평가 [서식-중등-2-4-1-4] 가정통신문(예시)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=90e843f3dd9ab2113b2e33f066c216ca",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=90e843f3dd9ab2113b2e33f066c216ca",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14898-cntntsid-6501-4-2026학년도-경상북도-고등학교-학업성적관리-시행지침",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "수행평가 - 2026학년도 경상북도 고등학교 학업성적관리 시행지침",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "수행평가 2026학년도 경상북도 고등학교 학업성적관리 시행지침",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ccbf8bed5998fd6bde7140d5692c7e13",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14898-cntntsid-6501-5-2026학년도-경상북도-중학교-학업성적관리-시행지침",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "수행평가 - 2026학년도 경상북도 중학교 학업성적관리 시행지침",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "수행평가 2026학년도 경상북도 중학교 학업성적관리 시행지침",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a300c2257797c65a2181da5b896876e2",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-0-서식-초등-1-5-4-1-병원학교-입교-신청서-기안문",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - [서식-초등-1-5-4-1] 병원학교 입교 신청서 기안문",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 [서식-초등-1-5-4-1] 병원학교 입교 신청서 기안문",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5a7a8cb53e7a0b573b5e59f3d9e0088c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5a7a8cb53e7a0b573b5e59f3d9e0088c",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-1-서식-초등-1-5-4-2-병원학교-입교-신청-담임-의견서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - [서식-초등-1-5-4-2] 병원학교 입교 신청 담임 의견서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 [서식-초등-1-5-4-2] 병원학교 입교 신청 담임 의견서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2f38a4e3190eb2d500ae691c46f6759",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2f38a4e3190eb2d500ae691c46f6759",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-2-서식-초등-1-5-4-3-병원학교-입-퇴교-신청서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - [서식-초등-1-5-4-3] 병원학교 입·퇴교 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 [서식-초등-1-5-4-3] 병원학교 입·퇴교 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d480ff3eb7712346d438138be4822d74",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d480ff3eb7712346d438138be4822d74",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-3-서식-초등-1-5-4-4-대안교육-의뢰-기안",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - [서식-초등-1-5-4-4] 대안교육 의뢰 기안",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 [서식-초등-1-5-4-4] 대안교육 의뢰 기안",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cd4fff25d4e0d8599b4a11061e8fd36c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cd4fff25d4e0d8599b4a11061e8fd36c",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-4-서식-초등-1-5-4-5-꿈사랑학교-원격수업-신청서-신규-또는-재신청",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - [서식-초등-1-5-4-5] 꿈사랑학교 원격수업 신청서(신규 또는 재신청)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 [서식-초등-1-5-4-5] 꿈사랑학교 원격수업 신청서(신규 또는 재신청)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e19f3811192dea984bd5a9d0a4f3e88e",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e19f3811192dea984bd5a9d0a4f3e88e",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-5-서식-초등-1-5-4-6-꿈사랑학교-원격수업-퇴교-신청서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - [서식-초등-1-5-4-6] 꿈사랑학교 원격수업 퇴교 신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 [서식-초등-1-5-4-6] 꿈사랑학교 원격수업 퇴교 신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=566826b43d4db7d2980e7fdca0d51fd5",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=566826b43d4db7d2980e7fdca0d51fd5",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-7-초등-대안교육-위탁교육-신청서-서식-hwp",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - 초등 대안교육 위탁교육 신청서(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 초등 대안교육 위탁교육 신청서(서식).hwp",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2629f994e47d00bf9bf768acfe845168",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2629f994e47d00bf9bf768acfe845168",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-8-초등-대안교육-위탁교육-추천서-서식-hwp",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - 초등 대안교육 위탁교육 추천서(서식)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 초등 대안교육 위탁교육 추천서(서식).hwp",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9de2863deaa6b109f87d85e812394d84",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9de2863deaa6b109f87d85e812394d84",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14521-cntntsid-6480-6-초등-대안교육-취탁교육-개인정보활용동의서-hwp",
+      "category": "studentLife",
+      "type": "form",
+      "title": "위탁학생의 출결 - 초등 대안교육 취탁교육 개인정보활용동의서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "위탁학생의 출결 초등 대안교육 취탁교육 개인정보활용동의서.hwp",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=403761b90b8d1005e8ac1b8ae43db535",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=403761b90b8d1005e8ac1b8ae43db535",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14493-cntntsid-6443-0-서식-유-2-4-1-1-영역별-유아-평가지",
+      "category": "studentLife",
+      "type": "form",
+      "title": "유아평가 - [서식-유-2-4-1-1]영역별 유아 평가지",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "유치원평가 유아평가 [서식-유-2-4-1-1]영역별 유아 평가지",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1396580-0-관리자-학교폭력-사안처리-절차-안내-교재본-pdf",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "자료실 - (관리자)학교폭력 사안처리 절차 안내_교재본",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "학교폭력 사안처리 자료실 (관리자)학교폭력 사안처리 절차 안내_교재본.pdf",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1396580/doc_1788vabe9=fdvac=48v76=96v62=d8fevc578vb06d_v2635.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1285472-0-붙임1-교사용-학생-자살-징후-체크리스트-hwp",
+      "category": "studentLife",
+      "type": "form",
+      "title": "자료실 - [붙임1] 교사용 학생 자살 징후 체크리스트",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "체크리스트 자료실 [붙임1] 교사용 학생 자살 징후 체크리스트.hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-778776-0-경북교육청-학교장허가-교외체험학습-운영-지침-2020-5-14-pdf",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "자료실 - 경북교육청 학교장허가 교외체험학습 운영 지침(2020.5.14.)",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "교외체험학습 자료실 경북교육청 학교장허가 교외체험학습 운영 지침(2020.5.14.).pdf",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_778776/doc_69267d7f-3d22-4107-9cc9-49942f4929ee1589426591390.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1284280-1-정보공개-운영-매뉴얼",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "자료실 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "교외체험학습 자료실 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1285472-1-정보공개-운영-매뉴얼",
+      "category": "studentLife",
+      "type": "form",
+      "title": "자료실 - 정보공개 운영 매뉴얼",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "체크리스트 자료실 정보공개 운영 매뉴얼",
+      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-944012-0-학교장허가-교외체험학습-운영-지침-개정-2021-6-pdf",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "자료실 - 학교장허가 교외체험학습 운영 지침 개정(2021.6.)",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "교외체험학습 자료실 학교장허가 교외체험학습 운영 지침 개정(2021.6.).pdf",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_944012/doc_cdfav7785=49vea=4ev84=9dve8=2f8dvcf47v94f1_v2724.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1284280-0-학교장허가-교외체험학습-운영-지침-2023-3-1-시행-hwp",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "자료실 - 학교장허가 교외체험학습 운영 지침(2023. 3. 1.시행)",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "교외체험학습 자료실 학교장허가 교외체험학습 운영 지침(2023. 3. 1.시행).hwp",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1284280/doc_aa56vdf5f=07v44=40v78=81v61=7cb0vb8b1vd014_v7352.hwp",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-student-life-1600483-0-학교폭력-예방-및-사안처리-관련-체크리스트-pdf",
+      "category": "studentLife",
+      "type": "form",
+      "title": "자료실 - 학교폭력 예방 및 사안처리 관련 체크리스트",
+      "provider": "경상북도교육청 학생생활과",
+      "query": "학교폭력 자료실 학교폭력 예방 및 사안처리 관련 체크리스트.pdf",
+      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1600483/doc_29a9v8577=17v3f=43vd5=9cv3d=9e2ev859ev5769_v3412.pdf",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학생생활과 자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1600483/doc_29a9v8577=17v3f=43vd5=9cv3d=9e2ev859ev5769_v3412.pdf",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14537-cntntsid-6499-0-2026학년도-학적-업무-매뉴얼-초등학교",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "전출학생 학적 처리 - 2026학년도 학적 업무 매뉴얼(초등학교)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "전출학생 학적 처리 2026학년도 학적 업무 매뉴얼(초등학교)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=414c8a9c23ce942a52791b0176cea031",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14537-cntntsid-6499-1-2026학년도-학적-업무-매뉴얼-한글파일-서식-포함",
+      "category": "studentLife",
+      "type": "form",
+      "title": "전출학생 학적 처리 - 2026학년도 학적 업무 매뉴얼(한글파일 서식 포함)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "전출학생 학적 처리 2026학년도 학적 업무 매뉴얼(한글파일 서식 포함)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=944d519ab08685cdd8d0f3223ec87f8c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=944d519ab08685cdd8d0f3223ec87f8c",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-20876-cntntsid-8639-0-서식-유특-6-1-1-1-특수교육대상학생-진단-평가-의뢰서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-1 특수교육대상학생 진단 · 평가 의뢰서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-1 특수교육대상학생 진단 · 평가 의뢰서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=554da544410f069e07cae29ba7cd87cc",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=554da544410f069e07cae29ba7cd87cc",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14570-cntntsid-6559-0-2026학년도-경상북도-초등학교-학업성적관리-시행지침-2026-3-1-시행",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "평가 운영 및 결과 활용 - 2026학년도 경상북도 초등학교 학업성적관리 시행지침(2026. 3. 1. 시행)",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "평가 운영 및 결과 활용 2026학년도 경상북도 초등학교 학업성적관리 시행지침(2026. 3. 1. 시행)",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e48cc05926155412be278a017dda6a03",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14894-cntntsid-6469-0-서식-중등-2-2-2-1-평가계획-관련-학업성적관리위원회-회의록-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-1] 평가계획 관련 학업성적관리위원회 회의록(예시",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-1] 평가계획 관련 학업성적관리위원회 회의록(예시",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=81cd5eaf5d8baf3787fa68037b956f52",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=81cd5eaf5d8baf3787fa68037b956f52",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14894-cntntsid-6469-1-서식-중등-2-2-2-2-교과별-평가계획-학업성적관리위원회-심의안-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-2] 교과별 평가계획 학업성적관리위원회 심의안 (예시",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-2] 교과별 평가계획 학업성적관리위원회 심의안 (예시",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=56fc6db5b0699b91ae23877c0e7817c7",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=56fc6db5b0699b91ae23877c0e7817c7",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14894-cntntsid-6469-2-서식-중등-2-2-2-3-평가계획-관련-가정통신문-예시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-3] 평가계획 관련 가정통신문(예시",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-3] 평가계획 관련 가정통신문(예시",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=152dce9f1d8800bafca800f5e23f6735",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=152dce9f1d8800bafca800f5e23f6735",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14894-cntntsid-6469-3-서식-중등-2-2-2-4-평가계획-정보공시",
+      "category": "studentLife",
+      "type": "form",
+      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-4] 평가계획 정보공시",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-4] 평가계획 정보공시",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=62c48b7adeae2b6dd423136e544afc5e",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=62c48b7adeae2b6dd423136e544afc5e",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14680-cntntsid-6937-0-서식-초등-4-11-2-1-방과-후-학교스포츠클럽-등록-및-운영",
+      "category": "studentLife",
+      "type": "form",
+      "title": "학교스포츠클럽 운영 및 평가 - [서식-초등-4-11-2-1] 방과 후 학교스포츠클럽 등록 및 운영",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학교스포츠클럽 운영 및 평가 [서식-초등-4-11-2-1] 방과 후 학교스포츠클럽 등록 및 운영",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=077c23a63c82545f40ef29cfba1418a0",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=077c23a63c82545f40ef29cfba1418a0",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14680-cntntsid-6937-1-서식-초등-4-11-2-3-사업실적보고서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "학교스포츠클럽 운영 및 평가 - [서식-초등-4-11-2-3] 사업실적보고서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학교스포츠클럽 운영 및 평가 [서식-초등-4-11-2-3] 사업실적보고서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2fea6196de072937bec9c1c893e1aa6a",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2fea6196de072937bec9c1c893e1aa6a",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14680-cntntsid-6937-2-서식-초등-4-11-2-4-교육지원청-단위-학교스포츠클럽-리그-대회-참가신청서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "학교스포츠클럽 운영 및 평가 - [서식-초등-4-11-2-4] 교육지원청 단위 학교스포츠클럽 리그(대회) 참가신청서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "학교스포츠클럽 운영 및 평가 [서식-초등-4-11-2-4] 교육지원청 단위 학교스포츠클럽 리그(대회) 참가신청서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=11081082b674cb324745a20b97c2c7f3",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=11081082b674cb324745a20b97c2c7f3",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-0-서식-초등-3-13-1-1-현장체험학습-안전교육-계획",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-1] 현장체험학습 안전교육 계획",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-1] 현장체험학습 안전교육 계획",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fed6901effa63c2476da2d5262224a12",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fed6901effa63c2476da2d5262224a12",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-9-서식-초등-3-13-1-10-국외-현장체험학습-자체점검표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-10] 국외 현장체험학습 자체점검표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-10] 국외 현장체험학습 자체점검표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2403aed5fa3c02f7eebd9ddd2d696703",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2403aed5fa3c02f7eebd9ddd2d696703",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-10-서식-초등-3-13-1-11-국외-현장체험학습-신고서",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-11] 국외 현장체험학습 신고서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-11] 국외 현장체험학습 신고서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3ffdd069d1a7b71cc81dc32dc922c009",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3ffdd069d1a7b71cc81dc32dc922c009",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-1-서식-초등-3-13-1-2-현장체험학습-활성화위원회-구성-현황",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-2] 현장체험학습 활성화위원회 구성 현황",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-2] 현장체험학습 활성화위원회 구성 현황",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bd957e01fbbbf72fd02682b07cad5d82",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bd957e01fbbbf72fd02682b07cad5d82",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-2-서식-초등-3-13-1-3-현장체험학습-ks표준에-의한-점검-항목",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-3] 현장체험학습 KS표준에 의한 점검 항목",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-3] 현장체험학습 KS표준에 의한 점검 항목",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=04fe305032d476ac7bbd4e98172a685f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=04fe305032d476ac7bbd4e98172a685f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-3-서식-초등-3-13-1-4-체험학습-용역업체-제안서-평가-항목-및-배점표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-4] 체험학습 용역업체 제안서 평가 항목 및 배점표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-4] 체험학습 용역업체 제안서 평가 항목 및 배점표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7900dac6ea9d453ccca79742427775f",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7900dac6ea9d453ccca79742427775f",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-4-서식-초등-3-13-1-5-숙박형-현장체험학습-현장답사-안전점검표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-5] 숙박형 현장체험학습 현장답사 안전점검표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-5] 숙박형 현장체험학습 현장답사 안전점검표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0a185969715b71a362d61eb75963840d",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0a185969715b71a362d61eb75963840d",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-5-서식-초등-3-13-1-6-숙박형-현장체험학습-자체점검표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-6] 숙박형 현장체험학습 자체점검표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-6] 숙박형 현장체험학습 자체점검표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f413ec87878c14530c0430674f4b3421",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f413ec87878c14530c0430674f4b3421",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-6-서식-초등-3-13-1-7-1일형-현장체험학습-현장답사-안전점검표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-7] 1일형 현장체험학습 현장답사 안전점검표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-7] 1일형 현장체험학습 현장답사 안전점검표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b040633845d42ddc115cea21c5cb6bf4",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b040633845d42ddc115cea21c5cb6bf4",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-7-서식-초등-3-13-1-8-1일형-현장체험학습-자체점검표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-8] 1일형 현장체험학습 자체점검표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-8] 1일형 현장체험학습 자체점검표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b274e56ac00adcd084c095add2fff225",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b274e56ac00adcd084c095add2fff225",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14629-cntntsid-6638-8-서식-초등-3-13-1-9-국외-현장체험학습-상황별-안전점검표",
+      "category": "studentLife",
+      "type": "form",
+      "title": "현장체험학습 계획 - [서식-초등-3-13-1-9] 국외 현장체험학습 상황별 안전점검표",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-9] 국외 현장체험학습 상황별 안전점검표",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6fc648e625c20f7efaf6d2848dd57b8d",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": true,
+        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6fc648e625c20f7efaf6d2848dd57b8d",
+        "status": "queued_for_verified_pdf_docx_split",
+        "outputFormats": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
+    },
+    {
+      "id": "harvest-gbe-edupia-content-https-www-gbe-kr-edupia-cm-cntnts-cntntsview-do-mi-14972-cntntsid-6706-0-2025학년도-수학여행-수련활동-등-현장체험학습-운영-안내서",
+      "category": "studentLife",
+      "type": "guide",
+      "title": "현장체험학습의 이해 - 2025학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
+      "provider": "경상북도교육청 학교지원종합자료실",
+      "query": "현장체험학습 현장체험학습의 이해 2025학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
+      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=011b6f3bb4fecad357b7a0ad0bfb8f3c",
+      "searchDomain": "gbe.kr",
+      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "priority": "high",
+      "source": "official-file-harvest",
+      "missionLabel": "경북교육청 학교지원종합자료실",
+      "reason": "공식 게시글 상세 화면에서 첨부파일 직접 URL을 추출",
+      "qualityScore": 98,
+      "includeInLibrary": true,
+      "needsDirectUrl": false,
+      "extraction": {
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
+      },
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5081,7 +8773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5109,7 +8801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5137,7 +8829,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-경기교육청-직업계고-구인의뢰-운영-안내",
@@ -5161,7 +8853,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-고졸-청년층-취업지원-프로그램-hi",
@@ -5185,7 +8877,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-고졸청년층-취업지원프로그램-개발-연구",
@@ -5209,7 +8901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-대한상공회의소-국가기술자격-시험-출제자료",
@@ -5233,7 +8925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-서울교육청-직업계고-취업-정책-안내",
@@ -5257,7 +8949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-직무별-자기소개서-작성-가이드",
@@ -5281,7 +8973,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-졸업자-취업통계-조사-운영",
@@ -5305,7 +8997,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-중앙취업지원센터-설립-운영-방안",
@@ -5329,7 +9021,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-채용연계형-직무교육과정-지원",
@@ -5353,7 +9045,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-학생-취업지원-만족도와-취업성과",
@@ -5377,7 +9069,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-취업지원-서비스-제공을-위한-취업상담-매뉴얼",
@@ -5405,7 +9097,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5429,7 +9121,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5457,7 +9149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5485,7 +9177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5509,7 +9201,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5533,7 +9225,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5557,7 +9249,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5581,7 +9273,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5605,7 +9297,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5629,7 +9321,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5657,7 +9349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5685,7 +9377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5709,7 +9401,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5733,7 +9425,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5757,7 +9449,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5781,7 +9473,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5809,7 +9501,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5837,7 +9529,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5861,7 +9553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5885,7 +9577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-경기교육청-취창업지원센터-일반자료실",
@@ -5909,7 +9601,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-경기교육청-현장실습-선도기업-인정-절차",
@@ -5933,7 +9625,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5961,7 +9653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -5989,7 +9681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6017,7 +9709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-대한상공회의소-직업훈련-특성화고-지원사업",
@@ -6041,7 +9733,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6069,7 +9761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6097,7 +9789,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6121,7 +9813,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-서울교육청-직업계고-현장실습-자료실",
@@ -6145,7 +9837,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-직업계고-취업지원관-업무-매뉴얼",
@@ -6169,7 +9861,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6193,7 +9885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6221,7 +9913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6249,7 +9941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6277,7 +9969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6305,7 +9997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6333,7 +10025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6357,7 +10049,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6381,7 +10073,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6405,7 +10097,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6429,7 +10121,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6457,7 +10149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6485,7 +10177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6513,7 +10205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6537,7 +10229,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6561,7 +10253,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6589,7 +10281,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6617,7 +10309,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6645,7 +10337,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6673,94 +10365,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-중특-8-4-4-1] 1가정 2자녀 특수교육대상학생 지원 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "1가정 2자녀 특수교육대상학생 지원 [서식-중특-8-4-4-1] 1가정 2자녀 특수교육대상학생 지원 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=24ba80100c81c5974016877b2b74ca8a",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=24ba80100c81c5974016877b2b74ca8a",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-중특-8-4-4-2] 1가정 2자녀 특수교육대상학생 지원 내역(학교 보관용)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "1가정 2자녀 특수교육대상학생 지원 [서식-중특-8-4-4-2] 1가정 2자녀 특수교육대상학생 지원 내역(학교 보관용)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=efe30577730c31584e5299ddd0046ddb",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=efe30577730c31584e5299ddd0046ddb",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-중특-8-4-4-3] 1가정 2자녀 특수교육대상학생 지원 내역-체크리스트(지원 제외 항목 포함)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "1가정 2자녀 특수교육대상학생 지원 [서식-중특-8-4-4-3] 1가정 2자녀 특수교육대상학생 지원 내역-체크리스트(지원 제외 항목 포함)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d0d57d436676138b303fbbf6b43150d",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d0d57d436676138b303fbbf6b43150d",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-초특-7-4-3-1]특수교육대상학생 통학비 지원 신청서",
@@ -6785,10 +10393,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-초특-7-4-3-2]통학거리 확인 보충자료",
@@ -6813,10 +10421,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "1가정 2자녀 특수교육대상학생 지원 - [서식-초특-7-4-3-3]특수교육대상학생 통학비 지원 대상자 명부",
@@ -6841,7 +10449,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6869,7 +10477,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6897,7 +10505,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6925,7 +10533,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6953,7 +10561,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -6981,7 +10589,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7009,7 +10617,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7037,7 +10645,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7065,7 +10673,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7093,7 +10701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7121,10 +10729,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "개별화교육계획 - [서식-중등-8-2-1-1] 개별화교육계획서(예시안)",
@@ -7149,10 +10757,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "개별화교육계획 - [서식-중등-8-2-1-2] 개별화교육계획 요구 조사서(예시안)",
@@ -7177,10 +10785,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "개별화교육계획 - [서식-중등-8-2-1-4] 나이스 개별화교육계획 등록 동의서(예시안)",
@@ -7205,10 +10813,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "개별화교육계획 - [서식-중등-8-2-1-5] 개별화교육지원팀 협의회 관련 서식(예시안)",
@@ -7233,10 +10841,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "개별화교육계획 - [서식-중등-8-2-1-6] 개별화교육계획 운영 자체 점검표",
@@ -7261,7 +10869,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7289,7 +10897,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7317,7 +10925,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7345,7 +10953,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7373,7 +10981,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7401,7 +11009,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7429,7 +11037,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7457,7 +11065,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7485,7 +11093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7513,7 +11121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7541,7 +11149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7569,7 +11177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7597,7 +11205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7625,7 +11233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7653,7 +11261,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7677,7 +11285,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7705,7 +11313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7729,7 +11337,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-고교생-맞춤형-고용서비스",
@@ -7753,7 +11361,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7777,86 +11385,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "rule",
-      "title": "근무성적 평정 관련 규정 - 2023학년도 교육공무원(초등) 인사관리지침",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "근무성적 평정 근무성적 평정 관련 규정 2023학년도 교육공무원(초등) 인사관리지침.pdf",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a5affddbdecf16c5aa7e23083491a3dd",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "rule",
-      "title": "근무성적 평정 관련 규정 - 2026학년도 교육공무원(중등) 인사관리지침",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "근무성적 평정 근무성적 평정 관련 규정 2026학년도 교육공무원(중등) 인사관리지침",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d589d548f2c48b10cc91d41151c85b4a",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "근무성적 평정 세부 방법 - [서식-교원인사-4-3-2-1]근무성적 평정점",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "근무성적 평정 세부 방법 [서식-교원인사-4-3-2-1]근무성적 평정점",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbe05ed69a24f213cff6748414d90023",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbe05ed69a24f213cff6748414d90023",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
       "category": "general",
       "type": "guide",
       "title": "근무성적평정서 작성 및 제출 - 경상북도교육감 소속 지방공무원 평정업무 처리 지침(2025.8.)",
@@ -7877,7 +11409,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7901,7 +11433,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7929,7 +11461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -7957,10 +11489,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "상담 및 치료 - [서식-초등-4-4-3-1] 인터넷·스마트폰 이용습관 진단조사 결과 위험사용자군 관리 각종 서식",
@@ -7985,7 +11517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8013,7 +11545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8041,7 +11573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8069,7 +11601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8097,7 +11629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8125,7 +11657,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8153,7 +11685,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8181,7 +11713,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8209,7 +11741,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8237,7 +11769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8265,7 +11797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8293,7 +11825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8321,7 +11853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8349,7 +11881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8377,7 +11909,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8401,7 +11933,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8425,35 +11957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "연수성적 평정 세부 방법 - [서식-교원인사-7-7-4-2] 교육성적 환산점 조견표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "연수성적 평정 세부 방법 [서식-교원인사-7-7-4-2] 교육성적 환산점 조견표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8308fa078373ed3870b75925cedc65e1",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8308fa078373ed3870b75925cedc65e1",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8481,7 +11985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8509,7 +12013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8537,7 +12041,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8565,7 +12069,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8593,7 +12097,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8621,7 +12125,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8649,203 +12153,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-1] 개인별상담카드",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-1] 개인별상담카드",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1fdec1f357034c25b0544928f26cb5de",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-2] 식습관조사",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-2] 식습관조사",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2c4324119f99989dd9318f100917ed7e",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-3] 운동습관조사",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-3] 운동습관조사",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=4d508c16512ac9b35ba0827db5119fa3",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-4] 행동습관조사",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-4] 행동습관조사",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c7ac6059c00558529ce2a340ca098833",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-5] 감정과 식품섭취에 대한 조사",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-5] 감정과 식품섭취에 대한 조사",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8f30eaaaa10594ccc5769dd5f2e37d25",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-6] 가족 식습관 조사",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-6] 가족 식습관 조사",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c9b44040e56fdf05e948469c2f5b05a8",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-7] 개인별상담카드개인별 상담자 카드(학생)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-7] 개인별상담카드개인별 상담자 카드(학생)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf530c3fc4478d5fd8b8e015c8f4dfd4",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8869,31 +12177,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "general",
-      "type": "guide",
-      "title": "영양상담의 계획 - 학교 영양상담 매뉴얼",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 학교 영양상담 매뉴얼",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1cac6bb045765da905de85bbbdea8c07",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8921,7 +12205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8949,7 +12233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -8973,7 +12257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-law-직업교육훈련-촉진법",
@@ -8997,7 +12281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-law-초-중등교육법",
@@ -9021,7 +12305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9045,7 +12329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9069,7 +12353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9097,7 +12381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9125,7 +12409,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9153,7 +12437,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9181,7 +12465,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9209,7 +12493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9237,7 +12521,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9265,7 +12549,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9293,10 +12577,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "타시･도교류(전출) - [서식] 나이스 기반 시·도간 희망내신 프로그램 매뉴얼",
@@ -9321,7 +12605,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9349,7 +12633,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9377,7 +12661,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9405,7 +12689,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9433,7 +12717,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9457,7 +12741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9481,7 +12765,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9509,7 +12793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9537,7 +12821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9565,7 +12849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9593,7 +12877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9617,7 +12901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9645,150 +12929,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-1 자원봉사자 모집공고",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-1 자원봉사자 모집공고",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d471f6fc09d32d714829ba89499a0bd5",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d471f6fc09d32d714829ba89499a0bd5",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-2 자원봉사활동 참여 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-2 자원봉사활동 참여 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f4dbe16efa5fecfcada7c2f700cd8b12",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f4dbe16efa5fecfcada7c2f700cd8b12",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-3 특수교육지원 자원봉사자 위촉장",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-3 특수교육지원 자원봉사자 위촉장",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7f510645dcd5231d4e26e45a57236c24",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7f510645dcd5231d4e26e45a57236c24",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-4 특수교육지원 자원봉사 확인서 및 활동 내역",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-4 특수교육지원 자원봉사 확인서 및 활동 내역",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa0258fcb145111226db63397d1836bf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fa0258fcb145111226db63397d1836bf",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-6 장애인학대관련범죄 등 경력 조회 동의서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-6 장애인학대관련범죄 등 경력 조회 동의서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba296cffc75956bf51a2aedd8ab11bd3",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba296cffc75956bf51a2aedd8ab11bd3",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "특수교육대상자 선정 취소 - [서식-초등-7-1-4-1] 특수교육대상학생 선정·배치 취소 신청서",
@@ -9813,10 +12957,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "특수교육대상자 선정 취소 - [서식-초등-7-1-4-2] 개별화교육지원팀 협의록",
@@ -9841,7 +12985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9869,7 +13013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9897,7 +13041,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9925,7 +13069,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -9953,175 +13097,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-2 특수교육대상학생 선정 · 배치 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-2 특수교육대상학생 선정 · 배치 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8867f24da36aadcd371982e89d0d842f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8867f24da36aadcd371982e89d0d842f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-3 학교장 의견서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-3 학교장 의견서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c8747ba906ec4875acfd69d49df4aeff",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c8747ba906ec4875acfd69d49df4aeff",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-5 기초 조사 카드(담임교사용)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-5 기초 조사 카드(담임교사용)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba8b0dd252f9333827e7b28f4068df2",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fba8b0dd252f9333827e7b28f4068df2",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-6 기초 조사 카드(보호자용)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-6 기초 조사 카드(보호자용)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=68c6609c70815258097f119d4adc2de9",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=68c6609c70815258097f119d4adc2de9",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-7 선정 배치 결과 통지서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-7 선정 배치 결과 통지서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ea2ed87e8e871f228ae616da29d0e1be",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ea2ed87e8e871f228ae616da29d0e1be",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "general",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-8 학교장(기관장)의견서(건강장애학생용)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-8 학교장(기관장)의견서(건강장애학생용)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=950bdfc53ee37fb68c8311bf925651e6",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=950bdfc53ee37fb68c8311bf925651e6",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10149,7 +13125,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10177,7 +13153,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10205,7 +13181,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10233,7 +13209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10261,7 +13237,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10289,7 +13265,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10317,7 +13293,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10345,7 +13321,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10373,7 +13349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10401,7 +13377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10429,7 +13405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10457,7 +13433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10485,7 +13461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10513,7 +13489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10541,7 +13517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10569,7 +13545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10597,7 +13573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10625,7 +13601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10653,7 +13629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10681,7 +13657,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10709,7 +13685,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10737,7 +13713,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10765,7 +13741,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10793,7 +13769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10821,7 +13797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10849,7 +13825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -10877,10 +13853,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학부모 상담 - [서식-유-2-5-1-1]학부모 상담주간 운영 계획",
@@ -10905,10 +13881,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학부모 상담 - [서식-유-2-5-1-2]학부모 상담 신청 안내문",
@@ -10933,10 +13909,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학생상담 - [서식-초등-3-6-1-1]학생 중심 상담활동 지원",
@@ -10961,10 +13937,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학생상담 - [서식-초등-3-6-1-2]또래상담(도우미)프로그램 운영",
@@ -10989,10 +13965,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학생상담 - [서식-초등-3-6-1-3]학생학부모상담주간운영계획(예시)",
@@ -11017,10 +13993,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학생생활교육 - [서식-초등-8-9-1-1] 학생생활교육",
@@ -11045,10 +14021,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "general",
       "type": "form",
       "title": "학생생활교육 - [서식-초등-8-9-1-2] 2020년 회복적 생활교육 안내 자료",
@@ -11073,7 +14049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11101,7 +14077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11129,7 +14105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11157,7 +14133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11185,7 +14161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11213,7 +14189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11241,7 +14217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11269,7 +14245,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11297,7 +14273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11325,7 +14301,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11353,7 +14329,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11381,7 +14357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11409,7 +14385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11437,7 +14413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11465,7 +14441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11493,7 +14469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11517,7 +14493,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11541,7 +14517,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11569,7 +14545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11597,7 +14573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11621,7 +14597,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11649,7 +14625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11677,7 +14653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11701,10 +14677,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "개별화교육계획 - [서식-중등-8-2-1-3] 개인정보활용동의서(예시안)",
@@ -11729,7 +14705,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11757,7 +14733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11785,7 +14761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11813,7 +14789,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11841,7 +14817,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11869,7 +14845,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11897,7 +14873,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11925,7 +14901,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11953,7 +14929,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -11981,7 +14957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12009,7 +14985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12037,7 +15013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12065,7 +15041,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12093,7 +15069,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12121,7 +15097,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12149,10 +15125,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "개인정보 처리방침 - [별지 제1호 서식] 개인정보 열람, 정정 삭제, 처리정지 요구서",
@@ -12177,10 +15153,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "개인정보 처리방침 - [별지 제2호 서식] 개인정보 위임장",
@@ -12205,10 +15181,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "개인정보 처리방침 - [별지 제3호 서식] 개인정보 열람등 조치 이의신청서",
@@ -12233,7 +15209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12261,7 +15237,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12289,10 +15265,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "guide",
       "title": "개인정보 처리방침 - 다운로드",
@@ -12313,10 +15289,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "guide",
       "title": "개인정보 처리방침 - 동의를 받아 처리하는 개인정보파일 바로보기",
@@ -12337,10 +15313,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "guide",
       "title": "개인정보 처리방침 - 동의를 받지 않고 처리하는 개인정보파일 바로보기",
@@ -12361,10 +15337,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "guide",
       "title": "개인정보 처리방침 - 정보공개 운영 매뉴얼",
@@ -12385,10 +15361,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "guide",
       "title": "개인정보 처리방침 - PDF 다운로드",
@@ -12409,7 +15385,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12437,7 +15413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12465,7 +15441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12493,7 +15469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12521,7 +15497,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12545,7 +15521,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12569,7 +15545,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12597,7 +15573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12621,7 +15597,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12645,7 +15621,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12669,35 +15645,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "privacyRecords",
-      "type": "form",
-      "title": "영양상담의 계획 - [서식-초등–6-6-1-8] ( )월 상담기록부",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 [서식-초등–6-6-1-8] ( )월 상담기록부",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8d5ae18417b6286f167fbc15c72e14b3",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12725,7 +15673,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12749,7 +15697,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12773,31 +15721,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "privacyRecords",
-      "type": "guide",
-      "title": "정보공개 청구 및 접수 - 정보공개 매뉴얼",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "정보공개 정보공개 청구 및 접수 정보공개 매뉴얼",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a64155a1f38aaf37da5914182865b147",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12825,7 +15749,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12853,7 +15777,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12881,7 +15805,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12905,7 +15829,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12929,7 +15853,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12953,7 +15877,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -12977,7 +15901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13005,7 +15929,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13033,7 +15957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13061,7 +15985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13085,7 +16009,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13113,34 +16037,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "privacyRecords",
-      "type": "guide",
-      "title": "통합자료실 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청",
-      "query": "학교운영 통합자료실 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 통합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "통합자료실 - 정보공개 운영 매뉴얼",
@@ -13165,10 +16065,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "특수교육대상자 선정 취소 - [서식-초등-7-1-4-3] 개인정보 수집 및 이용 동의서",
@@ -13193,7 +16093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13221,35 +16121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "privacyRecords",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-4 개인정보 수집 · 이용에 관한 동의서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-4 개인정보 수집 · 이용에 관한 동의서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5ea758954420e4ccc7362082a772fe45",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5ea758954420e4ccc7362082a772fe45",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13277,7 +16149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13305,7 +16177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13333,7 +16205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13361,7 +16233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13389,7 +16261,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13417,10 +16289,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "privacyRecords",
       "type": "form",
       "title": "학부모 상담 - [서식-유-2-5-1-3]학부모 상담 기록지",
@@ -13445,7 +16317,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13473,7 +16345,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13501,7 +16373,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13529,7 +16401,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13557,7 +16429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13585,7 +16457,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13613,7 +16485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13641,7 +16513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13665,7 +16537,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13689,7 +16561,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13713,7 +16585,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13737,7 +16609,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13761,7 +16633,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13785,7 +16657,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13809,7 +16681,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13833,7 +16705,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13857,7 +16729,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13881,7 +16753,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13905,7 +16777,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13929,7 +16801,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13953,7 +16825,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -13977,7 +16849,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14001,7 +16873,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14025,7 +16897,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14049,7 +16921,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14073,7 +16945,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14097,7 +16969,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14121,7 +16993,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14145,7 +17017,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14169,7 +17041,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14193,7 +17065,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14217,7 +17089,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14241,7 +17113,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14265,7 +17137,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14289,7 +17161,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14313,7 +17185,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14337,7 +17209,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14361,7 +17233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14385,7 +17257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14409,7 +17281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14433,7 +17305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14457,7 +17329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14481,7 +17353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14509,7 +17381,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14533,7 +17405,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14557,7 +17429,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14581,7 +17453,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14605,7 +17477,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14629,7 +17501,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14653,7 +17525,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14677,7 +17549,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14701,7 +17573,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14725,7 +17597,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14749,7 +17621,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14773,7 +17645,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14797,7 +17669,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14821,7 +17693,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14845,7 +17717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14869,7 +17741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14893,7 +17765,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14917,7 +17789,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14941,7 +17813,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14965,7 +17837,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -14989,7 +17861,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15013,7 +17885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15037,7 +17909,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15061,7 +17933,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15085,7 +17957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15109,7 +17981,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15133,7 +18005,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15157,7 +18029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15181,7 +18053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15205,7 +18077,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15229,7 +18101,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15253,7 +18125,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15281,10 +18153,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "form",
       "title": "계약 관리 - [서식-관리-4-2-1-1] 계약 관리 세부 안내 사항_2025년 7월",
@@ -15309,7 +18181,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15337,7 +18209,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15365,10 +18237,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "form",
       "title": "근무성적평정서 작성 및 제출 - [서식-행정-2-1-2-1]근무성적 평정자 및 확인자 지정 현황[별표 1]",
@@ -15393,10 +18265,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "form",
       "title": "근무성적평정서 작성 및 제출 - [서식-행정-2-1-2-2]「경상북도교육감 소속 지방공무원 평정업무 처리지침」 별지 제4호 서식",
@@ -15421,119 +18293,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "긴급 돌봄 - [서식-유-4-3-2-1] 유치원 긴급돌봄 운영계획",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "긴급 돌봄 [서식-유-4-3-2-1] 유치원 긴급돌봄 운영계획",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=810ac12e00e0921f38e990a96ce49139",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=810ac12e00e0921f38e990a96ce49139",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "긴급 돌봄 - [서식-유-4-3-2-2] 유치원 긴급돌봄 안내장",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "긴급 돌봄 [서식-유-4-3-2-2] 유치원 긴급돌봄 안내장",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=147ef82d9613df1b76c56c26d9d43646",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=147ef82d9613df1b76c56c26d9d43646",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "긴급 돌봄 - [서식-유-4-3-2-3] 유치원 긴급돌봄 운영 및 귀가 일지",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "긴급 돌봄 [서식-유-4-3-2-3] 유치원 긴급돌봄 운영 및 귀가 일지",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b6be28e93c93a96e4e7b92c693e06803",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b6be28e93c93a96e4e7b92c693e06803",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "긴급 돌봄 - [서식-유-4-3-2-4] 유치원 긴급돌봄 비상연락망",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "긴급 돌봄 [서식-유-4-3-2-4] 유치원 긴급돌봄 비상연락망",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b0f68c40444578dc064d0be33ee7245f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b0f68c40444578dc064d0be33ee7245f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15561,7 +18321,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15589,7 +18349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15617,7 +18377,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15645,7 +18405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15673,7 +18433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15701,7 +18461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15729,7 +18489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15757,7 +18517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15785,7 +18545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15813,7 +18573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15841,7 +18601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15869,7 +18629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15897,7 +18657,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15925,7 +18685,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15953,7 +18713,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -15981,7 +18741,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16009,7 +18769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16037,7 +18797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16065,7 +18825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16093,7 +18853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16121,7 +18881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16149,7 +18909,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16177,7 +18937,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16205,7 +18965,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16233,7 +18993,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16261,7 +19021,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16289,7 +19049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16317,7 +19077,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16345,7 +19105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16373,7 +19133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16401,7 +19161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16429,7 +19189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16457,7 +19217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16485,7 +19245,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16513,7 +19273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16541,7 +19301,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16569,7 +19329,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16597,7 +19357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16625,7 +19385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16653,7 +19413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16681,7 +19441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16709,7 +19469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16737,7 +19497,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16765,7 +19525,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16793,7 +19553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16821,7 +19581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16849,7 +19609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16877,7 +19637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16905,7 +19665,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16933,7 +19693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16961,7 +19721,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -16989,7 +19749,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17017,7 +19777,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17045,7 +19805,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17073,10 +19833,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "form",
       "title": "방과후학교 업무 흐름(업체위탁) - 2026 중등 방과후학교 길라잡이 서식",
@@ -17101,7 +19861,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17129,7 +19889,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17157,7 +19917,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17185,7 +19945,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17213,7 +19973,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17241,7 +20001,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17269,7 +20029,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17297,7 +20057,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17325,7 +20085,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17349,7 +20109,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17377,7 +20137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17401,7 +20161,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17429,7 +20189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17457,7 +20217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17485,7 +20245,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17509,10 +20269,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1564258-1-최종-2026학년도-공립학교회계-예산편성-기본지침-pdf",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1564258-1-최종-2026학년도-공립학교회계-예산편성-기본지침-pdf",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - (최종) 2026학년도 공립학교회계 예산편성 기본지침",
@@ -17533,7 +20293,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17557,106 +20317,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1297292-0-2023-3-2-2023학년도-학교회계-예산편성-기본지침-최종-개정사항-반영-pdf",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영",
-      "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 ★(2023.3.2.)2023학년도 학교회계 예산편성 기본지침(최종)-개정사항 반영.pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1297292/doc_6963v319b=37vbf=42ve8=93vf3=6406v8298vc299_v8158.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1459768-0-2025-공립학교회계예산편성-지침-최종-인쇄본-pdf",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본)",
-      "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 ★★ 2025 공립학교회계예산편성 지침 최종(인쇄본).pdf",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_9a98vc876=72v84=4dv2b=b3v1f=f910vaa81v044b_v4304.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1459768-1-2025학년도-공립학교회계-예산편성-기본지침-인쇄본-hwp",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본)",
-      "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 ★★2025학년도_공립학교회계_예산편성_기본지침(인쇄본).hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1459768/doc_97edv79dc=ebv17=4cvd1=94vc9=d1c4vc4b0vbd1d_v6834.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-983816-0-2022학년도-학교회계-예산편성-기본지침-최종-hwp",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - ★2022학년도_학교회계_예산편성_기본지침(최종)",
-      "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 ★2022학년도_학교회계_예산편성_기본지침(최종).hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_983816/doc_4524v967d=edv21=4fv76=a7vf3=5c61v609ev448c_v2162.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1264173-0-2023학년도-학교회계-예산편성-기본지침-최종-pdf",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1264173-0-2023학년도-학교회계-예산편성-기본지침-최종-pdf",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - ★2023학년도 학교회계 예산편성 기본지침(최종)",
@@ -17677,7 +20341,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17701,7 +20365,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17725,58 +20389,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지",
-      "provider": "경상북도교육청",
-      "query": "예산편성 안내·지침서 2020학년도 학교회계 예산편성 기본지침(2019.11.29.)_홈페이지.hwp",
-      "url": "https://www.gbe.kr/uploads/BOARD/2019/12/BOARD_201912031155438051691859.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-884918-0-2021학년도-학교회계-예산편성-기본지침-2021-홈페이지-hwp",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "안내·지침서 - 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지",
-      "provider": "경상북도교육청",
-      "query": "학교회계 안내·지침서 2021학년도_학교회계_예산편성_기본지침(2021)-홈페이지.hwp",
-      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_884918/doc_941dvfdba=24v92=4cvcb=bcvb3=5776va1e9vd0b7_v5335.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1357166-0-2024학년도-공립학교회계-예산편성-기본지침-홈페이지-pdf",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1357166-0-2024학년도-공립학교회계-예산편성-기본지침-홈페이지-pdf",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - 2024학년도 공립학교회계 예산편성 기본지침(홈페이지)",
@@ -17797,10 +20413,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1610395-0-2026학년도-공립학교회계-예산편성-기본지침-변경사항-게시용-pdf",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1610395-0-2026학년도-공립학교회계-예산편성-기본지침-변경사항-게시용-pdf",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - 2026학년도 공립학교회계 예산편성 기본지침 변경사항(게시용)",
@@ -17821,10 +20437,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1564258-0-2026학년도-공립학교회계-예산편성-기본지침-hwp",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-harvest-gbe-school-accounting-1564258-0-2026학년도-공립학교회계-예산편성-기본지침-hwp",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "안내·지침서 - 2026학년도_공립학교회계_예산편성_기본지침",
@@ -17845,7 +20461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17869,7 +20485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -17893,18 +20509,18 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
+      "id": "existing-acquisition-harvest-gbe-school-accounting-1475036-0-일잘러의학교회계실무-pdf",
       "category": "schoolAdmin",
-      "type": "form",
-      "title": "엄마품 돌봄 - [서식-유-4-3-1-1] 엄마품돌봄 운영 계획",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "엄마품 돌봄 [서식-유-4-3-1-1] 엄마품돌봄 운영 계획",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
+      "type": "guide",
+      "title": "안내·지침서 - 일잘러의학교회계실무",
+      "provider": "경상북도교육청",
+      "query": "학교회계 안내·지침서 일잘러의학교회계실무.pdf",
+      "url": "https://www.gbe.kr/upload/main/na/bbs_1852/ntt_1475036/doc_5d34v1f14=d7vb6=48v7c=81vbb=4451v2439v2bdb_v2384.pdf",
       "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
+      "description": "경북교육청 학교회계 안내·지침서에서 확인한 첨부 원문 파일",
       "priority": "normal",
       "source": "previous-generated-index",
       "missionLabel": "",
@@ -17913,127 +20529,11 @@
       "includeInLibrary": true,
       "needsDirectUrl": false,
       "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=1bd8f07a25ebb7d7c677544a55fc0803",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
+        "embeddedFormCandidate": false,
+        "status": "source_only",
+        "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "엄마품 돌봄 - [서식-유-4-3-1-2] 엄마품 돌봄 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "엄마품 돌봄 [서식-유-4-3-1-2] 엄마품 돌봄 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d01c37fc16af6c1ba3a0436e028d533",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "엄마품 돌봄 - [서식-유-4-3-1-3] 엄마품돌봄 비상연락망",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "엄마품 돌봄 [서식-유-4-3-1-3] 엄마품돌봄 비상연락망",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e83de3e196b848d499cefe22e2c0f816",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "엄마품 돌봄 - [서식-유-4-3-1-4] 엄마품돌봄 운영 및 귀가일지",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "엄마품 돌봄 [서식-유-4-3-1-4] 엄마품돌봄 운영 및 귀가일지",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f3b8caaf44710bab69914f37e21116ed",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "엄마품 돌봄 - [서식-유-4-3-1-6] 2026학년도 돌봄유치원 운영계획",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "엄마품 돌봄 [서식-유-4-3-1-6] 2026학년도 돌봄유치원 운영계획",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9fbdced2da9061f1df45cbe6d812f3a6",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18061,7 +20561,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18089,7 +20589,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18117,7 +20617,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18145,7 +20645,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18173,7 +20673,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18201,7 +20701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18229,10 +20729,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "form",
       "title": "예산 관리 - [서식-관리-4-1-1] 2026학년도 공립학교회계 예산편성 기본지침",
@@ -18257,7 +20757,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18281,7 +20781,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18305,7 +20805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18329,7 +20829,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18353,7 +20853,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18377,35 +20877,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "예산집행 품의[발의] - [서식-행정-11-1-2-1] 지출품의서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "예산집행 품의[발의] [서식-행정-11-1-2-1] 지출품의서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=edf5a4c6b37f625c15adb79c6c4a4599",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=edf5a4c6b37f625c15adb79c6c4a4599",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18429,7 +20901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18453,7 +20925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18477,7 +20949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18505,7 +20977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18533,7 +21005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18557,10 +21029,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "자료실 - 2025 학교운영위원회 길잡이(최종본)",
@@ -18581,10 +21053,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "자료실 - 2026학년도 학교운영위원회 운영 계획",
@@ -18605,10 +21077,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "자료실 - 정보공개 운영 매뉴얼",
@@ -18629,7 +21101,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18653,7 +21125,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18677,7 +21149,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18701,7 +21173,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18729,7 +21201,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18757,7 +21229,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18785,91 +21257,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "정보공개 청구 및 접수 - [서식-행정-5-2-1-1] 정보공개청구서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "정보공개 정보공개 청구 및 접수 [서식-행정-5-2-1-1] 정보공개청구서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=7e1a0c96968a3dce0be821e94c3fd700",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "정보공개 청구 및 접수 - [서식-행정-5-2-1-2] 정보공개구술청구서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "정보공개 정보공개 청구 및 접수 [서식-행정-5-2-1-2] 정보공개구술청구서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=8438294d170d5c9a7667f382e9775fd8",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "form",
-      "title": "정보공개 청구 및 접수 - [서식-행정-5-2-1-3] 정보공개처리대장",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "정보공개 정보공개 청구 및 접수 [서식-행정-5-2-1-3] 정보공개처리대장",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d3d3d4130c5cd61eecf52aaa334468bd",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18897,7 +21285,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18925,7 +21313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18953,7 +21341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -18981,7 +21369,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19009,7 +21397,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19037,7 +21425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19061,7 +21449,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19089,7 +21477,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19113,7 +21501,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19141,7 +21529,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19169,55 +21557,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "통합자료실 - 2025 학교운영위원회 길잡이(최종본)",
-      "provider": "경상북도교육청",
-      "query": "학교운영 통합자료실 2025 학교운영위원회 길잡이(최종본).pdf",
-      "url": "https://www.gbe.kr/upload/dep_asn/na/bbs_2710/ntt_1561095/doc_95d5vdab7=d0vdf=41vec=80v9c=1ea6vd1cev2d04_v5649.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 통합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolAdmin",
-      "type": "guide",
-      "title": "통합자료실 - 학교운영위원회 핸드북(2023년 개정)",
-      "provider": "경상북도교육청",
-      "query": "학교운영 통합자료실 학교운영위원회 핸드북(2023년 개정).pdf",
-      "url": "https://www.gbe.kr/upload/dep_asn/na/bbs_2710/ntt_1361451/doc_fd64v90db=41v17=4dv7b=8cv4c=2929vf8bcv3d6b_v8142.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 통합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19245,7 +21585,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19273,7 +21613,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19301,7 +21641,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19329,7 +21669,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19353,7 +21693,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19377,7 +21717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19401,7 +21741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19425,7 +21765,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19449,7 +21789,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19473,7 +21813,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19501,7 +21841,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19525,7 +21865,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19549,10 +21889,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolAdmin",
       "type": "guide",
       "title": "학교회계 결산 - 2026학년도 공립학교회계 예산편성 기본지침",
@@ -19573,7 +21913,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19601,7 +21941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19629,7 +21969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19657,7 +21997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19685,7 +22025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19713,7 +22053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19741,7 +22081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19765,7 +22105,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19789,7 +22129,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19813,7 +22153,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19837,7 +22177,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19861,7 +22201,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19885,7 +22225,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19909,7 +22249,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19937,7 +22277,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19961,7 +22301,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -19985,7 +22325,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20009,7 +22349,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20033,7 +22373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20057,7 +22397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20085,7 +22425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20109,7 +22449,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20133,7 +22473,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20161,7 +22501,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20185,7 +22525,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20209,7 +22549,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20233,7 +22573,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20257,7 +22597,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20281,7 +22621,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20305,7 +22645,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20329,7 +22669,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20353,7 +22693,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20377,7 +22717,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20401,7 +22741,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20425,7 +22765,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20449,7 +22789,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20473,7 +22813,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20497,7 +22837,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20521,7 +22861,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20545,7 +22885,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20569,7 +22909,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20593,7 +22933,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20617,7 +22957,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20641,7 +22981,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20665,7 +23005,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20689,7 +23029,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20713,7 +23053,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20741,7 +23081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20769,7 +23109,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20797,63 +23137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-1]의무교육단계 미인정결석 학생 관리 기준",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-1]의무교육단계 미인정결석 학생 관리 기준",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=01d0f3a9a5507b592af87332b436478c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=01d0f3a9a5507b592af87332b436478c",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "급식 안전 관리 - [서식-관리-10-4-1-1] 학교 식중독 의심환자 발생 보고 서식",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "급식 안전 관리 [서식-관리-10-4-1-1] 학교 식중독 의심환자 발생 보고 서식",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ffe80c04dc710f44b15178f47ccc9ebd",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ffe80c04dc710f44b15178f47ccc9ebd",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20877,7 +23161,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20901,7 +23185,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20925,7 +23209,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20949,7 +23233,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20973,7 +23257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -20997,7 +23281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21021,7 +23305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21045,7 +23329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21069,31 +23353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "대응지침 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청",
-      "query": "감염병 대응지침 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 감염병 대응지침에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21117,7 +23377,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21141,7 +23401,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21169,7 +23429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21193,7 +23453,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21221,7 +23481,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21245,7 +23505,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21273,7 +23533,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21297,7 +23557,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21321,7 +23581,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21345,7 +23605,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21369,7 +23629,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21393,7 +23653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21417,31 +23677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "대응지침 - PDF 다운로드",
-      "provider": "경상북도교육청",
-      "query": "감염병 대응지침 PDF 다운로드",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 감염병 대응지침에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21469,7 +23705,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21497,10 +23733,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "보건(교육)실 시설 및 기구 확충 - [서식-초등-5-1-3-1] 보건실 현대화 사업 계획(예시)",
@@ -21525,10 +23761,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "보건(교육)실 시설 및 기구 확충 - [서식-초등-5-1-3-2] 고등학교 이하 각급 학교 교구·설비 기준",
@@ -21553,10 +23789,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "guide",
       "title": "보건(교육)실 시설 및 기구 확충 - 학교 보건실 현대화 메뉴얼",
@@ -21577,94 +23813,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-1] 보건교육 운영계획(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "보건교육 보건교육 계획수립 및 운영 [서식-초등-5-3-1-1] 보건교육 운영계획(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ba9ef92bae8eea5df77ef25582b9b1ab",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-2] 학생 건강증진 프로그램 계획(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "보건교육 보건교육 계획수립 및 운영 [서식-초등-5-3-1-2] 학생 건강증진 프로그램 계획(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a1e53e7f466fcd40dffb98bacedf68d2",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "보건교육 계획수립 및 운영 - [서식-초등-5-3-1-3] 유인물 및 홍보 교육자료(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "보건교육 보건교육 계획수립 및 운영 [서식-초등-5-3-1-3] 유인물 및 홍보 교육자료(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c890a1c8d93e2465aa873f943a1900fe",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "보건실 시설 요건 및 관리 - [서식-중등-7-1-3-1] 학교 응급환자 관리 계획(예시)",
@@ -21689,7 +23841,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21717,7 +23869,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21745,7 +23897,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21769,7 +23921,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21797,10 +23949,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "아동학대 발견 및 신고 - [서식-교무학사-3-1-1-1] 아동학대체크리스트",
@@ -21825,7 +23977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21853,7 +24005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21881,7 +24033,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21909,7 +24061,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21937,7 +24089,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21965,7 +24117,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -21993,7 +24145,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22021,7 +24173,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22049,7 +24201,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22077,7 +24229,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22105,7 +24257,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22133,7 +24285,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22161,7 +24313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22189,7 +24341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22217,7 +24369,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22241,7 +24393,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22265,7 +24417,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22293,7 +24445,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22321,7 +24473,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22349,7 +24501,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22377,31 +24529,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "영양상담의 계획 - 영양(교)사를 위한 학교급식업무매뉴얼",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "영양상담 영양상담의 계획 영양(교)사를 위한 학교급식업무매뉴얼",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=26a1438f5a273a048c296b88b0dfc7f3",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22425,7 +24553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22449,7 +24577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22473,7 +24601,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22501,7 +24629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22525,7 +24653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22549,7 +24677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22573,7 +24701,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22597,7 +24725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22625,7 +24753,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22649,7 +24777,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22673,7 +24801,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22697,7 +24825,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22721,7 +24849,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22745,7 +24873,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22773,7 +24901,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22797,7 +24925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22821,7 +24949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22849,7 +24977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22873,7 +25001,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22897,7 +25025,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22921,7 +25049,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22945,7 +25073,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22973,7 +25101,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -22997,7 +25125,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23025,7 +25153,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23049,7 +25177,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23077,7 +25205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23101,7 +25229,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23129,7 +25257,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23153,7 +25281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23177,7 +25305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23201,7 +25329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23229,7 +25357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23257,7 +25385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23285,7 +25413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23309,7 +25437,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23333,7 +25461,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23357,7 +25485,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23381,7 +25509,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23405,7 +25533,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23429,7 +25557,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23453,7 +25581,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23477,7 +25605,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23501,7 +25629,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23525,7 +25653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23549,7 +25677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23573,7 +25701,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23597,7 +25725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23621,7 +25749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23645,7 +25773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23669,7 +25797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23693,35 +25821,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "특수교육 자원봉사자 지원 - 서식-유특-6-5-2-5 성범죄 경력 및 아동학대관련 범죄전력 조회 동의서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육 자원봉사자 지원 서식-유특-6-5-2-5 성범죄 경력 및 아동학대관련 범죄전력 조회 동의서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbaca2f2ec962f3b91408232e0e59a8f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cbaca2f2ec962f3b91408232e0e59a8f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23745,7 +25845,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23769,7 +25869,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23793,7 +25893,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23821,7 +25921,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23849,10 +25949,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교 안전 사고 대응 - [서식-관리-10-1-1-1] 학생 사고 보고서",
@@ -23877,7 +25977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23905,7 +26005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23933,7 +26033,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23961,7 +26061,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -23989,7 +26089,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24013,7 +26113,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24037,7 +26137,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-law-학교안전사고-예방-및-보상에-관한-법률",
@@ -24061,7 +26161,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24089,7 +26189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24117,7 +26217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24145,10 +26245,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교폭력 발생 사안처리 절차 - [서식-중등-4-6-1-1]학교폭력 전담기구 운영 계획",
@@ -24173,10 +26273,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교폭력 발생 사안처리 절차 - [서식-중등-4-6-1-2]학교폭력 사안 발생 시 처리 절차hwp",
@@ -24201,10 +26301,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교폭력 발생 사안처리 절차 - [서식-중등-4-6-1-3] 학교폭력 사안처리 길라잡이",
@@ -24229,10 +26329,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교폭력 발생 사안처리 절차 - [서식-중등-4-6-1-4] 학교폭력_사안처리 길라잡이각종 양식 모음",
@@ -24257,10 +26357,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교폭력 사안 조사 - [서식-중등-4-6-1-3] 학교폭력 사안처리 길라잡이",
@@ -24285,7 +26385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24313,7 +26413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24341,7 +26441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24369,7 +26469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24397,7 +26497,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24425,7 +26525,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24453,7 +26553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24481,7 +26581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24509,7 +26609,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24537,7 +26637,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24565,10 +26665,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "schoolViolenceSafety",
       "type": "form",
       "title": "학교폭력대책심의위원회 심의 - [서식-초등-3-3-3-1] 심의위원회 요청 과정 전체 양식",
@@ -24593,7 +26693,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24621,79 +26721,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "학교폭력예방 및 대처 방안 - 2026학교폭력사안처리길라잡이(최종)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학교폭력예방 및 대처 방안 2026학교폭력사안처리길라잡이(최종)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=931fd83dcf820df98bf78876ec2ddbdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "학교폭력예방 및 대처 방안 - 25년 학교폭력 사안 발생 시 처리 절차",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학교폭력예방 및 대처 방안 25년 학교폭력 사안 발생 시 처리 절차.pdf",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9d85b38d524739e63732479cae52b7b3",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "guide",
-      "title": "학교폭력예방 및 대처 방안 - 학교내 성희롱성폭력 대응 절차",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학교폭력예방 및 대처 방안 학교내 성희롱성폭력 대응 절차.pdf",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2e8c972a439392fa3025064055ad9632",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-law-학교폭력예방-및-대책에-관한-법률",
@@ -24717,35 +26745,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "schoolViolenceSafety",
-      "type": "form",
-      "title": "한국교육시설안전원 공제 가입 - [서식-행정-16-5-1-1] 재난상황조서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "한국교육시설안전원 한국교육시설안전원 공제 가입 [서식-행정-16-5-1-1] 재난상황조서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c3f99bb209ddab75d901060728c19fc6",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24773,7 +26773,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24801,7 +26801,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24829,7 +26829,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24857,7 +26857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24885,7 +26885,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24913,7 +26913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24941,7 +26941,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24969,7 +26969,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -24997,7 +26997,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25025,7 +27025,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25053,7 +27053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25081,7 +27081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25109,7 +27109,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25137,7 +27137,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25165,10 +27165,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "guide",
       "title": "계약제 교원 채용 - 2023 경상북도 계약제교원 운영 지침",
@@ -25189,91 +27189,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-3] 기간제 교원 연수실적관리대장(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-3] 기간제 교원 연수실적관리대장(서식)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=16d18cceccc1d57e17d1595a9cffb569",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=16d18cceccc1d57e17d1595a9cffb569",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-4] 기간제 교원 조기퇴직 기안및사직원(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-4] 기간제 교원 조기퇴직 기안및사직원(서식)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a7081a13cb82438e6186deaf661348ea",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a7081a13cb82438e6186deaf661348ea",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "계약제교원 근무성적 평정 - [서식-초등-8-7-5-5] 계약제 교원 운영현황 자체점검표(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "계약제교원 근무성적 평정 [서식-초등-8-7-5-5] 계약제 교원 운영현황 자체점검표(서식)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3d5e4b398cf78799390a86a68ba56e89",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3d5e4b398cf78799390a86a68ba56e89",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25301,10 +27217,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "계약제교원 임용 절차 - [서식-중등-1-23-2-1] 계약제교원 채용 관련 서식",
@@ -25329,10 +27245,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "계약제교원 임용 절차 - [서식-중등-1-23-2-2] 계약제교원 관련 기타 서식",
@@ -25357,10 +27273,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "계약제교원 임용 절차 - [서식-중등-1-23-2-3] 계약제교원 임용 기안문(예시)",
@@ -25385,10 +27301,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "계약제교원 임용 절차 - [서식-중등-1-23-2-4] 범죄경력 유무조회 기안문(예시)",
@@ -25413,10 +27329,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "계약제교원 임용 절차 - [서식-중등-1-23-2-5] 계약제교원 결격사유-범죄경력 통합조회 업무처리 안내",
@@ -25441,10 +27357,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "계약제교원 임용 절차 - [서식-중등-1-23-2-6] 교육공무원 호봉 획정 조서(예시)",
@@ -25469,10 +27385,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "guide",
       "title": "계약제교원 임용 절차 - 2026 경상북도 계약제교원 운영 지침",
@@ -25493,10 +27409,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "공직자 민원응대 매뉴얼 - [서식-관리-12-4-1-1] 민원 응대 요령",
@@ -25521,10 +27437,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "공직자 민원응대 매뉴얼 - [서식-관리-12-4-1-2] 민원편람",
@@ -25549,7 +27465,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25577,7 +27493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25605,7 +27521,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25629,7 +27545,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25657,7 +27573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25685,7 +27601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-mission-stafflabor-rule-law-go-kr-국가공무원-복무규정",
@@ -25709,7 +27625,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25737,7 +27653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25765,7 +27681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25793,7 +27709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25821,7 +27737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25849,7 +27765,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25877,7 +27793,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25905,7 +27821,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25933,7 +27849,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -25961,7 +27877,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-law-근로기준법",
@@ -25985,59 +27901,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "민원 응대 요령 - [서식-관리-11-9-1-1] 특별민원 29개 유형 대응 매뉴얼(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학부모(민원인) 항의성 전화/방문 대응 민원 응대 요령 [서식-관리-11-9-1-1] 특별민원 29개 유형 대응 매뉴얼(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d7125cffe187470f6a88d396cb5d3be8",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d7125cffe187470f6a88d396cb5d3be8",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "guide",
-      "title": "민원 응대 요령 - 국민권익위원회『특별민원 대응 매뉴얼』",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학부모(민원인) 항의성 전화/방문 대응 민원 응대 요령 국민권익위원회『특별민원 대응 매뉴얼』.pdf",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3f11d6fb6f76ffd22aca0b47661107ca",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26061,7 +27925,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26085,7 +27949,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26113,7 +27977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26141,7 +28005,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26169,7 +28033,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26197,7 +28061,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26225,10 +28089,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "복무 - [서식-행정기관-5-1-1-1] 출장 보고서예시",
@@ -26253,203 +28117,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무 관리 사항 - [서식-관리-7-1-1-1] 복무 보고 서식",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-1] 복무 보고 서식",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=43b17b257bf3aa1ca017b27318f0c030",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무 관리 사항 - [서식-관리-7-1-1-2] 복무 관리 서식",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-2] 복무 관리 서식",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=059ffcc068ff8a7f8facecf846113981",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무 관리 사항 - [서식-관리-7-1-1-3] 유연근무제 서식",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-3] 유연근무제 서식",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a01ebe529aff9ea3e1caba2d0c958b9c",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무 관리 사항 - [서식-관리-7-1-1-4] 개정 주요 내용(2023)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무 복무 관리 사항 [서식-관리-7-1-1-4] 개정 주요 내용(2023)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b67318ea93ed965ded1894ac4a913937",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무관리 - [서식-행정-6-1-2-1] 임신기 근로시간 단축 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무관리 [서식-행정-6-1-2-1] 임신기 근로시간 단축 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=45a31e89fc8b6f8f243e194d32762608",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=45a31e89fc8b6f8f243e194d32762608",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무관리 - [서식-행정-6-1-2-2] 육아기 근로시간 단축 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무관리 [서식-행정-6-1-2-2] 육아기 근로시간 단축 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbf7c74d522407c6cd881687bac1da77",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fbf7c74d522407c6cd881687bac1da77",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "복무관리 - [서식-행정-6-1-2-3] 가족돌봄 등을 위한 근로시간 단축 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "복무관리 [서식-행정-6-1-2-3] 가족돌봄 등을 위한 근로시간 단축 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=80cbd03d69a1a2dedec8c191b3a5602c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=80cbd03d69a1a2dedec8c191b3a5602c",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26473,35 +28141,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "엄마품 돌봄 - [서식-유-4-3-1-5] 엄마품돌봄 근무상황부",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "엄마품 돌봄 [서식-유-4-3-1-5] 엄마품돌봄 근무상황부",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f33e3ba4e07048d20ce7063f9bc06c0f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26529,7 +28169,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26557,7 +28197,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26585,7 +28225,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26609,7 +28249,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26637,7 +28277,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26665,7 +28305,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26689,7 +28329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26713,7 +28353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26737,7 +28377,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26761,7 +28401,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26789,7 +28429,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26817,7 +28457,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26845,7 +28485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26873,7 +28513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26901,10 +28541,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "팩스 민원 발급 - [서식-행정-5-1-3-1] 팩스민원신청서",
@@ -26929,7 +28569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26953,7 +28593,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -26981,10 +28621,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "휴가 - [서식-초등-8-5-2-1] 교원 휴가 관련 서식 모음(서식)",
@@ -27009,10 +28649,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "휴가 - [서식-초등-8-5-2-2] 교육공무원 공무외 국외여행 업무처리 지침 개정(2023.1.26.)",
@@ -27037,10 +28677,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "휴가 - [서식-초등-8-5-2-3] 교원 휴가 관련 질의·답변 자료집",
@@ -27065,10 +28705,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "staffLabor",
       "type": "form",
       "title": "휴가 - [서식-초등-8-5-2-4] 공무 국외 출장 관련 서식",
@@ -27093,35 +28733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "staffLabor",
-      "type": "form",
-      "title": "휴직자 복무관리 - [서식-행정-2-3-2-1] 휴직자 복무상황 신고서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "휴직자 복무관리 [서식-행정-2-3-2-1] 휴직자 복무상황 신고서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=30aef785d0b90818df9e73afe3550fdc",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=30aef785d0b90818df9e73afe3550fdc",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27145,7 +28757,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27169,7 +28781,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27193,7 +28805,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27217,7 +28829,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27245,7 +28857,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27273,7 +28885,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27301,7 +28913,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27325,7 +28937,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27349,7 +28961,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27373,7 +28985,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27397,7 +29009,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27421,7 +29033,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27445,7 +29057,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27469,7 +29081,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27493,7 +29105,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27521,7 +29133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27545,7 +29157,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27569,7 +29181,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27593,7 +29205,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27621,7 +29233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27645,7 +29257,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27669,7 +29281,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27693,7 +29305,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27717,7 +29329,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27745,7 +29357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27769,7 +29381,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27793,7 +29405,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27821,7 +29433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27845,7 +29457,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27869,7 +29481,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27893,7 +29505,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27917,7 +29529,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27941,7 +29553,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27965,7 +29577,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -27993,7 +29605,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28017,7 +29629,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28041,7 +29653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28065,7 +29677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28089,7 +29701,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28113,7 +29725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28137,7 +29749,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28161,7 +29773,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28185,7 +29797,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28213,7 +29825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28237,7 +29849,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28261,7 +29873,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28285,7 +29897,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28309,7 +29921,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28333,7 +29945,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28357,7 +29969,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28381,7 +29993,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28405,7 +30017,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28429,7 +30041,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28453,7 +30065,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28477,7 +30089,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28505,7 +30117,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28533,7 +30145,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28561,7 +30173,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28589,7 +30201,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28617,7 +30229,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28645,7 +30257,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28673,7 +30285,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28701,7 +30313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28729,7 +30341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28757,7 +30369,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28785,7 +30397,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28813,7 +30425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28841,7 +30453,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28869,7 +30481,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28897,7 +30509,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28921,7 +30533,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28949,7 +30561,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -28977,7 +30589,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29001,7 +30613,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29029,7 +30641,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29057,7 +30669,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29085,7 +30697,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29113,7 +30725,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29141,7 +30753,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29169,7 +30781,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29197,7 +30809,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29225,7 +30837,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29253,7 +30865,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29281,7 +30893,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29309,7 +30921,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29337,7 +30949,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29365,7 +30977,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29389,7 +31001,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29413,91 +31025,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-2]학업중단숙려제 New-Start프로그램 운영 계획서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6c2086255362ba9ce9909e1cfd97fc16",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-3]학업중단숙려제 New-Start프로그램 안내 가정통신문",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-3]학업중단숙려제 New-Start프로그램 안내 가정통신문",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=02f66a164880bf69edfefd52079c2e39",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=02f66a164880bf69edfefd52079c2e39",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "교육공동체와의 협력적 안전체계 구축 - [서식-중등-4-3-4-4]2023 학업중단숙려제 운영 기준",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "교육공동체와의 협력적 안전체계 구축 [서식-중등-4-3-4-4]2023 학업중단숙려제 운영 기준.pdf",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=83266fd7ee3e85eb622baac84628ef5f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=83266fd7ee3e85eb622baac84628ef5f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29525,7 +31053,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29553,7 +31081,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29581,7 +31109,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29605,7 +31133,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29633,7 +31161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29661,7 +31189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29689,7 +31217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29717,7 +31245,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29745,7 +31273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29773,7 +31301,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29801,7 +31329,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29825,7 +31353,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29849,7 +31377,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29877,7 +31405,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29905,7 +31433,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29933,7 +31461,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29961,7 +31489,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -29989,7 +31517,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30017,7 +31545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30045,7 +31573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30073,7 +31601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30101,7 +31629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30129,7 +31657,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30157,7 +31685,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30185,7 +31713,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30213,7 +31741,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30241,7 +31769,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30269,7 +31797,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30297,7 +31825,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30325,7 +31853,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30353,7 +31881,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30381,10 +31909,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-1]「유치원생활기록부 작성 및 관리지침」(교육부고시 제2025-8호)",
@@ -30409,10 +31937,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-2]유치원생활기록부 작성 보고 기안",
@@ -30437,10 +31965,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-3]유치원생활기록부 서식(2025)",
@@ -30465,10 +31993,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-4]유치원생활기록부 색인목록",
@@ -30493,10 +32021,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-5]특기사항 기록을 위한 학부모 동의서",
@@ -30521,10 +32049,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-6]유치원생활기록부 정정보고 기안",
@@ -30549,10 +32077,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-7]유치원생활기록부 정정대장 서식(2025)",
@@ -30577,10 +32105,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-8]유치원생활기록부 송부-요청 기안",
@@ -30605,10 +32133,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-1-9]유치원생활기록부 송부요청서",
@@ -30633,10 +32161,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-10]학적처리 사용 용어",
@@ -30661,7 +32189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30689,7 +32217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30717,10 +32245,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-12]2026 유치원생활기록부 기재요령(배포본)",
@@ -30745,7 +32273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30773,10 +32301,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "생활기록부 - [서식-유-2-3-13]2026 유치원생활기록부 작성 현장지원 자료",
@@ -30801,175 +32329,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "생활기록부 기재 요령 - [서식 중등 7-13-9-1] 학교스포츠클럽 활동사항 입력(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "생활기록부 기재 요령 [서식 중등 7-13-9-1] 학교스포츠클럽 활동사항 입력(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf5956ba9bb99304a4e2025446ff81ec",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bf5956ba9bb99304a4e2025446ff81ec",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "생활기록부 기재 요령 - [서식 중등 7-13-9-2] 자유학기 예술·체육 특기사항 입력(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "생활기록부 기재 요령 [서식 중등 7-13-9-2] 자유학기 예술·체육 특기사항 입력(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b947a0186edeb888c931795a02ce4a1b",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b947a0186edeb888c931795a02ce4a1b",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "생활기록부 기재 요령 - [서식 중등 7-13-9-3] 체육 교과 세부능력 및 특기사항 입력(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "생활기록부 기재 요령 [서식 중등 7-13-9-3] 체육 교과 세부능력 및 특기사항 입력(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=dfbeb787b1877c19f0c7348c3df5b62e",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=dfbeb787b1877c19f0c7348c3df5b62e",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "성과상여금 평가(교사) - [서식-초등-8-4-1] 성과상여금-개인정보제공동의서(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "성과상여금 평가(교사) [서식-초등-8-4-1] 성과상여금-개인정보제공동의서(서식)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=84c89c6d5c1db534646de41c9b3cfafd",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=84c89c6d5c1db534646de41c9b3cfafd",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "성과상여금 평가(교사) - [서식-초등-8-4-2] 성과상여금-최상위등급심사의결서(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "성과상여금 평가(교사) [서식-초등-8-4-2] 성과상여금-최상위등급심사의결서(서식)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=923ca9e25bac256858d8f6b18b1aa007",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=923ca9e25bac256858d8f6b18b1aa007",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "성과상여금 평가(교사) - [서식-초등-8-4-3] 성과상여금-이의신청서(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "성과상여금 평가(교사) [서식-초등-8-4-3] 성과상여금-이의신청서(서식)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=260b7a431a08848ed750c615b4a1256b",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=260b7a431a08848ed750c615b4a1256b",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -30997,7 +32357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31025,7 +32385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31053,7 +32413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31081,7 +32441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31105,7 +32465,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31129,7 +32489,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31153,7 +32513,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31177,7 +32537,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31201,10 +32561,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "guide",
       "title": "수익자부담경비(현장체험학습, 급식비 등) - 2026학년도 공립학교회계 예산편성 기본지침",
@@ -31225,167 +32585,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "수행평가 - [서식-중등-2-4-1-1] 서술형평가 문제지(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "수행평가 [서식-중등-2-4-1-1] 서술형평가 문제지(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3c90d15bf05014de0007a7885e189e06",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3c90d15bf05014de0007a7885e189e06",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "수행평가 - [서식-중등-2-4-1-2] 서술형평가 채점기준표(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "수행평가 [서식-중등-2-4-1-2] 서술형평가 채점기준표(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=06e53c03831880379f94c6ce97a1319d",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=06e53c03831880379f94c6ce97a1319d",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "수행평가 - [서식-중등-2-4-1-3] 수행평가 반영 비율(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "수행평가 [서식-중등-2-4-1-3] 수행평가 반영 비율(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c436e43db5b399cc4e5dd738c3247698",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=c436e43db5b399cc4e5dd738c3247698",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "수행평가 - [서식-중등-2-4-1-4] 가정통신문(예시)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "수행평가 [서식-중등-2-4-1-4] 가정통신문(예시)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=90e843f3dd9ab2113b2e33f066c216ca",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=90e843f3dd9ab2113b2e33f066c216ca",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "수행평가 - 2026학년도 경상북도 고등학교 학업성적관리 시행지침",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "수행평가 2026학년도 경상북도 고등학교 학업성적관리 시행지침",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=ccbf8bed5998fd6bde7140d5692c7e13",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "수행평가 - 2026학년도 경상북도 중학교 학업성적관리 시행지침",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "수행평가 2026학년도 경상북도 중학교 학업성적관리 시행지침",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a300c2257797c65a2181da5b896876e2",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31409,7 +32609,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31433,7 +32633,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31457,7 +32657,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31481,7 +32681,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31505,7 +32705,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31533,7 +32733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31561,7 +32761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31589,287 +32789,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - [서식-초등-1-5-4-1] 병원학교 입교 신청서 기안문",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 [서식-초등-1-5-4-1] 병원학교 입교 신청서 기안문",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5a7a8cb53e7a0b573b5e59f3d9e0088c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=5a7a8cb53e7a0b573b5e59f3d9e0088c",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - [서식-초등-1-5-4-2] 병원학교 입교 신청 담임 의견서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 [서식-초등-1-5-4-2] 병원학교 입교 신청 담임 의견서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2f38a4e3190eb2d500ae691c46f6759",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d2f38a4e3190eb2d500ae691c46f6759",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - [서식-초등-1-5-4-3] 병원학교 입·퇴교 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 [서식-초등-1-5-4-3] 병원학교 입·퇴교 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d480ff3eb7712346d438138be4822d74",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=d480ff3eb7712346d438138be4822d74",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - [서식-초등-1-5-4-4] 대안교육 의뢰 기안",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 [서식-초등-1-5-4-4] 대안교육 의뢰 기안",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cd4fff25d4e0d8599b4a11061e8fd36c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=cd4fff25d4e0d8599b4a11061e8fd36c",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - [서식-초등-1-5-4-5] 꿈사랑학교 원격수업 신청서(신규 또는 재신청)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 [서식-초등-1-5-4-5] 꿈사랑학교 원격수업 신청서(신규 또는 재신청)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e19f3811192dea984bd5a9d0a4f3e88e",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e19f3811192dea984bd5a9d0a4f3e88e",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - [서식-초등-1-5-4-6] 꿈사랑학교 원격수업 퇴교 신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 [서식-초등-1-5-4-6] 꿈사랑학교 원격수업 퇴교 신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=566826b43d4db7d2980e7fdca0d51fd5",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=566826b43d4db7d2980e7fdca0d51fd5",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - 초등 대안교육 위탁교육 신청서(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 초등 대안교육 위탁교육 신청서(서식).hwp",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2629f994e47d00bf9bf768acfe845168",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2629f994e47d00bf9bf768acfe845168",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - 초등 대안교육 위탁교육 추천서(서식)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 초등 대안교육 위탁교육 추천서(서식).hwp",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9de2863deaa6b109f87d85e812394d84",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=9de2863deaa6b109f87d85e812394d84",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "위탁학생의 출결 - 초등 대안교육 취탁교육 개인정보활용동의서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "위탁학생의 출결 초등 대안교육 취탁교육 개인정보활용동의서.hwp",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=403761b90b8d1005e8ac1b8ae43db535",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=403761b90b8d1005e8ac1b8ae43db535",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "유아평가 - [서식-유-2-4-1-1]영역별 유아 평가지",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "유치원평가 유아평가 [서식-유-2-4-1-1]영역별 유아 평가지",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=a47e3f82036ba4400fb5bfc2e826e166",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31897,7 +32817,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31925,7 +32845,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31953,7 +32873,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -31981,7 +32901,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32009,7 +32929,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32037,7 +32957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32065,7 +32985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32093,7 +33013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32117,31 +33037,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "자료실 - (관리자)학교폭력 사안처리 절차 안내_교재본",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "학교폭력 사안처리 자료실 (관리자)학교폭력 사안처리 절차 안내_교재본.pdf",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1396580/doc_1788vabe9=fdvac=48v76=96v62=d8fevc578vb06d_v2635.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32169,35 +33065,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - [붙임1] 교사용 학생 자살 징후 체크리스트",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "체크리스트 자료실 [붙임1] 교사용 학생 자살 징후 체크리스트.hwp",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1285472/doc_2b51v5a00=e5v72=4cv31=bav7d=7a62ve136v9e06_v822.hwp",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32221,7 +33089,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32245,10 +33113,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "guide",
       "title": "자료실 - 2019학년도_여름방학대비_경북학생생활지도_연수자료",
@@ -32269,7 +33137,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32293,10 +33161,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "guide",
       "title": "자료실 - 2021학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
@@ -32317,10 +33185,10 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "자료실 - 2021학년도 수학여행 수련활동 등 현장체험학습 운영 안내서_부록 서식_한글파일",
@@ -32345,7 +33213,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32369,7 +33237,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32393,7 +33261,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32421,7 +33289,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32445,7 +33313,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32469,7 +33337,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32497,7 +33365,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32525,7 +33393,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32549,7 +33417,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32573,7 +33441,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32597,7 +33465,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32625,7 +33493,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32649,7 +33517,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32677,31 +33545,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "자료실 - 경북교육청 학교장허가 교외체험학습 운영 지침(2020.5.14.)",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "교외체험학습 자료실 경북교육청 학교장허가 교외체험학습 운영 지침(2020.5.14.).pdf",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_778776/doc_69267d7f-3d22-4107-9cc9-49942f4929ee1589426591390.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32729,7 +33573,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32757,7 +33601,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32785,7 +33629,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32809,7 +33653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32837,59 +33681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "자료실 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "교외체험학습 자료실 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - 정보공개 운영 매뉴얼",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "2026학년도 학교장허가 교외체험학습 운영 지침 신청서 보고서 출석 인정 자료실 정보공개 운영 매뉴얼",
-      "url": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-      "searchDomain": "gbe.kr",
-      "description": "2026학년도 학교장허가 교외체험학습 운영 지침에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/main/cf/fileDownload.do?fileKey=e222516e166c749cc7c6222205dcf514&mi=17868",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32917,7 +33709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32945,7 +33737,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -32969,83 +33761,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "자료실 - 학교장허가 교외체험학습 운영 지침 개정(2021.6.)",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "교외체험학습 자료실 학교장허가 교외체험학습 운영 지침 개정(2021.6.).pdf",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_944012/doc_cdfav7785=49vea=4ev84=9dve8=2f8dvcf47v94f1_v2724.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "자료실 - 학교장허가 교외체험학습 운영 지침(2023. 3. 1.시행)",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "교외체험학습 자료실 학교장허가 교외체험학습 운영 지침(2023. 3. 1.시행).hwp",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1284280/doc_aa56vdf5f=07v44=40v78=81v61=7cb0vb8b1vd014_v7352.hwp",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "자료실 - 학교폭력 예방 및 사안처리 관련 체크리스트",
-      "provider": "경상북도교육청 학생생활과",
-      "query": "학교폭력 자료실 학교폭력 예방 및 사안처리 관련 체크리스트.pdf",
-      "url": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1600483/doc_29a9v8577=17v3f=43vd5=9cv3d=9e2ev859ev5769_v3412.pdf",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학생생활과 자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/upload/dep_stu/na/bbs_2693/ntt_1600483/doc_29a9v8577=17v3f=43vd5=9cv3d=9e2ev859ev5769_v3412.pdf",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33069,7 +33785,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33097,7 +33813,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33125,7 +33841,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33153,7 +33869,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33181,7 +33897,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33209,7 +33925,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33237,7 +33953,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33265,7 +33981,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33293,7 +34009,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33321,7 +34037,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33349,7 +34065,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33377,7 +34093,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33405,7 +34121,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33433,7 +34149,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33461,7 +34177,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33489,7 +34205,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33517,7 +34233,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33545,7 +34261,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33569,7 +34285,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33597,59 +34313,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "전출학생 학적 처리 - 2026학년도 학적 업무 매뉴얼(초등학교)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "전출학생 학적 처리 2026학년도 학적 업무 매뉴얼(초등학교)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=414c8a9c23ce942a52791b0176cea031",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "전출학생 학적 처리 - 2026학년도 학적 업무 매뉴얼(한글파일 서식 포함)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "전출학생 학적 처리 2026학년도 학적 업무 매뉴얼(한글파일 서식 포함)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=944d519ab08685cdd8d0f3223ec87f8c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=944d519ab08685cdd8d0f3223ec87f8c",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33677,7 +34341,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33705,7 +34369,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33733,7 +34397,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33757,7 +34421,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33785,7 +34449,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33813,7 +34477,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33841,7 +34505,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33869,7 +34533,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33897,7 +34561,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33925,7 +34589,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33953,7 +34617,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -33981,7 +34645,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34009,7 +34673,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34037,7 +34701,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-career-guide-컴퓨터활용능력-자격-채용-우대-안내",
@@ -34061,7 +34725,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34089,35 +34753,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "특수교육대상자 신규 선정 배치 - 서식-유특-6-1-1-1 특수교육대상학생 진단 · 평가 의뢰서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "특수교육대상자 선정 배치 특수교육대상자 신규 선정 배치 서식-유특-6-1-1-1 특수교육대상학생 진단 · 평가 의뢰서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=554da544410f069e07cae29ba7cd87cc",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=554da544410f069e07cae29ba7cd87cc",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34145,31 +34781,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "평가 운영 및 결과 활용 - 2026학년도 경상북도 초등학교 학업성적관리 시행지침(2026. 3. 1. 시행)",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "평가 운영 및 결과 활용 2026학년도 경상북도 초등학교 학업성적관리 시행지침(2026. 3. 1. 시행)",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=e48cc05926155412be278a017dda6a03",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34197,7 +34809,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34225,7 +34837,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34253,7 +34865,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34281,7 +34893,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34309,7 +34921,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34333,7 +34945,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34357,119 +34969,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-1] 평가계획 관련 학업성적관리위원회 회의록(예시",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-1] 평가계획 관련 학업성적관리위원회 회의록(예시",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=81cd5eaf5d8baf3787fa68037b956f52",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=81cd5eaf5d8baf3787fa68037b956f52",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-2] 교과별 평가계획 학업성적관리위원회 심의안 (예시",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-2] 교과별 평가계획 학업성적관리위원회 심의안 (예시",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=56fc6db5b0699b91ae23877c0e7817c7",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=56fc6db5b0699b91ae23877c0e7817c7",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-3] 평가계획 관련 가정통신문(예시",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-3] 평가계획 관련 가정통신문(예시",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=152dce9f1d8800bafca800f5e23f6735",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=152dce9f1d8800bafca800f5e23f6735",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "평가계획안 심의 및 평가계획 정보공시 - [서식-중등-2-2-2-4] 평가계획 정보공시",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "평가계획안 심의 및 평가계획 정보공시 [서식-중등-2-2-2-4] 평가계획 정보공시",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=62c48b7adeae2b6dd423136e544afc5e",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=62c48b7adeae2b6dd423136e544afc5e",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34493,7 +34993,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34521,7 +35021,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34549,7 +35049,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34577,10 +35077,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교 평가 - [서식1] 2026 학교평가 길라잡이(중등)",
@@ -34605,7 +35105,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34633,7 +35133,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34661,7 +35161,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34689,7 +35189,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34717,7 +35217,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34745,7 +35245,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34773,7 +35273,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34801,7 +35301,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34829,7 +35329,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34857,7 +35357,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34885,7 +35385,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34913,7 +35413,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34941,7 +35441,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34969,7 +35469,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -34997,7 +35497,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-curated-guide-학교생활기록부-기재요령",
@@ -35025,15 +35525,15 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-mission-studentlife-rule-law-go-kr-2027-학교생활기록-작성-및-관리지침",
+      "id": "existing-acquisition-mission-studentlife-rule-law-go-kr-2026-학교생활기록-작성-및-관리지침",
       "category": "studentLife",
       "type": "rule",
       "title": "학교생활기록작성및관리지침",
       "provider": "교육부·국가법령정보센터",
-      "query": "2027 학교생활기록 작성 및 관리지침 출결 정정 보존",
+      "query": "2026 학교생활기록 작성 및 관리지침 출결 정정 보존",
       "url": "https://www.law.go.kr/행정규칙/%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EA%B8%B0%EB%A1%9D%EC%9E%91%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%A7%80%EC%B9%A8",
       "searchDomain": "law.go.kr",
       "description": "학교생활기록 작성 및 관리지침 출결 정정 경조사 보존",
@@ -35053,91 +35553,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "학교스포츠클럽 운영 및 평가 - [서식-초등-4-11-2-1] 방과 후 학교스포츠클럽 등록 및 운영",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학교스포츠클럽 운영 및 평가 [서식-초등-4-11-2-1] 방과 후 학교스포츠클럽 등록 및 운영",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=077c23a63c82545f40ef29cfba1418a0",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=077c23a63c82545f40ef29cfba1418a0",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "학교스포츠클럽 운영 및 평가 - [서식-초등-4-11-2-3] 사업실적보고서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학교스포츠클럽 운영 및 평가 [서식-초등-4-11-2-3] 사업실적보고서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2fea6196de072937bec9c1c893e1aa6a",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2fea6196de072937bec9c1c893e1aa6a",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "form",
-      "title": "학교스포츠클럽 운영 및 평가 - [서식-초등-4-11-2-4] 교육지원청 단위 학교스포츠클럽 리그(대회) 참가신청서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "학교스포츠클럽 운영 및 평가 [서식-초등-4-11-2-4] 교육지원청 단위 학교스포츠클럽 리그(대회) 참가신청서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=11081082b674cb324745a20b97c2c7f3",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=11081082b674cb324745a20b97c2c7f3",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35165,7 +35581,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35189,7 +35605,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35213,7 +35629,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35237,7 +35653,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35261,7 +35677,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35289,7 +35705,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35317,7 +35733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35345,10 +35761,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-1] 학교평가 위원회 구성 및 협의회 계획",
@@ -35373,10 +35789,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-2] 학교평가 추진 계획",
@@ -35401,10 +35817,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-3] 학교평가 연수 및 등록부",
@@ -35429,10 +35845,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-4] 학교평가 실행 양식",
@@ -35457,10 +35873,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-5] 학교평가 결과 확인서",
@@ -35485,10 +35901,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학교평가 시행 개요 및 절차 - [서식-중등-3-8-1-6] 학교평가 결과 나눔(공유)",
@@ -35513,7 +35929,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35541,7 +35957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35569,7 +35985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35597,7 +36013,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35625,7 +36041,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35653,7 +36069,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35681,7 +36097,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35709,10 +36125,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-1] 질병 결석신고서(예시)",
@@ -35737,10 +36153,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-2] 기타 결석신고서(예시)",
@@ -35765,10 +36181,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-3] 출석인정 결석신고서(예시)",
@@ -35793,10 +36209,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-4] 지각,조퇴,결과계(예시)",
@@ -35821,10 +36237,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-5]] 내교통지서(예시)",
@@ -35849,10 +36265,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-6] 아동학대 피해의심학생 및 무단결석 학생 발생시 대응방안",
@@ -35877,10 +36293,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생 출결관리 - [서식-중등-1-12-1-7] 법정 감염병으로 인한 등교중지 관련 협조문(예시)",
@@ -35905,10 +36321,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "학생상담 - [서식-초등-3-6-1-4]학업중단숙려제[New-Stsrt프로그램] 운영",
@@ -35933,7 +36349,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35957,7 +36373,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -35981,7 +36397,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36009,7 +36425,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36037,7 +36453,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36065,7 +36481,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36093,7 +36509,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36121,7 +36537,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36149,7 +36565,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36177,7 +36593,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36205,7 +36621,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36233,7 +36649,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36261,7 +36677,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36289,7 +36705,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36317,7 +36733,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36345,7 +36761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36373,7 +36789,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36401,7 +36817,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36429,7 +36845,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36457,7 +36873,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36485,7 +36901,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36513,7 +36929,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36541,7 +36957,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36569,7 +36985,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36593,7 +37009,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -36621,10 +37037,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 계획 - [서식-중등-4-12-2-1]수학여행 실시 기본 계획(예시)",
@@ -36649,10 +37065,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 계획 - [서식-중등-4-12-2-2]수학여행 사전 수요 조사 가정통신문(예시)",
@@ -36677,10 +37093,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 계획 - [서식-중등-4-12-2-3]현장체험학습 가정통신문(예시)",
@@ -36705,10 +37121,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 계획 - [서식-중등-4-12-2-4]현장체험학습(수학여행) 잔류학생 지도계획(예시)",
@@ -36733,318 +37149,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-1] 현장체험학습 안전교육 계획",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-1] 현장체험학습 안전교육 계획",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fed6901effa63c2476da2d5262224a12",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=fed6901effa63c2476da2d5262224a12",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-10] 국외 현장체험학습 자체점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-10] 국외 현장체험학습 자체점검표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2403aed5fa3c02f7eebd9ddd2d696703",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=2403aed5fa3c02f7eebd9ddd2d696703",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-11] 국외 현장체험학습 신고서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-11] 국외 현장체험학습 신고서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3ffdd069d1a7b71cc81dc32dc922c009",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=3ffdd069d1a7b71cc81dc32dc922c009",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-2] 현장체험학습 활성화위원회 구성 현황",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-2] 현장체험학습 활성화위원회 구성 현황",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bd957e01fbbbf72fd02682b07cad5d82",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=bd957e01fbbbf72fd02682b07cad5d82",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-3] 현장체험학습 KS표준에 의한 점검 항목",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-3] 현장체험학습 KS표준에 의한 점검 항목",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=04fe305032d476ac7bbd4e98172a685f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=04fe305032d476ac7bbd4e98172a685f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-4] 체험학습 용역업체 제안서 평가 항목 및 배점표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-4] 체험학습 용역업체 제안서 평가 항목 및 배점표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7900dac6ea9d453ccca79742427775f",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f7900dac6ea9d453ccca79742427775f",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-5] 숙박형 현장체험학습 현장답사 안전점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-5] 숙박형 현장체험학습 현장답사 안전점검표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0a185969715b71a362d61eb75963840d",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=0a185969715b71a362d61eb75963840d",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-6] 숙박형 현장체험학습 자체점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-6] 숙박형 현장체험학습 자체점검표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f413ec87878c14530c0430674f4b3421",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=f413ec87878c14530c0430674f4b3421",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-7] 1일형 현장체험학습 현장답사 안전점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-7] 1일형 현장체험학습 현장답사 안전점검표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b040633845d42ddc115cea21c5cb6bf4",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b040633845d42ddc115cea21c5cb6bf4",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-8] 1일형 현장체험학습 자체점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-8] 1일형 현장체험학습 자체점검표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b274e56ac00adcd084c095add2fff225",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=b274e56ac00adcd084c095add2fff225",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
-      "category": "studentLife",
-      "type": "form",
-      "title": "현장체험학습 계획 - [서식-초등-3-13-1-9] 국외 현장체험학습 상황별 안전점검표",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습 계획 [서식-초등-3-13-1-9] 국외 현장체험학습 상황별 안전점검표",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6fc648e625c20f7efaf6d2848dd57b8d",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": true,
-        "originalFileUrl": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=6fc648e625c20f7efaf6d2848dd57b8d",
-        "status": "queued_for_verified_pdf_docx_split",
-        "outputFormats": [
-          "pdf",
-          "docx"
-        ]
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-중등-4-12-3-1]현장체험학습 사전안전교육자료(예시)",
@@ -37069,10 +37177,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-1] 교통 안전 점검 항목 및 안전교육",
@@ -37097,10 +37205,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-10] 경주지역 수학여행 프로그램 소개",
@@ -37125,10 +37233,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-11] 체험학습 불참자 환불 및 정산보고",
@@ -37153,10 +37261,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-2] 음식 안전 점검 항목 및 안전교육",
@@ -37181,10 +37289,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-3] 숙소 안전 점검 항목 및 안전교육",
@@ -37209,10 +37317,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-4] 화재 예방 안전 점검 항목 및 조치 사항",
@@ -37237,10 +37345,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-5] 활동별 안전 점검 항목 및 조치 사항",
@@ -37265,10 +37373,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-6] 활동별 응급 조치 사항",
@@ -37293,10 +37401,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-7] 수학여행 사전 점검 서비스 기관 소개",
@@ -37321,10 +37429,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-8] 청렴 체크리스트",
@@ -37349,10 +37457,10 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ha",
+      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
       "category": "studentLife",
       "type": "form",
       "title": "현장체험학습 운영 - [서식-초등-3-13-2-9] 현장체험학습 사안보고서",
@@ -37377,7 +37485,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37405,7 +37513,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37433,31 +37541,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
-    },
-    {
-      "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
-      "category": "studentLife",
-      "type": "guide",
-      "title": "현장체험학습의 이해 - 2025학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
-      "provider": "경상북도교육청 학교지원종합자료실",
-      "query": "현장체험학습 현장체험학습의 이해 2025학년도 수학여행 수련활동 등 현장체험학습 운영 안내서",
-      "url": "https://www.gbe.kr/edupia/cf/fileDownload.do?fileKey=011b6f3bb4fecad357b7a0ad0bfb8f3c",
-      "searchDomain": "gbe.kr",
-      "description": "경북교육청 학교지원종합자료실에서 확인한 첨부 원문 파일",
-      "priority": "normal",
-      "source": "previous-generated-index",
-      "missionLabel": "",
-      "reason": "직전 검증 완료 인덱스를 보존하고 새 공식자료를 누적",
-      "qualityScore": 96,
-      "includeInLibrary": true,
-      "needsDirectUrl": false,
-      "extraction": {
-        "embeddedFormCandidate": false,
-        "status": "source_only",
-        "outputFormats": []
-      },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37485,7 +37569,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37513,7 +37597,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37541,7 +37625,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37569,7 +37653,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37597,7 +37681,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-existing-acquisition-ex",
@@ -37625,7 +37709,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "mission-stafflabor-rule-law-go-kr-국가공무원-복무규정",
@@ -37649,18 +37733,18 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "mission-studentlife-rule-law-go-kr-2027-학교생활기록-작성-및-관리지침",
+      "id": "mission-studentlife-rule-law-go-kr-2026-학교생활기록-작성-및-관리지침",
       "category": "studentLife",
       "type": "rule",
-      "title": "2027 학교생활기록 작성 및 관리지침",
+      "title": "2026 학교생활기록 작성 및 관리지침",
       "provider": "교육부·국가법령정보센터",
-      "query": "2027 학교생활기록 작성 및 관리지침 출결 정정 보존",
+      "query": "2026 학교생활기록 작성 및 관리지침 출결 정정 보존",
       "url": "https://www.law.go.kr/행정규칙/%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EA%B8%B0%EB%A1%9D%EC%9E%91%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%A7%80%EC%B9%A8",
       "searchDomain": "law.go.kr",
-      "description": "교육부·국가법령정보센터 공식자료에서 2027 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
+      "description": "교육부·국가법령정보센터 공식자료에서 2026 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
       "priority": "low",
       "source": "mission-seed",
       "missionLabel": "학생생활·학적",
@@ -37677,7 +37761,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "mission-general-law-law-go-kr-2026-초-중등교육법",
@@ -37701,7 +37785,7 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
       "id": "mission-general-law-law-go-kr-2027-초-중등교육법",
@@ -37725,18 +37809,18 @@
         "status": "source_only",
         "outputFormats": []
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     },
     {
-      "id": "mission-studentlife-rule-law-go-kr-2026-학교생활기록-작성-및-관리지침",
+      "id": "mission-studentlife-rule-law-go-kr-2027-학교생활기록-작성-및-관리지침",
       "category": "studentLife",
       "type": "rule",
-      "title": "2026 학교생활기록 작성 및 관리지침",
+      "title": "2027 학교생활기록 작성 및 관리지침",
       "provider": "교육부·국가법령정보센터",
-      "query": "2026 학교생활기록 작성 및 관리지침 출결 정정 보존",
+      "query": "2027 학교생활기록 작성 및 관리지침 출결 정정 보존",
       "url": "https://www.law.go.kr/행정규칙/%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EA%B8%B0%EB%A1%9D%EC%9E%91%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%A7%80%EC%B9%A8",
       "searchDomain": "law.go.kr",
-      "description": "교육부·국가법령정보센터 공식자료에서 2026 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
+      "description": "교육부·국가법령정보센터 공식자료에서 2027 학교생활기록 작성 및 관리지침 출결 정정 보존 원문·서식을 확인하는 자동 확보 후보",
       "priority": "low",
       "source": "mission-seed",
       "missionLabel": "학생생활·학적",
@@ -37753,7 +37837,7 @@
           "docx"
         ]
       },
-      "generatedAt": "2026-12-30T16:17:45.768Z"
+      "generatedAt": "2026-12-30T22:15:14.139Z"
     }
   ]
 }; });
